@@ -1,0 +1,45 @@
+name: trends
+
+# Запуск — ТОЛЬКО с нашего сервера: scripts/ph_dispatch.py делает
+# workflow_dispatch, когда данные устарели (`updated_at` старше 3 ч),
+# и сам забирает готовый data/usage.json. GitHub `schedule` НЕ используем:
+# на этом аккаунте он молча не срабатывает.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends
+  cancel-in-progress: false
+
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run collector
+        run: python3 -B scripts/trends.py --no-page-check
+
+      # Сторож: перед коммитом проверяем, что в файлы не попали почта, ключи,
+      # приватные пути и локальные адреса. Нашёл — прогон падает, коммита нет.
+      - name: Guard (no leaks)
+        run: python3 -B scripts/guard.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -f data/usage.json || exit 0
+          git add -A data/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit --quiet -m "sync"
+          git pull --rebase --quiet || true
+          git push --quiet || git push --quiet

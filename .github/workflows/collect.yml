@@ -1,0 +1,55 @@
+name: collect
+
+# Запуск — ТОЛЬКО с нашего сервера: scripts/ph_dispatch.py делает
+# workflow_dispatch каждые 15 минут (:03/:18/:33/:48 UTC) и сам забирает
+# результат. GitHub `schedule` НЕ используем: на этом аккаунте он молча
+# не срабатывает (проверено 16-17.12.2026 — ни одного запуска `schedule`,
+# все прогоны ручные).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Run collector
+        run: python3 -B scripts/collect.py
+
+      # Сторож: перед коммитом проверяем, что в файлы не попали почта, ключи,
+      # приватные пути и локальные адреса. Нашёл — прогон падает, коммита нет.
+      - name: Guard (no leaks)
+        run: python3 -B scripts/guard.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test -f out/state.json || exit 0
+          git add -A out/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit --quiet -m "sync"
+          git pull --rebase --quiet || true
+          git push --quiet || git push --quiet
+
+      # Сигнал серверу: применить изменения сразу, не ожидая очередного
+      # опроса (крон проверяет раз в минуту). Если сервер не ответит —
+      # прогон всё равно успешен, данные заберёт обычный опрос.
+      - name: Notify server
+        if: success()
+        run: |
+          curl -s -m 15 -o /dev/null -w "hook: %{http_code}\n" \
+            -X POST "${{ secrets.PH_HOOK_URL }}?k=${{ secrets.PH_HOOK_KEY }}" || true
