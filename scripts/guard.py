@@ -47,6 +47,33 @@ def rules():
     return [(name, re.compile(pat)) for name, pat in r]
 
 
+# Для машинных фидов (out/, data/) «локальный адрес» и «анонимная сеть» не
+# годятся: это ценовые числа, где подстрока «9150» попадается в дробной части
+# (например 87.915022) — 18.12.2026 из-за этого упал Guard в CI. В этих
+# каталогах ищем только настоящие секреты, ключи, почту и пути сервера.
+DATA_DIRS = ("out", "data")
+DATA_ONLY_RULES = {
+    "токен GitHub", "токен GitHub (fine-grained)", "ключ вида OpenAI",
+    "ключ AWS", "заголовок Authorization", "приватный ключ", "приватный путь",
+}
+
+
+def data_dir(rel):
+    p = rel.replace(os.sep, "/")
+    return any(p == d or p.startswith(d + "/") for d in DATA_DIRS)
+
+
+def text_hits(text, rel=None):
+    """[(позиция, имя правила)] по одному куску текста."""
+    out = list(email_hits(text))
+    for name, rx in rules():
+        if rel and data_dir(rel) and name not in DATA_ONLY_RULES:
+            continue
+        for m in rx.finditer(text):
+            out.append((m.start(), name))
+    return sorted(out)
+
+
 def email_hits(text):
     for m in re.finditer(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", text):
         val = m.group(0).lower()
@@ -55,15 +82,6 @@ def email_hits(text):
         if val.startswith("github-actions"):
             continue
         yield m.start(), "почта"
-
-
-def text_hits(text):
-    """[(позиция, имя правила)] по одному куску текста."""
-    out = list(email_hits(text))
-    for name, rx in rules():
-        for m in rx.finditer(text):
-            out.append((m.start(), name))
-    return sorted(out)
 
 
 def line_of(text, pos):
@@ -82,7 +100,7 @@ def scan_file(path, rel):
     except OSError:
         return []
     return sorted(set("%s:%d → %s" % (rel, line_of(body, p), name)
-                      for p, name in text_hits(body)))
+                      for p, name in text_hits(body, rel)))
 
 
 def walk(root):
