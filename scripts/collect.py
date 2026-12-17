@@ -28,13 +28,38 @@ import urllib.request
 # Aggregator endpoints (public APIs, no auth required).
 SRC_A = {
     "code": "A1",
+    "name": "polza",
     "list": "https://polza.ai/api/v1/models?include_providers=true",
 }
 SRC_B = {
     "code": "B2",
+    "name": "routerai",
     "list": "https://routerai.ru/api/v1/models",
     "detail": "https://routerai.ru/api/v1/models/%s/endpoints",
 }
+SRC_NAME = {SRC_A["code"]: SRC_A["name"], SRC_B["code"]: SRC_B["name"]}
+
+# Служебный слот -> имя метрики, как оно приходит от этого агрегатора.
+# Нужно только для записи в событие: внутри состояния слоты короткие и удобные.
+SLOT_RAW = {
+    SRC_A["code"]: {
+        "m1": "prompt_per_million", "m2": "completion_per_million",
+        "m3": "input_cache_read_per_million",
+        "m4": "input_cache_write_per_million", "m5": "tier_min",
+        "m6": "video_per_second", "m7": "per_request",
+        "m8": "audio_per_minute", "m9": "tts_per_million_characters",
+    },
+    SRC_B["code"]: {
+        "m1": "prompt", "m2": "completion", "m3": "input_cache_read",
+        "m4": "input_cache_write", "m5": "image", "m6": "seconds",
+        "m7": "request", "m8": "audio", "m9": "characters_per_million",
+    },
+}
+
+
+def slot_name(code, slot):
+    """Имя метрики агрегатора по служебному слоту (без кодов в событии)."""
+    return SLOT_RAW.get(code, {}).get(slot, slot)
 
 # Metric keys are mapped to opaque slots so that the feed stays generic.
 # m1 input tokens, m2 output tokens, m3 cached read, m4 cache write,
@@ -308,8 +333,9 @@ def diff_values(old, new, drift=DRIFT):
             pct = 999.0
         if pct >= drift:
             code, cid, pn, s = k.split("|", 3)
-            out.append({"e": "v_upd", "g": code, "c": cid, "p": pn,
-                        "m": s, "a": a, "b": b})
+            out.append({"e": "v_upd", "agg": SRC_NAME.get(code, code),
+                        "c": cid, "p": pn, "m": slot_name(code, s),
+                        "a": a, "b": b})
     return out
 
 
@@ -317,12 +343,12 @@ def diff_members(old, new):
     add, rem = [], []
     for k in set(new) - set(old):
         code, cid, pn, s = k.split("|", 3)
-        add.append({"e": "v_add", "g": code, "c": cid, "p": pn, "m": s,
-                    "b": new[k]})
+        add.append({"e": "v_add", "agg": SRC_NAME.get(code, code), "c": cid,
+                    "p": pn, "m": slot_name(code, s), "b": new[k]})
     for k in set(old) - set(new):
         code, cid, pn, s = k.split("|", 3)
-        rem.append({"e": "v_del", "g": code, "c": cid, "p": pn, "m": s,
-                    "a": old[k]})
+        rem.append({"e": "v_del", "agg": SRC_NAME.get(code, code), "c": cid,
+                    "p": pn, "m": slot_name(code, s), "a": old[k]})
     return add, rem
 
 
@@ -330,14 +356,14 @@ def diff_fields(old, new):
     add, rem, chg = [], [], []
     for k in set(new) - set(old):
         code, cid = k.split("|", 1)
-        add.append({"e": "i_add", "g": code, "c": cid})
+        add.append({"e": "i_add", "agg": SRC_NAME.get(code, code), "c": cid})
     for k in set(old) - set(new):
         code, cid = k.split("|", 1)
-        rem.append({"e": "i_del", "g": code, "c": cid})
+        rem.append({"e": "i_del", "agg": SRC_NAME.get(code, code), "c": cid})
     for k in set(old) & set(new):
         if old[k] != new[k]:
             code, cid = k.split("|", 1)
-            chg.append({"e": "i_upd", "g": code, "c": cid})
+            chg.append({"e": "i_upd", "agg": SRC_NAME.get(code, code), "c": cid})
     return add, rem, chg
 
 
