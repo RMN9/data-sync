@@ -1,5 +1,6 @@
 
 import concurrent.futures as cf
+import gzip
 import json
 import os
 import sys
@@ -46,12 +47,13 @@ SERVICE_KEYS = {"currency", "overrides", "discount", "markup", "min_price",
                 "max_price", "free", "trial"}
 
 DRIFT = 1.0
-WORKERS = 8
+WORKERS = 16
 RETRIES = 5
 RETRY_STATUSES = (429, 500, 502, 503, 504)
 RETRY_BACKOFF = 1.5
 UA = "snapshot/1.0"
 READ_TIMEOUT = 45
+ACCEPT_ENCODING = "gzip, deflate"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "out")
@@ -71,9 +73,16 @@ def get_json(url, timeout=READ_TIMEOUT, retries=None):
     err = None
     for attempt in range(attempts):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={
+                "User-Agent": UA,
+                "Accept-Encoding": ACCEPT_ENCODING,
+            })
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read().decode("utf-8"))
+                body = r.read()
+                enc = (r.headers.get("Content-Encoding") or "").lower()
+            if enc == "gzip":
+                body = gzip.decompress(body)
+            return json.loads(body.decode("utf-8"))
         except urllib.error.HTTPError as e:
             if e.code not in RETRY_STATUSES:
                 raise
