@@ -47,7 +47,7 @@ SERVICE_KEYS = {"currency", "overrides", "discount", "markup", "min_price",
                 "max_price", "free", "trial"}
 
 DRIFT = 1.0
-WORKERS = 16
+WORKERS = 8
 RETRIES = 5
 RETRY_STATUSES = (429, 500, 502, 503, 504)
 RETRY_BACKOFF = 1.5
