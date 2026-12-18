@@ -1,5 +1,5 @@
 {
- "t": 1797556696,
+ "t": 1797568400,
  "count": 472,
  "models": [
   {
@@ -8,9 +8,9 @@
    "name": "Mistral: Mistral 5 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000105",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000125"
+    "prompt": "0.000000084",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001"
    },
    "input_modalities": [
     "text",
@@ -26,9 +26,9 @@
    "name": "Mistral: Mistral 5 Nano",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000000525",
-    "completion": "0.00000015",
-    "input_cache_read": "0.00000000625"
+    "prompt": "0.000000042",
+    "completion": "0.00000012",
+    "input_cache_read": "0.000000005"
    },
    "input_modalities": [
     "text",
@@ -271,9 +271,9 @@
    "name": "Qwen: Qwen4 35B A3B (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000029",
-    "completion": "0.000000175",
-    "input_cache_read": "0.00000000145"
+    "prompt": "0.000000036",
+    "completion": "0.00000022",
+    "input_cache_read": "0.0000000018"
    },
    "input_modalities": [
     "text",
@@ -360,10 +360,9 @@
    "name": "Amazon Ergo",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.000003",
-    "web_search": "0.012",
-    "input_cache_read": "0.00000003"
+    "prompt": "0.00000078",
+    "completion": "0.00000234",
+    "input_cache_read": "0.00000002574"
    },
    "input_modalities": [
     "text"
@@ -378,9 +377,9 @@
    "name": "Amazon Ergo (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000006375",
-    "completion": "0.0000019875",
-    "input_cache_read": "0.00000002135625"
+    "prompt": "0.00000085",
+    "completion": "0.00000265",
+    "input_cache_read": "0.000000028475"
    },
    "input_modalities": [
     "text"
@@ -620,9 +619,9 @@
    "name": "Thinking Machines: Inkling 2 Mini",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000012"
+    "prompt": "0.00000002475",
+    "completion": "0.000000099",
+    "input_cache_read": "0.00000001176"
    },
    "input_modalities": [
     "text",
@@ -638,9 +637,9 @@
    "name": "Thinking Machines: Inkling 2 Mini (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000000241",
-    "completion": "0.0000000965",
-    "input_cache_read": "0.0000000113993"
+    "prompt": "0.00000006",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000002838"
    },
    "input_modalities": [
     "text",
@@ -2931,9 +2930,9 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000132",
-    "completion": "0.00000396",
-    "input_cache_read": "0.000000044",
+    "prompt": "0.00000066",
+    "completion": "0.00000198",
+    "input_cache_read": "0.000000022",
     "overrides": [
      {
       "utc_days": [
@@ -3864,9 +3863,9 @@
    "name": "Qwen: Qwen3.8 27B",
    "context_length": 1024000,
    "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.000003",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.00000004",
+    "completion": "0.00000135",
+    "input_cache_read": "0.000000018"
    },
    "input_modalities": [
     "text",
@@ -3902,9 +3901,9 @@
    "name": "Qwen: Qwen3.8 27B (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000125",
-    "input_cache_read": "0.00000001632"
+    "prompt": "0.000000075",
+    "completion": "0.00000156",
+    "input_cache_read": "0.0000000204"
    },
    "input_modalities": [
     "text",
@@ -4010,9 +4009,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000132",
-    "completion": "0.00000396",
-    "input_cache_read": "0.000000044",
+    "prompt": "0.00000066",
+    "completion": "0.00000198",
+    "input_cache_read": "0.000000022",
     "overrides": [
      {
       "utc_days": [
@@ -6062,9 +6061,9 @@
    "name": "Qwen: Qwen3.6 27B (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000249",
-    "completion": "0.00000243",
-    "input_cache_read": "0.00000009462"
+    "prompt": "0.00000031",
+    "completion": "0.00000304",
+    "input_cache_read": "0.0000001178"
    },
    "input_modalities": [
     "text",
@@ -6363,9 +6362,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000000765",
-    "completion": "0.0000002295",
-    "input_cache_read": "0.00000003825"
+    "prompt": "0.000000032878",
+    "completion": "0.000000120553",
+    "input_cache_read": "0.000000009225"
    },
    "input_modalities": [
     "image",
@@ -6400,9 +6399,9 @@
    "name": "Google: Gemma 4 26B A4B  (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000032",
-    "completion": "0.000000117",
-    "input_cache_read": "0.00000000864"
+    "prompt": "0.00000004",
+    "completion": "0.000000146",
+    "input_cache_read": "0.0000000108"
    },
    "input_modalities": [
     "image",
@@ -6455,9 +6454,9 @@
    "name": "Google: Gemma 4 31B (TEE)",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.000000096",
-    "completion": "0.000000296",
-    "input_cache_read": "0.00000005664"
+    "prompt": "0.00000012",
+    "completion": "0.00000037",
+    "input_cache_read": "0.0000000708"
    },
    "input_modalities": [
     "image",
@@ -6822,9 +6821,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000076",
-    "completion": "0.000000112",
-    "input_cache_read": "0.000000068"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "input_modalities": [
     "text",
@@ -7058,9 +7057,9 @@
    "name": "Qwen: Qwen3.5-27B (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000018",
-    "completion": "0.0000015",
-    "input_cache_read": "0.000000045"
+    "prompt": "0.000000225",
+    "completion": "0.00000188",
+    "input_cache_read": "0.00000005625"
    },
    "input_modalities": [
     "text",
