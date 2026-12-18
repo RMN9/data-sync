@@ -1,5 +1,5 @@
 {
- "t": 1797568400,
+ "t": 1797580110,
  "count": 472,
  "models": [
   {
@@ -253,8 +253,9 @@
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
    },
    "input_modalities": [
     "text",
@@ -2930,9 +2931,9 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
@@ -4009,9 +4010,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
