@@ -58,6 +58,7 @@ RETRY_STATUSES = (429, 500, 502, 503, 504)
 RETRY_BACKOFF = 1.5
 UA = "snapshot/1.0"
 READ_TIMEOUT = 45
+SRC_A_TIMEOUT = 90
 ACCEPT_ENCODING = "gzip, deflate"
 
 POOL = None
@@ -90,6 +91,13 @@ def _retryable(exc):
         return True
     return urllib3 is not None and isinstance(exc, urllib3.exceptions.HTTPError)
 
+def _drop_pool():
+    try:
+        if POOL is not None:
+            POOL.clear()
+    except Exception:
+        pass
+
 def get_json(url, timeout=READ_TIMEOUT, retries=None):
     attempts = RETRIES if retries is None else retries
     err = None
@@ -121,6 +129,7 @@ def get_json(url, timeout=READ_TIMEOUT, retries=None):
             if not _retryable(e):
                 raise
             err = e
+            _drop_pool()
         if attempt < attempts - 1:
             time.sleep(RETRY_BACKOFF * (attempt + 1))
     raise err
@@ -148,7 +157,7 @@ def to_float(v):
 
 def collect_a(prev=None):
     prev = prev or {}
-    raw = get_json(SRC_A["list"])
+    raw = get_json(SRC_A["list"], timeout=SRC_A_TIMEOUT)
     items = raw.get("data", raw) if isinstance(raw, dict) else raw
     out = {}
     for it in items:
