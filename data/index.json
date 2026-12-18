@@ -1,5 +1,5 @@
 {
- "t": 1797615197,
+ "t": 1797626897,
  "count": 475,
  "models": [
   {
@@ -42,6 +42,32 @@
     "web_search": "0.014",
     "internal_reasoning": "0.0000075",
     "input_cache_read": "0.000000075"
+   },
+   "input_modalities": [
+    "audio",
+    "file",
+    "image",
+    "text",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "google/gemini-helium:batch",
+   "canonical_slug": "google/gemini-helium-20261218",
+   "name": "Google: Gemini Helium (batch)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.00000075",
+    "completion": "0.00000375",
+    "image": "0.00000075",
+    "audio": "0.00000075",
+    "input_audio_cache": "0.0000000375",
+    "web_search": "0.014",
+    "internal_reasoning": "0.00000375",
+    "input_cache_read": "0.0000000375"
    },
    "input_modalities": [
     "audio",
@@ -167,8 +193,8 @@
    "context_length": 1048576,
    "pricing": {
     "prompt": "0.000000034",
-    "completion": "0.00000055",
-    "input_cache_read": "0.0000000135"
+    "completion": "0.0000006",
+    "input_cache_read": "0.0000000165"
    },
    "input_modalities": [
     "text",
@@ -202,9 +228,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.00000145",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.00000055",
+    "completion": "0.0000014",
+    "input_cache_read": "0.000000077"
    },
    "input_modalities": [
     "text",
@@ -470,32 +496,6 @@
    },
    "input_modalities": [
     "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "~google/gemini-hydrogen-latest",
-   "canonical_slug": "~google/gemini-hydrogen-latest",
-   "name": "Google: Gemini Hydrogen Latest",
-   "context_length": 1048576,
-   "pricing": {
-    "prompt": "0.0000015",
-    "completion": "0.0000075",
-    "image": "0.0000015",
-    "audio": "0.0000015",
-    "input_audio_cache": "0.000000075",
-    "web_search": "0.014",
-    "internal_reasoning": "0.0000075",
-    "input_cache_read": "0.000000075"
-   },
-   "input_modalities": [
-    "audio",
-    "file",
-    "image",
-    "text",
-    "video"
    ],
    "output_modalities": [
     "text"
@@ -3089,8 +3089,8 @@
    "context_length": 1048576,
    "pricing": {
     "prompt": "0.000000034",
-    "completion": "0.00000055",
-    "input_cache_read": "0.0000000135"
+    "completion": "0.0000006",
+    "input_cache_read": "0.0000000165"
    },
    "input_modalities": [
     "text",
@@ -3106,9 +3106,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000006",
-    "completion": "0.00000145",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.00000055",
+    "completion": "0.0000014",
+    "input_cache_read": "0.000000077"
    },
    "input_modalities": [
     "text",
@@ -6081,9 +6081,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "input_modalities": [
     "text",
@@ -6879,9 +6879,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000065",
+    "completion": "0.000000095",
+    "input_cache_read": "0.000000058"
    },
    "input_modalities": [
     "text",
