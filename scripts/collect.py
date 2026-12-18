@@ -47,10 +47,11 @@ SERVICE_KEYS = {"currency", "overrides", "discount", "markup", "min_price",
 
 DRIFT = 1.0
 WORKERS = 8
-RETRIES = 3
+RETRIES = 5
 RETRY_STATUSES = (429, 500, 502, 503, 504)
 RETRY_BACKOFF = 1.5
 UA = "snapshot/1.0"
+READ_TIMEOUT = 45
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "out")
@@ -65,8 +66,9 @@ MIN_EXPECTED = 100
 def log(*a):
     print(*a, flush=True)
 
-def get_json(url, timeout=60, retries=None):
+def get_json(url, timeout=READ_TIMEOUT, retries=None):
     attempts = RETRIES if retries is None else retries
+    err = None
     for attempt in range(attempts):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -76,7 +78,8 @@ def get_json(url, timeout=60, retries=None):
             if e.code not in RETRY_STATUSES:
                 raise
             err = e
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
+        except (urllib.error.URLError, TimeoutError, OSError,
+                json.JSONDecodeError) as e:
             err = e
         if attempt < attempts - 1:
             time.sleep(RETRY_BACKOFF * (attempt + 1))
@@ -149,16 +152,16 @@ def collect_a(prev=None):
     return out
 
 def _detail(slug):
-    for attempt in range(RETRIES):
+    for attempt in range(2):
         try:
             return get_json(SRC_B["detail"] % slug)
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):
                 return {"data": {"endpoints": []}}
-            if attempt < RETRIES - 1:
+            if attempt < 1:
                 time.sleep(1.5 * (attempt + 1))
         except Exception:
-            if attempt < RETRIES - 1:
+            if attempt < 1:
                 time.sleep(1.5 * (attempt + 1))
     return None
 
