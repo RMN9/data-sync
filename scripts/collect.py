@@ -8,6 +8,11 @@ import time
 import urllib.error
 import urllib.request
 
+try:
+    import urllib3
+except ImportError:
+    urllib3 = None
+
 SRC_A = {
     "code": "polza",
     "name": "polza",
@@ -55,6 +60,15 @@ UA = "snapshot/1.0"
 READ_TIMEOUT = 45
 ACCEPT_ENCODING = "gzip, deflate"
 
+POOL = None
+try:
+    if urllib3 is not None:
+        POOL = urllib3.PoolManager(num_pools=WORKERS, maxsize=WORKERS,
+                                   block=False, timeout=READ_TIMEOUT,
+                                   retries=False)
+except Exception:
+    POOL = None
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "out")
 os.makedirs(OUT, exist_ok=True)
@@ -68,27 +82,44 @@ MIN_EXPECTED = 100
 def log(*a):
     print(*a, flush=True)
 
+def _retryable(exc):
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code in RETRY_STATUSES
+    if isinstance(exc, (urllib.error.URLError, TimeoutError, OSError,
+                        json.JSONDecodeError)):
+        return True
+    return urllib3 is not None and isinstance(exc, urllib3.exceptions.HTTPError)
+
 def get_json(url, timeout=READ_TIMEOUT, retries=None):
     attempts = RETRIES if retries is None else retries
     err = None
     for attempt in range(attempts):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": UA,
-                "Accept-Encoding": ACCEPT_ENCODING,
-            })
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                body = r.read()
+            if POOL is not None:
+                r = POOL.request("GET", url, retries=False, timeout=timeout,
+                                 headers={"User-Agent": UA,
+                                          "Accept-Encoding": ACCEPT_ENCODING})
+                body = r.data
+                status = r.status
                 enc = (r.headers.get("Content-Encoding") or "").lower()
-            if enc == "gzip":
+                if status >= 400:
+                    r.release_conn()
+                    raise urllib.error.HTTPError(url, status, "", {}, None)
+                r.release_conn()
+            else:
+                req = urllib.request.Request(url, headers={
+                    "User-Agent": UA,
+                    "Accept-Encoding": ACCEPT_ENCODING,
+                })
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    body = r.read()
+                    enc = (r.headers.get("Content-Encoding") or "").lower()
+            if enc == "gzip" and body[:2] == b"\x1f\x8b":
                 body = gzip.decompress(body)
             return json.loads(body.decode("utf-8"))
-        except urllib.error.HTTPError as e:
-            if e.code not in RETRY_STATUSES:
+        except Exception as e:
+            if not _retryable(e):
                 raise
-            err = e
-        except (urllib.error.URLError, TimeoutError, OSError,
-                json.JSONDecodeError) as e:
             err = e
         if attempt < attempts - 1:
             time.sleep(RETRY_BACKOFF * (attempt + 1))
