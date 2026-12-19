@@ -1,6 +1,6 @@
 {
- "t": 1797626897,
- "count": 475,
+ "t": 1797638595,
+ "count": 477,
  "models": [
   {
    "id": "~google/gemini-helium-latest",
@@ -349,9 +349,8 @@
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000006",
-    "completion": "0.00000036",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.00000002",
+    "completion": "0.00000015"
    },
    "input_modalities": [
     "text",
@@ -368,9 +367,9 @@
    "name": "Qwen: Qwen4 35B A3B (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000036",
-    "completion": "0.00000022",
-    "input_cache_read": "0.0000000018"
+    "prompt": "0.000000029",
+    "completion": "0.000000175",
+    "input_cache_read": "0.00000000145"
    },
    "input_modalities": [
     "text",
@@ -4694,6 +4693,25 @@
    ]
   },
   {
+   "id": "moonshotai/kimi-k3:tee",
+   "canonical_slug": "moonshotai/kimi-k3-20260715",
+   "name": "MoonshotAI: Kimi K3 (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.00000185",
+    "completion": "0.0000095",
+    "input_cache_read": "0.000000140045"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "meta/muse-spark-1.1",
    "canonical_slug": "meta/muse-spark-1.1-20260709",
    "name": "Meta: Muse Spark 1.1",
@@ -5974,6 +5992,25 @@
    ]
   },
   {
+   "id": "~moonshotai/kimi-latest:tee",
+   "canonical_slug": "~moonshotai/kimi-latest",
+   "name": "MoonshotAI: Kimi Latest (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.00000185",
+    "completion": "0.0000095",
+    "input_cache_read": "0.000000140045"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "~google/gemini-flash-latest",
    "canonical_slug": "~google/gemini-flash-latest",
    "name": "Google: Gemini Flash Latest",
@@ -6081,9 +6118,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000111",
+    "completion": "0.000000835",
+    "input_cache_read": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -6420,9 +6457,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000032878",
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225"
+    "prompt": "0.00000005625",
+    "completion": "0.00000016875",
+    "input_cache_read": "0.000000028125"
    },
    "input_modalities": [
     "image",
@@ -6457,9 +6494,9 @@
    "name": "Google: Gemma 4 26B A4B  (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.000000146",
-    "input_cache_read": "0.0000000108"
+    "prompt": "0.000000032",
+    "completion": "0.000000117",
+    "input_cache_read": "0.00000000864"
    },
    "input_modalities": [
     "image",
@@ -6510,11 +6547,11 @@
    "id": "google/gemma-4-31b-it:tee",
    "canonical_slug": "google/gemma-4-31b-it-20260402",
    "name": "Google: Gemma 4 31B (TEE)",
-   "context_length": 131072,
+   "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.00000037",
-    "input_cache_read": "0.0000000708"
+    "prompt": "0.000000096",
+    "completion": "0.000000296",
+    "input_cache_read": "0.00000005664"
    },
    "input_modalities": [
     "image",
@@ -6879,9 +6916,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000065",
-    "completion": "0.000000095",
-    "input_cache_read": "0.000000058"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "input_modalities": [
     "text",
