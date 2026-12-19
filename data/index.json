@@ -1,7 +1,40 @@
 {
- "t": 1797650310,
- "count": 475,
+ "t": 1797661995,
+ "count": 477,
  "models": [
+  {
+   "id": "prime-intellect/intellect-4",
+   "canonical_slug": "prime-intellect/intellect-4-20261218",
+   "name": "Prime Intellect: INTELLECT-4",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.0000004",
+    "input_cache_read": "0.00000001"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "canonical_slug": "prime-intellect/intellect-4-20261218",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "~google/gemini-helium-latest",
    "canonical_slug": "~google/gemini-helium-latest",
@@ -192,90 +225,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
-    "overrides": [
-     {
-      "utc_days": [
-       "saturday",
-       "sunday"
-      ],
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 0,
-      "utc_end": 100,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 100,
-      "utc_end": 400,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 400,
-      "utc_end": 600,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 600,
-      "utc_end": 1000,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 1000,
-      "utc_end": 0,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     }
-    ]
+    "prompt": "0.000000034",
+    "completion": "0.00000075",
+    "input_cache_read": "0.0000000165"
    },
    "input_modalities": [
     "text",
@@ -291,9 +243,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000015",
-    "input_cache_read": "0"
+    "prompt": "0.000000048",
+    "completion": "0.00000019",
+    "input_cache_read": "0.000000002"
    },
    "input_modalities": [
     "text",
@@ -3185,90 +3137,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
-    "overrides": [
-     {
-      "utc_days": [
-       "saturday",
-       "sunday"
-      ],
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 0,
-      "utc_end": 100,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 100,
-      "utc_end": 400,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 400,
-      "utc_end": 600,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 600,
-      "utc_end": 1000,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 1000,
-      "utc_end": 0,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     }
-    ]
+    "prompt": "0.000000034",
+    "completion": "0.00000075",
+    "input_cache_read": "0.0000000165"
    },
    "input_modalities": [
     "text",
@@ -6297,9 +6168,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.000000111",
+    "completion": "0.000000835",
+    "input_cache_read": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -7078,9 +6949,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000053",
+    "completion": "0.000000077",
+    "input_cache_read": "0.000000047"
    },
    "input_modalities": [
     "text",
@@ -9476,8 +9347,7 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000045",
-    "input_cache_read": "0.00000004"
+    "completion": "0.00000016"
    },
    "input_modalities": [
     "text",
@@ -9675,8 +9545,8 @@
    "name": "DeepSeek: DeepSeek V3",
    "context_length": 163840,
    "pricing": {
-    "prompt": "0.00000032",
-    "completion": "0.00000089"
+    "prompt": "0.0000002574",
+    "completion": "0.0000010287"
    },
    "input_modalities": [
     "text"
