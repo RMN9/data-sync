@@ -1,6 +1,6 @@
 {
- "t": 1797661995,
- "count": 477,
+ "t": 1797673697,
+ "count": 479,
  "models": [
   {
    "id": "prime-intellect/intellect-4",
@@ -30,6 +30,25 @@
    },
    "input_modalities": [
     "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "meta/muse-glimmer-1.5",
+   "canonical_slug": "meta/muse-glimmer-1.5-20261218",
+   "name": "Meta: Muse Glimmer 1.5",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000004"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
    ],
    "output_modalities": [
     "text"
@@ -225,9 +244,90 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.00000075",
-    "input_cache_read": "0.0000000165"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ],
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 0,
+      "utc_end": 100,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 100,
+      "utc_end": 400,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 400,
+      "utc_end": 600,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 600,
+      "utc_end": 1000,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 1000,
+      "utc_end": 0,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     }
+    ]
    },
    "input_modalities": [
     "text",
@@ -243,9 +343,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000048",
-    "completion": "0.00000019",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.00000005",
+    "completion": "0.00000015",
+    "input_cache_read": "0"
    },
    "input_modalities": [
     "text",
@@ -384,6 +484,25 @@
    "pricing": {
     "prompt": "0.00000002",
     "completion": "0.00000015"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b:batch",
+   "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+   "name": "Qwen: Qwen4 35B A3B (batch)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.00000003",
+    "completion": "0.00000018",
+    "input_cache_read": "0.000000002"
    },
    "input_modalities": [
     "text",
@@ -3137,9 +3256,90 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.00000075",
-    "input_cache_read": "0.0000000165"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ],
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 0,
+      "utc_end": 100,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 100,
+      "utc_end": 400,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 400,
+      "utc_end": 600,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 600,
+      "utc_end": 1000,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 1000,
+      "utc_end": 0,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     }
+    ]
    },
    "input_modalities": [
     "text",
@@ -6168,9 +6368,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000111",
-    "completion": "0.000000835",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "input_modalities": [
     "text",
@@ -6949,9 +7149,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000053",
-    "completion": "0.000000077",
-    "input_cache_read": "0.000000047"
+    "prompt": "0.000000056",
+    "completion": "0.000000082",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text",
