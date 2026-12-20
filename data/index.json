@@ -1,5 +1,5 @@
 {
- "t": 1797778996,
+ "t": 1797790697,
  "count": 479,
  "models": [
   {
@@ -262,9 +262,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000015",
-    "input_cache_read": "0"
+    "prompt": "0.000000045",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000002"
    },
    "input_modalities": [
     "text",
@@ -1847,9 +1847,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -9319,8 +9319,9 @@
    "name": "Google: Gemma 3 4B",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.0000001"
+    "prompt": "0.00000004",
+    "completion": "0.00000005",
+    "input_cache_read": "0.00000002"
    },
    "input_modalities": [
     "text",
