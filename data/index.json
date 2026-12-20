@@ -1,5 +1,5 @@
 {
- "t": 1797720496,
+ "t": 1797732204,
  "count": 479,
  "models": [
   {
@@ -1846,9 +1846,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -1881,9 +1881,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000004",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.000000098",
+    "completion": "0.000000294",
+    "input_cache_read": "0.00000000294"
    },
    "input_modalities": [
     "text",
@@ -7186,9 +7186,9 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000065",
-    "completion": "0.00000075",
-    "input_cache_read": "0.0000000325"
+    "prompt": "0.00000015",
+    "completion": "0.000001",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text",
@@ -7604,9 +7604,8 @@
    "name": "MoonshotAI: Kimi K2.5",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000025",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.0000006",
+    "completion": "0.000003"
    },
    "input_modalities": [
     "text",
@@ -9385,7 +9384,8 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000016"
+    "completion": "0.00000045",
+    "input_cache_read": "0.00000004"
    },
    "input_modalities": [
     "text",
