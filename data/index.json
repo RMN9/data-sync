@@ -1,5 +1,5 @@
 {
- "t": 1797802410,
+ "t": 1797814095,
  "count": 479,
  "models": [
   {
@@ -263,7 +263,7 @@
    "context_length": 1048576,
    "pricing": {
     "prompt": "0.000000045",
-    "completion": "0.000000109",
+    "completion": "0.000000151",
     "input_cache_read": "0.000000002"
    },
    "input_modalities": [
@@ -4310,9 +4310,9 @@
    "name": "NVIDIA: Nemotron 3.5 Lightning",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.000000096",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.000000025",
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000005"
    },
    "input_modalities": [
     "text"
@@ -6207,9 +6207,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000111",
-    "completion": "0.000000835",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "input_modalities": [
     "text",
@@ -7605,9 +7605,9 @@
    "name": "MoonshotAI: Kimi K2.5",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.0000025",
-    "input_cache_read": "0.00000015"
+    "prompt": "0.0000006",
+    "completion": "0.000003",
+    "input_cache_read": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -8922,8 +8922,9 @@
    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.00000055"
+    "prompt": "0.00000014",
+    "completion": "0.0000008",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text"
@@ -9319,9 +9320,8 @@
    "name": "Google: Gemma 3 4B",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.00000005",
+    "completion": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -9387,8 +9387,7 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000045",
-    "input_cache_read": "0.00000004"
+    "completion": "0.00000016"
    },
    "input_modalities": [
     "text",
