@@ -1,6 +1,6 @@
 {
- "t": 1797814095,
- "count": 479,
+ "t": 1797825795,
+ "count": 480,
  "models": [
   {
    "id": "prime-intellect/intellect-4",
@@ -244,9 +244,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.0000006",
-    "input_cache_read": "0.0000000165"
+    "prompt": "0.000000032",
+    "completion": "0.00000035",
+    "input_cache_read": "0.0000000089"
    },
    "input_modalities": [
     "text",
@@ -263,7 +263,7 @@
    "context_length": 1048576,
    "pricing": {
     "prompt": "0.000000045",
-    "completion": "0.000000151",
+    "completion": "0.000000191",
     "input_cache_read": "0.000000002"
    },
    "input_modalities": [
@@ -1345,6 +1345,24 @@
    ]
   },
   {
+   "id": "thinkingmachines/inkling-2-small:tee",
+   "canonical_slug": "thinkingmachines/inkling-2-small-20261107",
+   "name": "Thinking Machines: Inkling 2 Small (TEE)",
+   "context_length": 524288,
+   "pricing": {
+    "prompt": "0.0000003",
+    "completion": "0.000001",
+    "input_cache_read": "0.00000003"
+   },
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "anthropic/claude-fable-5.2",
    "canonical_slug": "anthropic/claude-fable-5.2-20261109",
    "name": "Anthropic: Claude Fable 5.2",
@@ -1847,9 +1865,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -3078,9 +3096,9 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
@@ -3176,9 +3194,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000034",
-    "completion": "0.0000006",
-    "input_cache_read": "0.0000000165"
+    "prompt": "0.000000032",
+    "completion": "0.00000035",
+    "input_cache_read": "0.0000000089"
    },
    "input_modalities": [
     "text",
@@ -3415,9 +3433,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000048",
-    "input_cache_read": "0.000000018"
+    "prompt": "0.00000013",
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002"
    },
    "input_modalities": [
     "text",
@@ -4048,9 +4066,9 @@
    "name": "Qwen: Qwen3.8 27B (TEE)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.00000156",
-    "input_cache_read": "0.0000000204"
+    "prompt": "0.00000004",
+    "completion": "0.00000125",
+    "input_cache_read": "0.00000001632"
    },
    "input_modalities": [
     "text",
@@ -4156,9 +4174,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
@@ -6207,9 +6225,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.000000111",
+    "completion": "0.000000835",
+    "input_cache_read": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -6372,7 +6390,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000881228",
+    "prompt": "0.000000888188",
     "completion": "0.0000015082",
     "input_cache_read": "0.0000002"
    },
