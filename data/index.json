@@ -1,7 +1,34 @@
 {
- "t": 1797884297,
- "count": 487,
+ "t": 1797895996,
+ "count": 488,
  "models": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "canonical_slug": "openai/gpt-6.2-cyber-20261221",
+   "name": "OpenAI: GPT-6.2 Cyber",
+   "context_length": 1050000,
+   "pricing": {
+    "prompt": "0.00004",
+    "completion": "0.0002",
+    "input_cache_read": "0.000002",
+    "input_cache_write": "0.00005",
+    "overrides": [
+     {
+      "min_prompt_tokens": 272000,
+      "prompt": "0.00008",
+      "completion": "0.0003",
+      "input_cache_read": "0.000004",
+      "input_cache_write": "0.0001"
+     }
+    ]
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "anthropic/claude-opus-5.6",
    "canonical_slug": "anthropic/claude-opus-5.6-20261221",
@@ -6361,9 +6388,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "input_modalities": [
     "text",
@@ -6526,9 +6553,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000078599",
-    "completion": "0.0000015652",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.00000069473",
+    "completion": "0.000001531",
+    "input_cache_read": "0.00000021"
    },
    "input_modalities": [
     "text"
@@ -7142,9 +7169,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000081",
-    "completion": "0.000000119",
-    "input_cache_read": "0.000000073"
+    "prompt": "0.000000083",
+    "completion": "0.000000122",
+    "input_cache_read": "0.000000075"
    },
    "input_modalities": [
     "text",
