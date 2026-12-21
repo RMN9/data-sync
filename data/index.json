@@ -1,7 +1,71 @@
 {
- "t": 1797872611,
- "count": 484,
+ "t": 1797884297,
+ "count": 487,
  "models": [
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+   "name": "Anthropic: Claude Opus 5.6",
+   "context_length": 1000000,
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000002",
+    "input_cache_write": "0.000005",
+    "input_cache_write_1h": "0.000008"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+   "name": "Anthropic: Claude Sonnet 5.6",
+   "context_length": 1000000,
+   "pricing": {
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000001",
+    "input_cache_write": "0.0000025",
+    "input_cache_write_1h": "0.000004"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "subquadratic/subq-savant-1.5",
+   "canonical_slug": "subquadratic/subq-savant-1.5-20261221",
+   "name": "Subquadratic: SubQ Savant 1.5",
+   "context_length": 4194304,
+   "pricing": {
+    "prompt": "0.00000005",
+    "completion": "0.00000025",
+    "image_token": "0.0000001",
+    "input_cache_read": "0.000000005"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "prime-intellect/intellect-4",
    "canonical_slug": "prime-intellect/intellect-4-20261218",
@@ -6297,9 +6361,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000117",
-    "completion": "0.000000878",
-    "input_cache_read": "0.000000105"
+    "prompt": "0.00000012",
+    "completion": "0.0000009",
+    "input_cache_read": "0.000000108"
    },
    "input_modalities": [
     "text",
@@ -6462,8 +6526,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000087725",
-    "completion": "0.0000015082",
+    "prompt": "0.00000078599",
+    "completion": "0.0000015652",
     "input_cache_read": "0.0000002"
    },
    "input_modalities": [
@@ -6636,9 +6700,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "input_modalities": [
     "image",
@@ -7078,9 +7142,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000085",
-    "completion": "0.000000125",
-    "input_cache_read": "0.0000000765"
+    "prompt": "0.000000081",
+    "completion": "0.000000119",
+    "input_cache_read": "0.000000073"
    },
    "input_modalities": [
     "text",
@@ -9029,8 +9093,8 @@
    "name": "Venice: Uncensored",
    "context_length": 128000,
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000009"
+    "prompt": "0.0000001",
+    "completion": "0.00000045"
    },
    "input_modalities": [
     "text"
