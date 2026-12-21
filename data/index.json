@@ -1,6 +1,6 @@
 {
- "t": 1797849197,
- "count": 480,
+ "t": 1797860897,
+ "count": 482,
  "models": [
   {
    "id": "prime-intellect/intellect-4",
@@ -263,7 +263,7 @@
    "context_length": 1048576,
    "pricing": {
     "prompt": "0.000000045",
-    "completion": "0.000000191",
+    "completion": "0.000000196",
     "input_cache_read": "0.000000002"
    },
    "input_modalities": [
@@ -3957,6 +3957,23 @@
    ]
   },
   {
+   "id": "~z-ai/glm-latest:tee",
+   "canonical_slug": "~z-ai/glm-latest",
+   "name": "Z.ai: GLM Latest (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.0000018",
+    "completion": "0.00000575",
+    "input_cache_read": "0.00000045"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "tencent/hy-mt2-7b",
    "canonical_slug": "tencent/hy-mt2-7b-20260521",
    "name": "Tencent: Hy-MT2-7B",
@@ -4014,6 +4031,23 @@
    "pricing": {
     "prompt": "0",
     "completion": "0"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "z-ai/glm-5.3:tee",
+   "canonical_slug": "z-ai/glm-5.3-20260816",
+   "name": "Z.ai: GLM 5.3 (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.0000018",
+    "completion": "0.00000575",
+    "input_cache_read": "0.00000045"
    },
    "input_modalities": [
     "text"
@@ -7006,9 +7040,9 @@
    "name": "Qwen: Qwen3.5-9B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.00000011",
-    "input_cache_read": "0.000000067"
+    "prompt": "0.000000085",
+    "completion": "0.000000125",
+    "input_cache_read": "0.0000000765"
    },
    "input_modalities": [
     "text",
