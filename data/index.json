@@ -1,6 +1,6 @@
 {
- "t": 1797860897,
- "count": 482,
+ "t": 1797872611,
+ "count": 484,
  "models": [
   {
    "id": "prime-intellect/intellect-4",
@@ -650,6 +650,25 @@
     "prompt": "0.0000002298",
     "completion": "0.000008991",
     "input_cache_read": "0.00000017205"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "~moonshotai/kimi-pro-latest:tee",
+   "canonical_slug": "~moonshotai/kimi-pro-latest",
+   "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000004"
    },
    "input_modalities": [
     "text",
@@ -1860,14 +1879,33 @@
    ]
   },
   {
+   "id": "moonshotai/kimi-k3.1-pro:tee",
+   "canonical_slug": "moonshotai/kimi-k3.1-pro-20261023",
+   "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.00002",
+    "input_cache_read": "0.0000004"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "minimax/minimax-m3.1-flash",
    "canonical_slug": "minimax/minimax-m3.1-flash-20261019",
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -6259,9 +6297,9 @@
    "name": "Qwen: Qwen3.6 35B A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000012",
-    "completion": "0.0000009",
-    "input_cache_read": "0.000000108"
+    "prompt": "0.000000117",
+    "completion": "0.000000878",
+    "input_cache_read": "0.000000105"
    },
    "input_modalities": [
     "text",
@@ -6424,7 +6462,7 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000888188",
+    "prompt": "0.00000087725",
     "completion": "0.0000015082",
     "input_cache_read": "0.0000002"
    },
