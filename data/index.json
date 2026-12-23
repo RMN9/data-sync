@@ -1,6 +1,6 @@
 {
- "t": 1797990495,
- "count": 487,
+ "t": 1798002197,
+ "count": 488,
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -363,90 +363,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006",
-    "overrides": [
-     {
-      "utc_days": [
-       "saturday",
-       "sunday"
-      ],
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 0,
-      "utc_end": 100,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 100,
-      "utc_end": 400,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 400,
-      "utc_end": 600,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 600,
-      "utc_end": 1000,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 1000,
-      "utc_end": 0,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     }
-    ]
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000012"
    },
    "input_modalities": [
     "text",
@@ -462,8 +381,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.000000155",
+    "prompt": "0.000000039",
+    "completion": "0.000000149",
     "input_cache_read": "0.000000002"
    },
    "input_modalities": [
@@ -564,6 +483,28 @@
     "completion": "0.0000075",
     "image_output": "0.00003",
     "web_search": "0.014"
+   },
+   "input_modalities": [
+    "image",
+    "text"
+   ],
+   "output_modalities": [
+    "image",
+    "text"
+   ]
+  },
+  {
+   "id": "google/gemini-nano-banana-3:batch",
+   "canonical_slug": "google/gemini-nano-banana-3-20261208",
+   "name": "Google: Nano Banana 3 (batch)",
+   "context_length": 131072,
+   "pricing": {
+    "prompt": "0.00000075",
+    "completion": "0.00000375",
+    "image_output": "0.000015",
+    "web_search": "0.014",
+    "input_cache_read": "0.000000075",
+    "input_cache_write": "0"
    },
    "input_modalities": [
     "image",
@@ -994,9 +935,9 @@
    "name": "Thinking Machines: Inkling 2 Mini",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000002475",
-    "completion": "0.000000099",
-    "input_cache_read": "0.00000001176"
+    "prompt": "0.00000006",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000012"
    },
    "input_modalities": [
     "text",
@@ -3353,9 +3294,9 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000132",
-    "completion": "0.00000396",
-    "input_cache_read": "0.000000044",
+    "prompt": "0.00000066",
+    "completion": "0.00000198",
+    "input_cache_read": "0.000000022",
     "overrides": [
      {
       "utc_days": [
@@ -3451,90 +3392,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006",
-    "overrides": [
-     {
-      "utc_days": [
-       "saturday",
-       "sunday"
-      ],
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 0,
-      "utc_end": 100,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 100,
-      "utc_end": 400,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 400,
-      "utc_end": 600,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 600,
-      "utc_end": 1000,
-      "prompt": "0.0000003",
-      "completion": "0.0000012",
-      "input_cache_read": "0.000000006"
-     },
-     {
-      "utc_days": [
-       "monday",
-       "tuesday",
-       "wednesday",
-       "thursday",
-       "friday"
-      ],
-      "utc_start": 1000,
-      "utc_end": 0,
-      "prompt": "0.00000015",
-      "completion": "0.0000006",
-      "input_cache_read": "0.000000003"
-     }
-    ]
+    "prompt": "0.000000034",
+    "completion": "0.00000046",
+    "input_cache_read": "0.000000012"
    },
    "input_modalities": [
     "text",
@@ -4100,9 +3960,9 @@
    "name": "Z.ai: GLM Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000011",
-    "completion": "0.0000006",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.000000075",
+    "completion": "0.00000025",
+    "input_cache_read": "0.000000015"
    },
    "input_modalities": [
     "text",
@@ -4158,9 +4018,9 @@
    "name": "Z.ai: GLM 5.3 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000011",
-    "completion": "0.0000006",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.000000075",
+    "completion": "0.00000025",
+    "input_cache_read": "0.000000015"
    },
    "input_modalities": [
     "text",
@@ -4546,9 +4406,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000132",
-    "completion": "0.00000396",
-    "input_cache_read": "0.000000044",
+    "prompt": "0.00000066",
+    "completion": "0.00000198",
+    "input_cache_read": "0.000000022",
     "overrides": [
      {
       "utc_days": [
@@ -5809,9 +5669,9 @@
    "name": "Z.ai: GLM 5.2",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000061306",
-    "completion": "0.00000192676",
-    "input_cache_read": "0.000000113854"
+    "prompt": "0.00000062",
+    "completion": "0.00000242",
+    "input_cache_read": "0.00000014"
    },
    "input_modalities": [
     "text"
