@@ -1,6 +1,6 @@
 {
- "t": 1797978799,
- "count": 488,
+ "t": 1797990495,
+ "count": 487,
  "models": [
   {
    "id": "openai/gpt-6.2-cyber",
@@ -358,30 +358,14 @@
    ]
   },
   {
-   "id": "scaledown/toolcall-fast",
-   "canonical_slug": "scaledown/toolcall-fast-20261215",
-   "name": "ScaleDown: Toolcall Fast",
-   "context_length": 100000,
-   "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0"
-   },
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "canonical_slug": "deepseek/deepseek-v4.1-flash-20261214",
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006",
     "overrides": [
      {
       "utc_days": [
@@ -478,8 +462,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000045",
-    "completion": "0.000000174",
+    "prompt": "0.00000004",
+    "completion": "0.000000155",
     "input_cache_read": "0.000000002"
    },
    "input_modalities": [
@@ -761,8 +745,8 @@
    "name": "Amazon Ergo (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000485",
-    "completion": "0.000001466",
+    "prompt": "0.000000448",
+    "completion": "0.000001357",
     "input_cache_read": "0.000000015"
    },
    "input_modalities": [
@@ -1649,7 +1633,9 @@
    "pricing": {
     "prompt": "0.0000001",
     "completion": "0.0000005",
-    "input_cache_read": "0.000000004"
+    "web_search": "0.0025",
+    "input_cache_read": "0.000000004",
+    "input_cache_write": "0.000000125"
    },
    "input_modalities": [
     "text",
@@ -2136,9 +2122,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -3367,9 +3353,9 @@
    "name": "DeepSeek: DeepSeek Pro Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
@@ -3465,9 +3451,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006",
     "overrides": [
      {
       "utc_days": [
@@ -4560,9 +4546,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0813",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000066",
-    "completion": "0.00000198",
-    "input_cache_read": "0.000000022",
+    "prompt": "0.00000132",
+    "completion": "0.00000396",
+    "input_cache_read": "0.000000044",
     "overrides": [
      {
       "utc_days": [
@@ -5514,18 +5500,18 @@
    "name": "OpenAI: GPT-5.6 Sol",
    "context_length": 1050000,
    "pricing": {
-    "prompt": "0.000005",
-    "completion": "0.00003",
+    "prompt": "0.0000055",
+    "completion": "0.000033",
     "web_search": "0.01",
-    "input_cache_read": "0.0000005",
-    "input_cache_write": "0.00000625",
+    "input_cache_read": "0.00000055",
+    "input_cache_write": "0.000006875",
     "overrides": [
      {
       "min_prompt_tokens": 272000,
-      "prompt": "0.00001",
-      "completion": "0.000045",
-      "input_cache_read": "0.000001",
-      "input_cache_write": "0.0000125"
+      "prompt": "0.000011",
+      "completion": "0.0000495",
+      "input_cache_read": "0.0000011",
+      "input_cache_write": "0.00001375"
      }
     ]
    },
@@ -5823,9 +5809,9 @@
    "name": "Z.ai: GLM 5.2",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000062",
-    "completion": "0.00000242",
-    "input_cache_read": "0.00000014"
+    "prompt": "0.00000061306",
+    "completion": "0.00000192676",
+    "input_cache_read": "0.000000113854"
    },
    "input_modalities": [
     "text"
@@ -6759,9 +6745,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000069135",
-    "completion": "0.0000015451",
-    "input_cache_read": "0.00000021"
+    "prompt": "0.000000888188",
+    "completion": "0.0000015082",
+    "input_cache_read": "0.0000002"
    },
    "input_modalities": [
     "text"
@@ -6899,9 +6885,9 @@
    "name": "Z.ai: GLM 5.1",
    "context_length": 204800,
    "pricing": {
-    "prompt": "0.00000125",
-    "completion": "0.000004",
-    "input_cache_read": "0.0000002"
+    "prompt": "0.000000966",
+    "completion": "0.000003036",
+    "input_cache_read": "0.0000001794"
    },
    "input_modalities": [
     "text"
@@ -7574,9 +7560,9 @@
    "name": "Qwen: Qwen3.5-35B-A3B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000065",
-    "completion": "0.00000075",
-    "input_cache_read": "0.0000000325"
+    "prompt": "0.00000015",
+    "completion": "0.000001",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text",
@@ -8926,9 +8912,8 @@
    "name": "Qwen: Qwen3 Next 80B A3B Instruct",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.0000011",
-    "input_cache_read": "0.00000007"
+    "prompt": "0.00000009",
+    "completion": "0.0000011"
    },
    "input_modalities": [
     "text"
@@ -9740,8 +9725,7 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000045",
-    "input_cache_read": "0.00000004"
+    "completion": "0.00000016"
    },
    "input_modalities": [
     "text",
