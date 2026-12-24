@@ -1,7 +1,25 @@
 {
- "t": 1798084095,
- "count": 489,
+ "t": 1798095797,
+ "count": 490,
  "models": [
+  {
+   "id": "tencent/hy4.1-flash",
+   "canonical_slug": "tencent/hy4.1-flash-20261224",
+   "name": "Tencent: Hy4.1 flash",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.000000035",
+    "completion": "0.0000001405",
+    "input_cache_read": "0.0000000015"
+   },
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "openai/gpt-6.2-cyber",
    "canonical_slug": "openai/gpt-6.2-cyber-20261221",
@@ -702,8 +720,8 @@
    "name": "Amazon Ergo (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000485",
-    "completion": "0.000001466",
+    "prompt": "0.0000005",
+    "completion": "0.00000133",
     "input_cache_read": "0.000000015"
    },
    "input_modalities": [
@@ -1314,9 +1332,9 @@
    "name": "Tencent: Hy4 flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.000000281",
-    "input_cache_read": "0.000000003"
+    "prompt": "0.000000035",
+    "completion": "0.0000001405",
+    "input_cache_read": "0.0000000015"
    },
    "input_modalities": [
     "text",
@@ -5784,9 +5802,9 @@
    "name": "NVIDIA: Nemotron 3 Ultra",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000025",
-    "completion": "0.000002",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.00000006"
    },
    "input_modalities": [
     "text"
@@ -6793,9 +6811,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000006375",
-    "completion": "0.00000019125",
-    "input_cache_read": "0.000000031875"
+    "prompt": "0.000000075",
+    "completion": "0.000000225",
+    "input_cache_read": "0.0000000375"
    },
    "input_modalities": [
     "image",

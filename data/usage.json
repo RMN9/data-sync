@@ -1,2910 +1,2919 @@
 {
- "updated_at": "2026-12-24T06:48:15+03:00",
+ "updated_at": "2026-12-24T10:03:17+03:00",
  "default_period": "day",
- "count": 322,
+ "count": 323,
  "periods": {
   "day": {
-   "as_of": "2026-12-24 02:00:00",
+   "as_of": "2026-12-24 05:00:00",
    "ranked_total": 633,
-   "count": 322,
+   "count": 323,
    "models": {
     "deepseek/deepseek-v4.1-flash-1214": {
      "rank": 1,
      "pos": 1,
      "score": 1.0,
-     "label": "15.3T",
+     "label": "15.2T",
      "growth_pct": -29,
      "unit": "tokens",
-     "value": 15287786006552.0
+     "value": 15222907174170.0
     },
     "deepseek/deepseek-v4.1-flash-1017": {
      "rank": 2,
      "pos": 2,
-     "score": 0.301,
+     "score": 0.3003,
      "label": "4.6T",
-     "growth_pct": -2,
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 4602008036180.0
+     "value": 4571443080477.0
     },
     "deepseek/deepseek-v4.1-flash": {
      "rank": 3,
      "pos": 3,
-     "score": 0.1129,
+     "score": 0.1121,
      "label": "1.7T",
      "growth_pct": 0,
      "unit": "tokens",
-     "value": 1726202635355.0
+     "value": 1706344121765.0
     },
     "openai/gpt-6-luna": {
      "rank": 4,
      "pos": 4,
-     "score": 0.0773,
+     "score": 0.0776,
      "label": "1.2T",
-     "growth_pct": -10,
+     "growth_pct": -9,
      "unit": "tokens",
-     "value": 1181015687735.0
+     "value": 1181914603448.0
     },
     "z-ai/glm-5.3-flash": {
      "rank": 5,
      "pos": 5,
-     "score": 0.0691,
-     "label": "1.1T",
-     "growth_pct": -8,
+     "score": 0.0685,
+     "label": "1.0T",
+     "growth_pct": -10,
      "unit": "tokens",
-     "value": 1056267604373.0
+     "value": 1042722253741.0
     },
     "meta/muse-ember-1.1": {
      "rank": 6,
      "pos": 6,
-     "score": 0.0632,
-     "label": "966.3B",
-     "growth_pct": -1,
+     "score": 0.0637,
+     "label": "970.2B",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 966288705609.0
-    },
-    "tencent/hy4-flash": {
-     "rank": 7,
-     "pos": 7,
-     "score": 0.062,
-     "label": "947.2B",
-     "growth_pct": -7,
-     "unit": "tokens",
-     "value": 947199267090.0
+     "value": 970183143787.0
     },
     "moonshotai/kimi-k3.1-pro": {
+     "rank": 7,
+     "pos": 7,
+     "score": 0.0575,
+     "label": "875.7B",
+     "growth_pct": 17,
+     "unit": "tokens",
+     "value": 875735948204.0
+    },
+    "tencent/hy4-flash": {
      "rank": 8,
      "pos": 8,
-     "score": 0.0548,
-     "label": "837.1B",
-     "growth_pct": 16,
+     "score": 0.0556,
+     "label": "847.0B",
+     "growth_pct": -18,
      "unit": "tokens",
-     "value": 837063534874.0
+     "value": 847005086922.0
     },
     "anthropic/claude-opus-5.5": {
      "rank": 9,
      "pos": 9,
-     "score": 0.0529,
-     "label": "808.4B",
-     "growth_pct": -21,
+     "score": 0.0525,
+     "label": "798.9B",
+     "growth_pct": -19,
      "unit": "tokens",
-     "value": 808439879569.0
+     "value": 798884001667.0
     },
     "anthropic/claude-haiku-5.5": {
      "rank": 10,
      "pos": 10,
-     "score": 0.0325,
-     "label": "497.3B",
-     "growth_pct": -7,
+     "score": 0.0324,
+     "label": "492.6B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 497312123483.0
+     "value": 492621940613.0
     },
     "mistralai/mistral-5-flash": {
      "rank": 11,
      "pos": 11,
-     "score": 0.0309,
-     "label": "471.7B",
-     "growth_pct": 8,
+     "score": 0.0313,
+     "label": "476.1B",
+     "growth_pct": 14,
      "unit": "tokens",
-     "value": 471729535279.0
+     "value": 476147931615.0
     },
     "google/gemini-4-neon": {
      "rank": 12,
      "pos": 12,
-     "score": 0.0283,
-     "label": "432.4B",
-     "growth_pct": -7,
+     "score": 0.0289,
+     "label": "439.7B",
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 432437592572.0
+     "value": 439708485740.0
     },
     "z-ai/glm-5.3": {
      "rank": 13,
      "pos": 13,
-     "score": 0.0248,
-     "label": "378.6B",
-     "growth_pct": -7,
+     "score": 0.0244,
+     "label": "371.9B",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 378593818578.0
+     "value": 371881719555.0
     },
     "minimax/minimax-m3.1-flash": {
      "rank": 14,
      "pos": 14,
-     "score": 0.023,
-     "label": "351.6B",
-     "growth_pct": -1,
+     "score": 0.0235,
+     "label": "357.6B",
+     "growth_pct": 1,
      "unit": "tokens",
-     "value": 351629594163.0
+     "value": 357583874031.0
     },
     "anthropic/claude-opus-5.6": {
      "rank": 15,
      "pos": 15,
-     "score": 0.0224,
-     "label": "342.1B",
-     "growth_pct": 15,
+     "score": 0.0227,
+     "label": "345.5B",
+     "growth_pct": 16,
      "unit": "tokens",
-     "value": 342072388991.0
+     "value": 345537184448.0
     },
     "anthropic/claude-sonnet-5.5": {
      "rank": 16,
      "pos": 16,
-     "score": 0.0217,
-     "label": "331.4B",
-     "growth_pct": -16,
+     "score": 0.0214,
+     "label": "326.1B",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 331390040686.0
-    },
-    "openai/gpt-6.2-sol": {
-     "rank": 17,
-     "pos": 17,
-     "score": 0.0207,
-     "label": "316.0B",
-     "growth_pct": -33,
-     "unit": "tokens",
-     "value": 315962583980.0
+     "value": 326055096325.0
     },
     "qwen/qwen4-35b-a3b": {
+     "rank": 17,
+     "pos": 17,
+     "score": 0.0211,
+     "label": "321.3B",
+     "growth_pct": -1,
+     "unit": "tokens",
+     "value": 321329410503.0
+    },
+    "openai/gpt-6.2-sol": {
      "rank": 18,
      "pos": 18,
-     "score": 0.0206,
-     "label": "315.0B",
-     "growth_pct": -8,
+     "score": 0.0192,
+     "label": "291.9B",
+     "growth_pct": -39,
      "unit": "tokens",
-     "value": 314954486904.0
+     "value": 291938042655.0
     },
     "deepseek/deepseek-v4-flash": {
      "rank": 19,
      "pos": 19,
      "score": 0.0187,
-     "label": "285.5B",
-     "growth_pct": 3,
+     "label": "284.4B",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 285492952243.0
-    },
-    "google/gemini-3.8-flash": {
-     "rank": 20,
-     "pos": 20,
-     "score": 0.0168,
-     "label": "257.6B",
-     "growth_pct": 3,
-     "unit": "tokens",
-     "value": 257587553336.0
+     "value": 284382659050.0
     },
     "deepseek/deepseek-v4-flash-0731": {
+     "rank": 20,
+     "pos": 20,
+     "score": 0.0174,
+     "label": "264.2B",
+     "growth_pct": -1,
+     "unit": "tokens",
+     "value": 264223518428.0
+    },
+    "google/gemini-3.8-flash": {
      "rank": 21,
      "pos": 21,
-     "score": 0.0168,
-     "label": "257.0B",
-     "growth_pct": -5,
+     "score": 0.0163,
+     "label": "248.6B",
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 257034784366.0
+     "value": 248608901668.0
     },
     "mistralai/mistral-5-nano": {
      "rank": 22,
      "pos": 22,
-     "score": 0.0152,
-     "label": "232.4B",
-     "growth_pct": -10,
+     "score": 0.0153,
+     "label": "233.1B",
+     "growth_pct": -9,
      "unit": "tokens",
-     "value": 232431619701.0
+     "value": 233137405301.0
     },
     "openai/gpt-6.3-astra": {
      "rank": 23,
      "pos": 23,
-     "score": 0.0138,
-     "label": "211.6B",
-     "growth_pct": 16,
+     "score": 0.0137,
+     "label": "209.3B",
+     "growth_pct": 12,
      "unit": "tokens",
-     "value": 211611173237.0
+     "value": 209281988953.0
     },
-    "openai/gpt-6.1-sol": {
+    "minimax/minimax-m4": {
      "rank": 24,
      "pos": 24,
-     "score": 0.0129,
-     "label": "196.7B",
-     "growth_pct": -5,
+     "score": 0.0132,
+     "label": "200.9B",
+     "growth_pct": 66,
      "unit": "tokens",
-     "value": 196686316347.0
+     "value": 200898799690.0
     },
-    "openai/gpt-6.1-terra": {
+    "openai/gpt-6.1-sol": {
      "rank": 25,
      "pos": 25,
-     "score": 0.0125,
-     "label": "191.4B",
-     "growth_pct": 33,
+     "score": 0.0127,
+     "label": "193.6B",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 191354352682.0
+     "value": 193577571703.0
     },
     "xiaomi/mimo-v2.6-flash": {
      "rank": 26,
      "pos": 26,
-     "score": 0.0117,
-     "label": "179.4B",
-     "growth_pct": -6,
+     "score": 0.0119,
+     "label": "181.8B",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 179374156898.0
+     "value": 181821000884.0
     },
-    "anthropic/claude-sonnet-5.6": {
+    "openai/gpt-6.1-terra": {
      "rank": 27,
      "pos": 27,
-     "score": 0.0115,
-     "label": "175.7B",
-     "growth_pct": 33,
+     "score": 0.0119,
+     "label": "180.7B",
+     "growth_pct": 20,
      "unit": "tokens",
-     "value": 175746523546.0
+     "value": 180676563268.0
     },
-    "minimax/minimax-m4": {
+    "anthropic/claude-sonnet-5.6": {
      "rank": 28,
      "pos": 28,
-     "score": 0.011,
-     "label": "168.3B",
-     "growth_pct": 30,
+     "score": 0.0113,
+     "label": "172.1B",
+     "growth_pct": 22,
      "unit": "tokens",
-     "value": 168259183515.0
+     "value": 172132787107.0
     },
     "z-ai/glm-5.4": {
      "rank": 29,
      "pos": 29,
-     "score": 0.0096,
-     "label": "147.0B",
-     "growth_pct": -24,
+     "score": 0.0098,
+     "label": "148.8B",
+     "growth_pct": -19,
      "unit": "tokens",
-     "value": 147019769588.0
+     "value": 148836089038.0
     },
     "anthropic/claude-fable-5.2": {
      "rank": 30,
      "pos": 30,
      "score": 0.0083,
-     "label": "126.1B",
-     "growth_pct": -5,
+     "label": "126.4B",
+     "growth_pct": 3,
      "unit": "tokens",
-     "value": 126137802421.0
+     "value": 126368983765.0
     },
     "openai/gpt-5.6-luna": {
      "rank": 31,
      "pos": 31,
-     "score": 0.0077,
-     "label": "118.0B",
-     "growth_pct": -16,
+     "score": 0.0076,
+     "label": "116.1B",
+     "growth_pct": -15,
      "unit": "tokens",
-     "value": 118020715185.0
+     "value": 116126894397.0
     },
     "deepseek/deepseek-v4-pro-0813": {
      "rank": 32,
      "pos": 32,
      "score": 0.0071,
-     "label": "108.1B",
-     "growth_pct": -6,
+     "label": "108.0B",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 108104557435.0
+     "value": 108016106631.0
     },
     "google/gemma-4-31b-it": {
      "rank": 33,
      "pos": 33,
-     "score": 0.0068,
-     "label": "103.9B",
-     "growth_pct": -2,
+     "score": 0.0069,
+     "label": "104.5B",
+     "growth_pct": -1,
      "unit": "tokens",
-     "value": 103941390934.0
+     "value": 104535518911.0
     },
     "xiaomi/mimo-v2.6-pro": {
      "rank": 34,
      "pos": 34,
      "score": 0.0068,
-     "label": "103.8B",
+     "label": "104.1B",
      "growth_pct": -9,
      "unit": "tokens",
-     "value": 103794110502.0
+     "value": 104073077569.0
     },
     "google/gemini-helium": {
      "rank": 35,
      "pos": 35,
-     "score": 0.0066,
-     "label": "100.9B",
+     "score": 0.0067,
+     "label": "101.7B",
      "growth_pct": 4,
      "unit": "tokens",
-     "value": 100921677848.0
+     "value": 101725790641.0
     },
     "google/gemini-4-carbon": {
      "rank": 36,
      "pos": 36,
-     "score": 0.006,
-     "label": "91.7B",
-     "growth_pct": 32,
+     "score": 0.0061,
+     "label": "93.5B",
+     "growth_pct": 31,
      "unit": "tokens",
-     "value": 91678756462.0
+     "value": 93510666535.0
     },
     "google/gemini-3-flash-preview": {
      "rank": 37,
      "pos": 37,
      "score": 0.0059,
-     "label": "89.8B",
+     "label": "89.3B",
      "growth_pct": -10,
      "unit": "tokens",
-     "value": 89766656700.0
-    },
-    "meta/muse-glimmer-1.5": {
-     "rank": 38,
-     "pos": 38,
-     "score": 0.0057,
-     "label": "87.5B",
-     "growth_pct": 99,
-     "unit": "tokens",
-     "value": 87499886293.0
+     "value": 89299239809.0
     },
     "minimax/minimax-m3": {
+     "rank": 38,
+     "pos": 38,
+     "score": 0.0055,
+     "label": "84.4B",
+     "growth_pct": 73,
+     "unit": "tokens",
+     "value": 84425754347.0
+    },
+    "thinkingmachines/inkling-2-small": {
      "rank": 39,
      "pos": 39,
      "score": 0.0055,
      "label": "83.9B",
-     "growth_pct": 100,
+     "growth_pct": 4,
      "unit": "tokens",
-     "value": 83895491974.0
+     "value": 83923041143.0
     },
-    "thinkingmachines/inkling-2-small": {
+    "meta/muse-glimmer-1.5": {
      "rank": 40,
      "pos": 40,
-     "score": 0.0051,
-     "label": "77.6B",
-     "growth_pct": -13,
+     "score": 0.0055,
+     "label": "83.3B",
+     "growth_pct": 77,
      "unit": "tokens",
-     "value": 77646143253.0
+     "value": 83269727707.0
     },
-    "openai/gpt-6-luna-pro": {
+    "tencent/hy4.1-flash": {
      "rank": 41,
      "pos": 41,
-     "score": 0.0051,
-     "label": "77.5B",
-     "growth_pct": -2,
+     "score": 0.0052,
+     "label": "78.6B",
+     "growth_pct": null,
      "unit": "tokens",
-     "value": 77497410839.0
+     "value": 78555903034.0
     },
-    "google/gemma-4-26b-a4b-it": {
+    "openai/gpt-6-luna-pro": {
      "rank": 42,
      "pos": 42,
-     "score": 0.0049,
-     "label": "74.6B",
-     "growth_pct": -8,
+     "score": 0.0051,
+     "label": "77.9B",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 74598166588.0
+     "value": 77879518767.0
     },
     "amazon/ergo-1.0": {
      "rank": 43,
      "pos": 43,
-     "score": 0.0048,
-     "label": "72.9B",
-     "growth_pct": -2,
+     "score": 0.0051,
+     "label": "77.3B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 72915762822.0
+     "value": 77265044204.0
     },
-    "google/gemini-4-hydrogen": {
+    "google/gemma-4-26b-a4b-it": {
      "rank": 44,
      "pos": 44,
-     "score": 0.0047,
-     "label": "71.8B",
-     "growth_pct": -4,
+     "score": 0.0049,
+     "label": "74.3B",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 71820907565.0
+     "value": 74328665569.0
     },
     "z-ai/glm-5.2": {
      "rank": 45,
      "pos": 45,
-     "score": 0.0047,
-     "label": "71.6B",
-     "growth_pct": -3,
+     "score": 0.0048,
+     "label": "72.5B",
+     "growth_pct": -1,
      "unit": "tokens",
-     "value": 71612736547.0
+     "value": 72483000552.0
     },
-    "google/gemini-3.1-flash-lite": {
+    "google/gemini-4-hydrogen": {
      "rank": 46,
      "pos": 46,
      "score": 0.0047,
-     "label": "71.3B",
-     "growth_pct": -8,
+     "label": "72.0B",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 71319436309.0
+     "value": 71965571486.0
     },
-    "deepseek/deepseek-v4-pro": {
+    "google/gemini-3.1-flash-lite": {
      "rank": 47,
      "pos": 47,
-     "score": 0.0045,
-     "label": "69.2B",
-     "growth_pct": 16,
+     "score": 0.0047,
+     "label": "71.4B",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 69199288460.0
-    },
-    "meta/muse-ember": {
-     "rank": 48,
-     "pos": 48,
-     "score": 0.0045,
-     "label": "68.3B",
-     "growth_pct": -20,
-     "unit": "tokens",
-     "value": 68303740668.0
+     "value": 71405350538.0
     },
     "subquadratic/subq-savant-1.5": {
+     "rank": 48,
+     "pos": 48,
+     "score": 0.0046,
+     "label": "69.7B",
+     "growth_pct": 44,
+     "unit": "tokens",
+     "value": 69746914457.0
+    },
+    "deepseek/deepseek-v4-pro": {
      "rank": 49,
      "pos": 49,
-     "score": 0.0044,
-     "label": "67.6B",
-     "growth_pct": 47,
+     "score": 0.0045,
+     "label": "68.5B",
+     "growth_pct": 16,
      "unit": "tokens",
-     "value": 67643544310.0
+     "value": 68491876829.0
     },
     "thinkingmachines/inkling-2-mini": {
      "rank": 50,
      "pos": 50,
-     "score": 0.0044,
-     "label": "67.3B",
-     "growth_pct": 25,
+     "score": 0.0043,
+     "label": "65.6B",
+     "growth_pct": 15,
      "unit": "tokens",
-     "value": 67252495570.0
+     "value": 65636419087.0
     },
-    "upstage/solar-mini-4-5": {
+    "meta/muse-ember": {
      "rank": 51,
      "pos": 51,
-     "score": 0.004,
-     "label": "60.7B",
-     "growth_pct": -13,
+     "score": 0.0042,
+     "label": "64.3B",
+     "growth_pct": -26,
      "unit": "tokens",
-     "value": 60677745998.0
+     "value": 64281353328.0
     },
-    "qwen/qwen3.8-flash": {
+    "upstage/solar-mini-4-5": {
      "rank": 52,
      "pos": 52,
-     "score": 0.0037,
-     "label": "56.0B",
-     "growth_pct": -4,
+     "score": 0.0038,
+     "label": "57.5B",
+     "growth_pct": -13,
      "unit": "tokens",
-     "value": 56041401665.0
-    },
-    "moonshotai/kimi-k3": {
-     "rank": 53,
-     "pos": 53,
-     "score": 0.0036,
-     "label": "55.6B",
-     "growth_pct": -18,
-     "unit": "tokens",
-     "value": 55562387624.0
+     "value": 57517608524.0
     },
     "qwen/qwen3.8-27b": {
+     "rank": 53,
+     "pos": 53,
+     "score": 0.0037,
+     "label": "56.9B",
+     "growth_pct": 19,
+     "unit": "tokens",
+     "value": 56917114705.0
+    },
+    "qwen/qwen3.8-flash": {
      "rank": 54,
      "pos": 54,
-     "score": 0.0036,
-     "label": "55.0B",
-     "growth_pct": 13,
+     "score": 0.0037,
+     "label": "56.1B",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 55018280016.0
+     "value": 56142309870.0
     },
     "tencent/hy4": {
      "rank": 55,
      "pos": 55,
-     "score": 0.0035,
-     "label": "54.3B",
-     "growth_pct": 11,
+     "score": 0.0036,
+     "label": "55.4B",
+     "growth_pct": 24,
      "unit": "tokens",
-     "value": 54261773080.0
+     "value": 55406624791.0
     },
     "google/gemini-3.5-flash-lite": {
      "rank": 56,
      "pos": 56,
      "score": 0.0035,
-     "label": "53.0B",
+     "label": "52.6B",
      "growth_pct": -1,
      "unit": "tokens",
-     "value": 52997828749.0
+     "value": 52616664265.0
     },
-    "qwen/qwen4-max": {
+    "mistralai/mistral-nemo": {
      "rank": 57,
      "pos": 57,
      "score": 0.0034,
-     "label": "52.7B",
-     "growth_pct": 8,
+     "label": "51.9B",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 52689481899.0
+     "value": 51945205324.0
     },
-    "mistralai/mistral-nemo": {
+    "qwen/qwen4-max": {
      "rank": 58,
      "pos": 58,
-     "score": 0.0034,
-     "label": "51.6B",
-     "growth_pct": -8,
+     "score": 0.0033,
+     "label": "50.2B",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 51597310837.0
+     "value": 50228799004.0
     },
-    "openai/gpt-oss-120b": {
+    "google/gemini-4-argon": {
      "rank": 59,
      "pos": 59,
      "score": 0.0033,
-     "label": "49.9B",
-     "growth_pct": -26,
+     "label": "49.6B",
+     "growth_pct": 59,
      "unit": "tokens",
-     "value": 49912644941.0
+     "value": 49605407466.0
     },
-    "google/gemini-2.5-flash-lite": {
+    "openai/gpt-oss-120b": {
      "rank": 60,
      "pos": 60,
-     "score": 0.0031,
-     "label": "47.9B",
-     "growth_pct": 16,
+     "score": 0.0032,
+     "label": "49.1B",
+     "growth_pct": -27,
      "unit": "tokens",
-     "value": 47872872844.0
+     "value": 49118888448.0
     },
-    "google/gemini-4-argon": {
+    "moonshotai/kimi-k3": {
      "rank": 61,
      "pos": 61,
-     "score": 0.003,
-     "label": "45.8B",
-     "growth_pct": 60,
+     "score": 0.0032,
+     "label": "49.0B",
+     "growth_pct": -34,
      "unit": "tokens",
-     "value": 45836478000.0
+     "value": 48953886321.0
     },
-    "openai/gpt-6.2-astra": {
+    "google/gemini-2.5-flash-lite": {
      "rank": 62,
      "pos": 62,
-     "score": 0.0028,
-     "label": "43.5B",
-     "growth_pct": 20,
+     "score": 0.003,
+     "label": "45.2B",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 43473578919.0
+     "value": 45202185795.0
     },
     "qwen/qwen3.6-35b-a3b": {
      "rank": 63,
      "pos": 63,
      "score": 0.0028,
-     "label": "42.8B",
-     "growth_pct": -63,
+     "label": "43.1B",
+     "growth_pct": -62,
      "unit": "tokens",
-     "value": 42786895838.0
+     "value": 43087664003.0
     },
     "qwen/qwen3.7-flash": {
      "rank": 64,
      "pos": 64,
      "score": 0.0027,
-     "label": "41.4B",
-     "growth_pct": -10,
+     "label": "40.9B",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 41357413292.0
+     "value": 40882353164.0
     },
-    "anthropic/claude-sonnet-5": {
+    "openai/gpt-6.2-astra": {
      "rank": 65,
      "pos": 65,
-     "score": 0.0024,
-     "label": "36.5B",
-     "growth_pct": -16,
-     "unit": "tokens",
-     "value": 36538320742.0
-    },
-    "deepseek/deepseek-v3.2": {
-     "rank": 66,
-     "pos": 66,
-     "score": 0.0022,
-     "label": "34.4B",
+     "score": 0.0026,
+     "label": "39.7B",
      "growth_pct": 2,
      "unit": "tokens",
-     "value": 34386437761.0
+     "value": 39722221994.0
     },
-    "google/gemini-3.7-flash": {
+    "anthropic/claude-sonnet-5": {
+     "rank": 66,
+     "pos": 66,
+     "score": 0.0023,
+     "label": "35.3B",
+     "growth_pct": -19,
+     "unit": "tokens",
+     "value": 35262282147.0
+    },
+    "deepseek/deepseek-v3.2": {
      "rank": 67,
      "pos": 67,
-     "score": 0.0021,
-     "label": "31.7B",
-     "growth_pct": -16,
+     "score": 0.0023,
+     "label": "34.3B",
+     "growth_pct": 1,
      "unit": "tokens",
-     "value": 31674417193.0
+     "value": 34279434952.0
     },
-    "x-ai/grok-4.7": {
+    "google/gemini-3.7-flash": {
      "rank": 68,
      "pos": 68,
-     "score": 0.0017,
-     "label": "26.0B",
-     "growth_pct": -28,
+     "score": 0.0021,
+     "label": "31.3B",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 25960412345.0
+     "value": 31322164264.0
     },
-    "meta/muse-wonder": {
+    "x-ai/grok-4.7": {
      "rank": 69,
      "pos": 69,
-     "score": 0.0015,
-     "label": "23.0B",
-     "growth_pct": 53,
+     "score": 0.0017,
+     "label": "26.5B",
+     "growth_pct": -22,
      "unit": "tokens",
-     "value": 23003480319.0
+     "value": 26450196537.0
     },
     "openai/gpt-oss-20b": {
      "rank": 70,
      "pos": 70,
      "score": 0.0014,
-     "label": "21.9B",
-     "growth_pct": 43,
+     "label": "21.5B",
+     "growth_pct": 26,
      "unit": "tokens",
-     "value": 21863590808.0
+     "value": 21503850690.0
     },
     "openai/gpt-4o-mini": {
      "rank": 71,
      "pos": 71,
      "score": 0.0014,
-     "label": "21.1B",
-     "growth_pct": -2,
+     "label": "20.6B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 21101497435.0
+     "value": 20555460897.0
     },
-    "anthropic/claude-sonnet-4.6": {
+    "openai/gpt-5.6-sol": {
      "rank": 72,
      "pos": 72,
      "score": 0.0013,
-     "label": "20.0B",
-     "growth_pct": 8,
+     "label": "20.2B",
+     "growth_pct": -25,
      "unit": "tokens",
-     "value": 20020420717.0
+     "value": 20224969077.0
     },
-    "openai/gpt-6-sol": {
+    "anthropic/claude-sonnet-4.6": {
      "rank": 73,
      "pos": 73,
-     "score": 0.0011,
-     "label": "16.7B",
-     "growth_pct": -18,
+     "score": 0.0013,
+     "label": "20.0B",
+     "growth_pct": 7,
      "unit": "tokens",
-     "value": 16743284282.0
+     "value": 20017723134.0
     },
-    "openai/gpt-5.6-sol": {
+    "meta/muse-wonder": {
      "rank": 74,
      "pos": 74,
-     "score": 0.001,
-     "label": "15.9B",
-     "growth_pct": -42,
+     "score": 0.0012,
+     "label": "19.0B",
+     "growth_pct": 3,
      "unit": "tokens",
-     "value": 15931545309.0
+     "value": 19004383110.0
     },
-    "openai/gpt-4.1-mini": {
+    "openai/gpt-6-sol": {
      "rank": 75,
      "pos": 75,
-     "score": 0.001,
-     "label": "14.6B",
-     "growth_pct": 5,
+     "score": 0.0011,
+     "label": "16.8B",
+     "growth_pct": -16,
      "unit": "tokens",
-     "value": 14598657540.0
+     "value": 16836008468.0
     },
-    "openai/gpt-5.6-terra": {
+    "openai/gpt-4.1-mini": {
      "rank": 76,
      "pos": 76,
      "score": 0.0009,
-     "label": "13.0B",
-     "growth_pct": -11,
+     "label": "14.4B",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 13003671679.0
-    },
-    "anthropic/claude-haiku-4.5": {
-     "rank": 77,
-     "pos": 77,
-     "score": 0.0008,
-     "label": "12.9B",
-     "growth_pct": -5,
-     "unit": "tokens",
-     "value": 12944243329.0
+     "value": 14413464411.0
     },
     "moonshotai/kimi-k2.6": {
+     "rank": 77,
+     "pos": 77,
+     "score": 0.0009,
+     "label": "13.0B",
+     "growth_pct": 1,
+     "unit": "tokens",
+     "value": 13038282730.0
+    },
+    "anthropic/claude-haiku-4.5": {
      "rank": 78,
      "pos": 78,
      "score": 0.0008,
-     "label": "12.3B",
+     "label": "12.8B",
      "growth_pct": -5,
      "unit": "tokens",
-     "value": 12339094299.0
+     "value": 12838324860.0
     },
-    "meta/muse-spark-1.3": {
+    "openai/gpt-5.6-terra": {
      "rank": 79,
      "pos": 79,
-     "score": 0.0007,
-     "label": "11.3B",
-     "growth_pct": 21,
+     "score": 0.0008,
+     "label": "12.8B",
+     "growth_pct": -14,
      "unit": "tokens",
-     "value": 11322719246.0
+     "value": 12750233860.0
     },
     "prime-intellect/intellect-4": {
      "rank": 80,
      "pos": 80,
-     "score": 0.0007,
-     "label": "11.2B",
-     "growth_pct": -37,
+     "score": 0.0008,
+     "label": "12.2B",
+     "growth_pct": 23,
      "unit": "tokens",
-     "value": 11180852621.0
+     "value": 12220596402.0
     },
     "openai/gpt-6-astra": {
      "rank": 81,
      "pos": 81,
      "score": 0.0007,
-     "label": "11.2B",
-     "growth_pct": -28,
+     "label": "11.3B",
+     "growth_pct": -27,
      "unit": "tokens",
-     "value": 11152944324.0
+     "value": 11282577879.0
     },
-    "google/gemini-3.1-flash-lite-preview": {
+    "meta/muse-spark-1.3": {
      "rank": 82,
      "pos": 82,
      "score": 0.0007,
-     "label": "10.3B",
-     "growth_pct": -13,
+     "label": "10.9B",
+     "growth_pct": 17,
      "unit": "tokens",
-     "value": 10277296373.0
-    },
-    "openai/gpt-4.1-nano": {
-     "rank": 83,
-     "pos": 83,
-     "score": 0.0006,
-     "label": "9.9B",
-     "growth_pct": 128,
-     "unit": "tokens",
-     "value": 9936587449.0
+     "value": 10886532858.0
     },
     "qwen/qwen3.5-9b": {
+     "rank": 83,
+     "pos": 83,
+     "score": 0.0007,
+     "label": "10.4B",
+     "growth_pct": 22,
+     "unit": "tokens",
+     "value": 10434197776.0
+    },
+    "google/gemini-3.1-flash-lite-preview": {
      "rank": 84,
      "pos": 84,
-     "score": 0.0006,
-     "label": "9.8B",
-     "growth_pct": 8,
+     "score": 0.0007,
+     "label": "10.4B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 9794458000.0
+     "value": 10382282768.0
     },
-    "mistralai/mistral-large-4-0": {
+    "openai/gpt-5.4-mini": {
      "rank": 85,
      "pos": 85,
      "score": 0.0006,
-     "label": "9.7B",
-     "growth_pct": -55,
+     "label": "9.6B",
+     "growth_pct": 1,
      "unit": "tokens",
-     "value": 9720637694.0
+     "value": 9633745618.0
     },
-    "openai/gpt-5.4-mini": {
+    "mistralai/mistral-large-4-0": {
      "rank": 86,
      "pos": 86,
      "score": 0.0006,
-     "label": "9.7B",
-     "growth_pct": 2,
+     "label": "9.5B",
+     "growth_pct": -55,
      "unit": "tokens",
-     "value": 9653177638.0
+     "value": 9536278133.0
     },
     "google/gemini-3.6-flash": {
      "rank": 87,
      "pos": 87,
      "score": 0.0006,
-     "label": "9.3B",
-     "growth_pct": -5,
+     "label": "9.5B",
+     "growth_pct": -1,
      "unit": "tokens",
-     "value": 9268302245.0
+     "value": 9530455398.0
     },
-    "anthropic/claude-opus-5": {
+    "upstage/solar-pro4": {
      "rank": 88,
      "pos": 88,
      "score": 0.0006,
-     "label": "9.1B",
-     "growth_pct": -2,
+     "label": "9.2B",
+     "growth_pct": 133,
      "unit": "tokens",
-     "value": 9093474789.0
+     "value": 9202283960.0
     },
-    "google/gemini-3.1-pro-preview": {
+    "meta/muse-spark-open": {
      "rank": 89,
      "pos": 89,
      "score": 0.0006,
-     "label": "8.6B",
-     "growth_pct": 4,
+     "label": "9.0B",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 8615749964.0
+     "value": 8993507634.0
     },
-    "meta/muse-spark-open": {
+    "anthropic/claude-opus-5": {
      "rank": 90,
      "pos": 90,
-     "score": 0.0005,
-     "label": "8.1B",
-     "growth_pct": -25,
+     "score": 0.0006,
+     "label": "8.9B",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 8142061109.0
+     "value": 8923751490.0
     },
-    "nvidia/nemotron-3.5-super-vl": {
+    "openai/gpt-4.1-nano": {
      "rank": 91,
      "pos": 91,
-     "score": 0.0005,
-     "label": "8.0B",
-     "growth_pct": 14,
+     "score": 0.0006,
+     "label": "8.5B",
+     "growth_pct": 50,
      "unit": "tokens",
-     "value": 8048987629.0
+     "value": 8548979207.0
     },
-    "openai/gpt-5-mini": {
+    "google/gemini-3.1-pro-preview": {
      "rank": 92,
      "pos": 92,
-     "score": 0.0005,
-     "label": "8.0B",
-     "growth_pct": 1,
+     "score": 0.0006,
+     "label": "8.5B",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 7975325397.0
+     "value": 8542116022.0
     },
-    "nvidia/nemotron-3-ultra-550b-a55b": {
+    "openai/gpt-5-mini": {
      "rank": 93,
      "pos": 93,
      "score": 0.0005,
-     "label": "7.8B",
-     "growth_pct": 20,
+     "label": "8.1B",
+     "growth_pct": 4,
      "unit": "tokens",
-     "value": 7837125546.0
+     "value": 8124406689.0
     },
-    "google/gemini-3.5-flash": {
+    "nvidia/nemotron-3.5-super-vl": {
      "rank": 94,
      "pos": 94,
      "score": 0.0005,
      "label": "7.6B",
-     "growth_pct": -4,
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 7629316026.0
+     "value": 7644171630.0
     },
-    "upstage/solar-pro4": {
+    "z-ai/glm-4.7-flash": {
      "rank": 95,
      "pos": 95,
      "score": 0.0005,
-     "label": "6.9B",
-     "growth_pct": 81,
+     "label": "7.6B",
+     "growth_pct": 192,
      "unit": "tokens",
-     "value": 6898824658.0
+     "value": 7612836689.0
     },
-    "qwen/qwen3.5-flash-02-23": {
+    "google/gemini-3.5-flash": {
      "rank": 96,
      "pos": 96,
      "score": 0.0005,
-     "label": "6.9B",
-     "growth_pct": 16,
+     "label": "7.6B",
+     "growth_pct": -6,
      "unit": "tokens",
-     "value": 6891625910.0
+     "value": 7599320438.0
     },
-    "moonshotai/kimi-k2.7-code": {
+    "nvidia/nemotron-3-ultra-550b-a55b": {
      "rank": 97,
      "pos": 97,
+     "score": 0.0005,
+     "label": "7.5B",
+     "growth_pct": 13,
+     "unit": "tokens",
+     "value": 7496518512.0
+    },
+    "qwen/qwen3.5-flash-02-23": {
+     "rank": 98,
+     "pos": 98,
+     "score": 0.0005,
+     "label": "7.3B",
+     "growth_pct": 24,
+     "unit": "tokens",
+     "value": 7276584700.0
+    },
+    "moonshotai/kimi-k2.7-code": {
+     "rank": 99,
+     "pos": 99,
      "score": 0.0004,
      "label": "6.7B",
      "growth_pct": -14,
      "unit": "tokens",
-     "value": 6727047460.0
+     "value": 6659467477.0
     },
     "x-ai/grok-4.5": {
-     "rank": 98,
-     "pos": 98,
-     "score": 0.0004,
-     "label": "6.4B",
-     "growth_pct": -23,
-     "unit": "tokens",
-     "value": 6402230825.0
-    },
-    "qwen/qwen3.8-max-0902": {
-     "rank": 99,
-     "pos": 99,
-     "score": 0.0004,
-     "label": "6.2B",
-     "growth_pct": 23,
-     "unit": "tokens",
-     "value": 6221970711.0
-    },
-    "qwen/qwen3-235b-a22b-2507": {
      "rank": 100,
      "pos": 100,
      "score": 0.0004,
-     "label": "6.2B",
-     "growth_pct": 11,
+     "label": "6.5B",
+     "growth_pct": -21,
      "unit": "tokens",
-     "value": 6215330421.0
+     "value": 6504796071.0
     },
-    "openai/gpt-5.5": {
+    "qwen/qwen3.8-max-0902": {
      "rank": 101,
      "pos": 101,
      "score": 0.0004,
-     "label": "6.1B",
-     "growth_pct": 60,
+     "label": "6.4B",
+     "growth_pct": 38,
      "unit": "tokens",
-     "value": 6127178940.0
+     "value": 6430608099.0
     },
-    "z-ai/glm-5.3-flashx": {
+    "qwen/qwen3-235b-a22b-2507": {
      "rank": 102,
      "pos": 102,
      "score": 0.0004,
-     "label": "6.1B",
-     "growth_pct": -29,
+     "label": "6.4B",
+     "growth_pct": 14,
      "unit": "tokens",
-     "value": 6116887553.0
+     "value": 6426347984.0
     },
-    "anthropic/claude-sonnet-4.5": {
+    "openai/gpt-5.5": {
      "rank": 103,
      "pos": 103,
+     "score": 0.0004,
+     "label": "6.2B",
+     "growth_pct": 47,
+     "unit": "tokens",
+     "value": 6190684696.0
+    },
+    "anthropic/claude-sonnet-4.5": {
+     "rank": 104,
+     "pos": 104,
      "score": 0.0004,
      "label": "6.0B",
      "growth_pct": 0,
      "unit": "tokens",
-     "value": 5994550314.0
+     "value": 5996122080.0
     },
     "deepseek/deepseek-chat-v3.1": {
-     "rank": 104,
-     "pos": 104,
-     "score": 0.0004,
-     "label": "5.9B",
-     "growth_pct": -5,
-     "unit": "tokens",
-     "value": 5867239383.0
-    },
-    "anthropic/claude-opus-4.8": {
      "rank": 105,
      "pos": 105,
      "score": 0.0004,
      "label": "5.8B",
-     "growth_pct": -3,
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 5843605785.0
+     "value": 5848424370.0
     },
-    "anthropic/claude-opus-4.6": {
+    "anthropic/claude-opus-4.8": {
      "rank": 106,
      "pos": 106,
      "score": 0.0004,
-     "label": "5.6B",
-     "growth_pct": 7,
-     "unit": "tokens",
-     "value": 5645260425.0
-    },
-    "openai/gpt-5.4": {
-     "rank": 107,
-     "pos": 107,
-     "score": 0.0003,
-     "label": "5.3B",
-     "growth_pct": 7,
-     "unit": "tokens",
-     "value": 5329538653.0
-    },
-    "qwen/qwen3-30b-a3b-instruct-2507": {
-     "rank": 108,
-     "pos": 108,
-     "score": 0.0003,
-     "label": "5.2B",
-     "growth_pct": 36,
-     "unit": "tokens",
-     "value": 5205066651.0
-    },
-    "x-ai/grok-4.3": {
-     "rank": 109,
-     "pos": 109,
-     "score": 0.0003,
-     "label": "5.1B",
-     "growth_pct": -12,
-     "unit": "tokens",
-     "value": 5135610667.0
-    },
-    "qwen/qwen3-vl-235b-a22b-instruct": {
-     "rank": 110,
-     "pos": 110,
-     "score": 0.0003,
-     "label": "5.1B",
+     "label": "5.8B",
      "growth_pct": -2,
      "unit": "tokens",
-     "value": 5057829229.0
+     "value": 5758355799.0
     },
-    "particle-ai/particle-1": {
+    "meta-llama/llama-3.1-8b-instruct": {
+     "rank": 107,
+     "pos": 107,
+     "score": 0.0004,
+     "label": "5.6B",
+     "growth_pct": 19,
+     "unit": "tokens",
+     "value": 5605130276.0
+    },
+    "z-ai/glm-5.3-flashx": {
+     "rank": 108,
+     "pos": 108,
+     "score": 0.0004,
+     "label": "5.5B",
+     "growth_pct": -40,
+     "unit": "tokens",
+     "value": 5542230549.0
+    },
+    "anthropic/claude-opus-4.6": {
+     "rank": 109,
+     "pos": 109,
+     "score": 0.0004,
+     "label": "5.4B",
+     "growth_pct": -5,
+     "unit": "tokens",
+     "value": 5421679829.0
+    },
+    "qwen/qwen3-30b-a3b-instruct-2507": {
+     "rank": 110,
+     "pos": 110,
+     "score": 0.0004,
+     "label": "5.4B",
+     "growth_pct": 37,
+     "unit": "tokens",
+     "value": 5385077137.0
+    },
+    "openai/gpt-5.4": {
      "rank": 111,
      "pos": 111,
      "score": 0.0003,
-     "label": "5.0B",
-     "growth_pct": 69,
+     "label": "5.3B",
+     "growth_pct": 5,
      "unit": "tokens",
-     "value": 4987752375.0
+     "value": 5314132921.0
     },
-    "meta-llama/llama-3.1-8b-instruct": {
+    "particle-ai/particle-1": {
      "rank": 112,
      "pos": 112,
      "score": 0.0003,
-     "label": "4.8B",
-     "growth_pct": 0,
+     "label": "5.2B",
+     "growth_pct": 76,
      "unit": "tokens",
-     "value": 4810620038.0
+     "value": 5172633210.0
     },
-    "meta-llama/llama-3.3-70b-instruct": {
+    "anthropic/claude-mythos-5.2": {
      "rank": 113,
      "pos": 113,
      "score": 0.0003,
-     "label": "4.7B",
-     "growth_pct": 16,
+     "label": "5.2B",
+     "growth_pct": null,
      "unit": "tokens",
-     "value": 4738391730.0
+     "value": 5156661790.0
     },
-    "qwen/qwen3.7-plus": {
+    "qwen/qwen3-vl-235b-a22b-instruct": {
      "rank": 114,
      "pos": 114,
      "score": 0.0003,
-     "label": "4.6B",
-     "growth_pct": -14,
+     "label": "5.2B",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 4608522227.0
+     "value": 5152114623.0
     },
-    "nvidia/nemotron-3.5-lightning": {
+    "x-ai/grok-4.3": {
      "rank": 115,
      "pos": 115,
      "score": 0.0003,
-     "label": "4.6B",
-     "growth_pct": 8,
+     "label": "4.9B",
+     "growth_pct": -11,
      "unit": "tokens",
-     "value": 4604267815.0
+     "value": 4859793997.0
     },
     "z-ai/glm-4.7": {
      "rank": 116,
      "pos": 116,
      "score": 0.0003,
      "label": "4.6B",
-     "growth_pct": -9,
+     "growth_pct": -7,
      "unit": "tokens",
-     "value": 4592133324.0
+     "value": 4604258800.0
     },
-    "qwen/qwen3-32b": {
+    "nvidia/nemotron-3.5-lightning": {
      "rank": 117,
      "pos": 117,
      "score": 0.0003,
      "label": "4.6B",
-     "growth_pct": 40,
+     "growth_pct": 13,
      "unit": "tokens",
-     "value": 4577552855.0
+     "value": 4575622245.0
     },
-    "openai/gpt-5.4-nano": {
+    "qwen/qwen3.7-plus": {
      "rank": 118,
      "pos": 118,
      "score": 0.0003,
-     "label": "4.5B",
-     "growth_pct": -19,
+     "label": "4.6B",
+     "growth_pct": -12,
      "unit": "tokens",
-     "value": 4491617790.0
+     "value": 4569417990.0
     },
-    "openai/gpt-5.6-luna-pro": {
+    "qwen/qwen3-32b": {
      "rank": 119,
      "pos": 119,
      "score": 0.0003,
-     "label": "4.2B",
-     "growth_pct": -16,
+     "label": "4.6B",
+     "growth_pct": 72,
      "unit": "tokens",
-     "value": 4236163245.0
+     "value": 4565733490.0
     },
-    "anthropic/claude-mythos-5.2": {
+    "meta-llama/llama-3.3-70b-instruct": {
      "rank": 120,
      "pos": 120,
      "score": 0.0003,
-     "label": "4.1B",
-     "growth_pct": null,
+     "label": "4.5B",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 4075597239.0
+     "value": 4517238361.0
     },
-    "x-ai/grok-4.6": {
+    "openai/gpt-5.4-nano": {
      "rank": 121,
      "pos": 121,
-     "score": 0.0002,
-     "label": "3.7B",
-     "growth_pct": -6,
+     "score": 0.0003,
+     "label": "4.5B",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 3736384049.0
-    },
-    "stepfun/step-5": {
-     "rank": 122,
-     "pos": 122,
-     "score": 0.0002,
-     "label": "3.7B",
-     "growth_pct": 22,
-     "unit": "tokens",
-     "value": 3688600359.0
-    },
-    "z-ai/glm-4.7-flash": {
-     "rank": 123,
-     "pos": 123,
-     "score": 0.0002,
-     "label": "3.7B",
-     "growth_pct": 47,
-     "unit": "tokens",
-     "value": 3675451201.0
+     "value": 4506498221.0
     },
     "reflection/beam-1.0-501b-a23b": {
+     "rank": 122,
+     "pos": 122,
+     "score": 0.0003,
+     "label": "4.4B",
+     "growth_pct": 13,
+     "unit": "tokens",
+     "value": 4419818502.0
+    },
+    "openai/gpt-5.6-luna-pro": {
+     "rank": 123,
+     "pos": 123,
+     "score": 0.0003,
+     "label": "4.2B",
+     "growth_pct": -15,
+     "unit": "tokens",
+     "value": 4214152017.0
+    },
+    "x-ai/grok-4.6": {
      "rank": 124,
      "pos": 124,
      "score": 0.0002,
-     "label": "3.5B",
-     "growth_pct": -7,
+     "label": "3.8B",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 3546381418.0
+     "value": 3772472241.0
     },
-    "qwen/qwen3-coder-next": {
+    "stepfun/step-5": {
      "rank": 125,
      "pos": 125,
      "score": 0.0002,
-     "label": "3.5B",
-     "growth_pct": 4,
+     "label": "3.4B",
+     "growth_pct": 7,
      "unit": "tokens",
-     "value": 3507425683.0
+     "value": 3448493123.0
     },
-    "deepseek/deepseek-v4-flash-vision-exp": {
+    "qwen/qwen3-coder-next": {
      "rank": 126,
      "pos": 126,
      "score": 0.0002,
      "label": "3.4B",
-     "growth_pct": -15,
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 3405829540.0
+     "value": 3393269083.0
     },
-    "qwen/qwen3.5-35b-a3b": {
+    "deepseek/deepseek-v4-flash-vision-exp": {
      "rank": 127,
      "pos": 127,
      "score": 0.0002,
      "label": "3.2B",
-     "growth_pct": 59,
+     "growth_pct": -13,
      "unit": "tokens",
-     "value": 3206113944.0
+     "value": 3206370591.0
     },
     "openai/gpt-4.1": {
      "rank": 128,
      "pos": 128,
      "score": 0.0002,
      "label": "3.1B",
-     "growth_pct": -17,
+     "growth_pct": -10,
      "unit": "tokens",
-     "value": 3118921732.0
+     "value": 3075601328.0
     },
-    "anthropic/claude-fable-5.1": {
+    "x-ai/grok-4.20": {
      "rank": 129,
      "pos": 129,
      "score": 0.0002,
-     "label": "2.7B",
-     "growth_pct": -21,
+     "label": "3.1B",
+     "growth_pct": 14,
      "unit": "tokens",
-     "value": 2738656146.0
+     "value": 3055544178.0
     },
-    "mistralai/mistral-small-3.2-24b-instruct": {
+    "anthropic/claude-fable-5.1": {
      "rank": 130,
      "pos": 130,
      "score": 0.0002,
-     "label": "2.7B",
-     "growth_pct": -1,
+     "label": "2.9B",
+     "growth_pct": -11,
      "unit": "tokens",
-     "value": 2721654019.0
+     "value": 2853895692.0
     },
-    "openai/gpt-6.2-sol-pro": {
+    "mistralai/mistral-small-3.2-24b-instruct": {
      "rank": 131,
      "pos": 131,
      "score": 0.0002,
      "label": "2.7B",
-     "growth_pct": -15,
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 2704528390.0
+     "value": 2704624749.0
     },
-    "openai/gpt-5-nano": {
+    "qwen/qwen3.5-35b-a3b": {
      "rank": 132,
      "pos": 132,
      "score": 0.0002,
      "label": "2.6B",
-     "growth_pct": 4,
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 2639593012.0
+     "value": 2602292316.0
     },
     "z-ai/glm-5": {
      "rank": 133,
      "pos": 133,
      "score": 0.0002,
      "label": "2.6B",
-     "growth_pct": 5,
+     "growth_pct": 4,
      "unit": "tokens",
-     "value": 2584952423.0
+     "value": 2594520736.0
     },
-    "google/gemma-3-27b-it": {
+    "openai/gpt-6.2-sol-pro": {
      "rank": 134,
      "pos": 134,
      "score": 0.0002,
      "label": "2.5B",
-     "growth_pct": -21,
+     "growth_pct": -14,
      "unit": "tokens",
-     "value": 2548965115.0
+     "value": 2545210904.0
     },
-    "x-ai/grok-4.20": {
+    "scaledown/summarize": {
      "rank": 135,
      "pos": 135,
      "score": 0.0002,
      "label": "2.5B",
-     "growth_pct": -5,
+     "growth_pct": 7,
      "unit": "tokens",
-     "value": 2530574995.0
+     "value": 2503146967.0
     },
-    "amazon/nova-micro-v1": {
+    "google/gemma-3-27b-it": {
      "rank": 136,
      "pos": 136,
      "score": 0.0002,
      "label": "2.5B",
-     "growth_pct": -8,
+     "growth_pct": -20,
      "unit": "tokens",
-     "value": 2493511655.0
+     "value": 2493393347.0
     },
-    "openai/gpt-5.2": {
+    "openai/gpt-5-nano": {
      "rank": 137,
      "pos": 137,
      "score": 0.0002,
      "label": "2.4B",
-     "growth_pct": -10,
+     "growth_pct": -12,
      "unit": "tokens",
-     "value": 2409698813.0
+     "value": 2431764701.0
     },
-    "openai/gpt-5.1": {
+    "inclusionai/ling-3.1-flash": {
      "rank": 138,
      "pos": 138,
      "score": 0.0002,
-     "label": "2.3B",
-     "growth_pct": 0,
+     "label": "2.4B",
+     "growth_pct": 33,
      "unit": "tokens",
-     "value": 2347567861.0
+     "value": 2424485609.0
     },
-    "qwen/qwen3.8-omni-flash": {
+    "amazon/nova-micro-v1": {
      "rank": 139,
      "pos": 139,
      "score": 0.0002,
-     "label": "2.3B",
-     "growth_pct": -26,
+     "label": "2.4B",
+     "growth_pct": -11,
      "unit": "tokens",
-     "value": 2304180923.0
+     "value": 2414328258.0
     },
-    "deepseek/deepseek-chat-v3-0324": {
+    "openai/gpt-5.1": {
      "rank": 140,
      "pos": 140,
      "score": 0.0002,
-     "label": "2.3B",
-     "growth_pct": 3,
+     "label": "2.4B",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 2300195891.0
+     "value": 2364390086.0
     },
-    "anthropic/claude-opus-4.7": {
+    "qwen/qwen3.8-omni-flash": {
      "rank": 141,
      "pos": 141,
-     "score": 0.0001,
-     "label": "2.2B",
-     "growth_pct": -13,
+     "score": 0.0002,
+     "label": "2.3B",
+     "growth_pct": -28,
      "unit": "tokens",
-     "value": 2248160614.0
+     "value": 2326157417.0
     },
-    "qwen/qwen3.5-397b-a17b": {
+    "deepseek/deepseek-chat-v3-0324": {
      "rank": 142,
      "pos": 142,
-     "score": 0.0001,
-     "label": "2.2B",
-     "growth_pct": -41,
+     "score": 0.0002,
+     "label": "2.3B",
+     "growth_pct": 4,
      "unit": "tokens",
-     "value": 2246776394.0
+     "value": 2311817580.0
     },
-    "scaledown/summarize": {
+    "anthropic/claude-opus-4.7": {
      "rank": 143,
      "pos": 143,
      "score": 0.0001,
-     "label": "2.2B",
-     "growth_pct": -13,
+     "label": "2.3B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 2226950270.0
+     "value": 2268554711.0
     },
-    "moonshotai/kimi-k2.5": {
+    "qwen/qwen3.8-2.4t-a95b": {
      "rank": 144,
      "pos": 144,
      "score": 0.0001,
      "label": "2.2B",
-     "growth_pct": -6,
+     "growth_pct": -9,
      "unit": "tokens",
-     "value": 2156569465.0
+     "value": 2236698813.0
     },
     "mistralai/mistral-small-2603": {
      "rank": 145,
      "pos": 145,
      "score": 0.0001,
-     "label": "2.1B",
-     "growth_pct": -9,
+     "label": "2.2B",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 2118762858.0
+     "value": 2166035641.0
     },
-    "deepseek/deepseek-chat": {
+    "nvidia/nemotron-3-super-120b-a12b": {
      "rank": 146,
      "pos": 146,
      "score": 0.0001,
-     "label": "2.0B",
-     "growth_pct": -49,
+     "label": "2.1B",
+     "growth_pct": 100,
      "unit": "tokens",
-     "value": 2046373447.0
+     "value": 2132559397.0
     },
-    "inclusionai/ling-3.1-flash": {
+    "moonshotai/kimi-k2.5": {
      "rank": 147,
      "pos": 147,
      "score": 0.0001,
-     "label": "2.0B",
-     "growth_pct": 10,
+     "label": "2.1B",
+     "growth_pct": -7,
      "unit": "tokens",
-     "value": 2025594732.0
+     "value": 2074110095.0
     },
-    "qwen/qwen3-coder": {
+    "openai/gpt-5.2": {
      "rank": 148,
      "pos": 148,
      "score": 0.0001,
      "label": "2.0B",
-     "growth_pct": -18,
+     "growth_pct": -34,
      "unit": "tokens",
-     "value": 1986822737.0
+     "value": 2021369187.0
     },
-    "nvidia/nemotron-3-super-120b-a12b": {
+    "z-ai/glm-5.1": {
      "rank": 149,
      "pos": 149,
      "score": 0.0001,
      "label": "2.0B",
-     "growth_pct": 99,
+     "growth_pct": 34,
      "unit": "tokens",
-     "value": 1982386800.0
+     "value": 2006302129.0
     },
-    "google/gemini-nano-banana-3": {
+    "deepseek/deepseek-chat": {
      "rank": 150,
      "pos": 150,
      "score": 0.0001,
-     "label": "1.9B",
-     "growth_pct": 15,
+     "label": "2.0B",
+     "growth_pct": -45,
      "unit": "tokens",
-     "value": 1876601835.0
+     "value": 1990625146.0
     },
-    "z-ai/glm-5.1": {
+    "qwen/qwen3-coder": {
      "rank": 151,
      "pos": 151,
      "score": 0.0001,
-     "label": "1.9B",
-     "growth_pct": 27,
+     "label": "2.0B",
+     "growth_pct": -14,
      "unit": "tokens",
-     "value": 1856934655.0
+     "value": 1989182072.0
     },
-    "meta/muse-glimmer-30b": {
+    "qwen/qwen3.5-397b-a17b": {
      "rank": 152,
      "pos": 152,
      "score": 0.0001,
-     "label": "1.7B",
-     "growth_pct": -71,
+     "label": "2.0B",
+     "growth_pct": -48,
      "unit": "tokens",
-     "value": 1711447190.0
+     "value": 1970557352.0
     },
-    "z-ai/glm-4.6": {
+    "google/gemini-nano-banana-3": {
      "rank": 153,
      "pos": 153,
      "score": 0.0001,
-     "label": "1.6B",
-     "growth_pct": -3,
+     "label": "1.8B",
+     "growth_pct": 12,
      "unit": "tokens",
-     "value": 1607996385.0
+     "value": 1847631166.0
     },
-    "deepseek/deepseek-v3.2-exp": {
+    "z-ai/glm-4.6": {
      "rank": 154,
      "pos": 154,
      "score": 0.0001,
-     "label": "1.5B",
-     "growth_pct": 10,
+     "label": "1.6B",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 1499709209.0
+     "value": 1595641336.0
     },
-    "qwen/qwen3.6-plus": {
+    "deepseek/deepseek-v3.2-exp": {
      "rank": 155,
      "pos": 155,
      "score": 0.0001,
-     "label": "1.5B",
-     "growth_pct": -3,
+     "label": "1.6B",
+     "growth_pct": 17,
      "unit": "tokens",
-     "value": 1489849843.0
+     "value": 1564127097.0
     },
-    "ibm-granite/granite-4.2-8b": {
+    "qwen/qwen3.6-plus": {
      "rank": 156,
      "pos": 156,
      "score": 0.0001,
      "label": "1.5B",
-     "growth_pct": -26,
+     "growth_pct": 3,
      "unit": "tokens",
-     "value": 1468697373.0
+     "value": 1542873120.0
     },
-    "qwen/qwen3.8-2.4t-a95b": {
+    "meta/muse-glimmer-30b": {
      "rank": 157,
      "pos": 157,
      "score": 0.0001,
-     "label": "1.4B",
-     "growth_pct": -36,
+     "label": "1.5B",
+     "growth_pct": -74,
      "unit": "tokens",
-     "value": 1432593318.0
+     "value": 1525682045.0
     },
     "openai/gpt-6.2-astra-pro": {
      "rank": 158,
      "pos": 158,
      "score": 0.0001,
      "label": "1.4B",
-     "growth_pct": 61,
+     "growth_pct": 76,
      "unit": "tokens",
-     "value": 1429376598.0
+     "value": 1446960335.0
     },
-    "qwen/qwen3-vl-30b-a3b-instruct": {
+    "openai/gpt-6.1-terra-pro": {
      "rank": 159,
      "pos": 159,
      "score": 0.0001,
      "label": "1.4B",
-     "growth_pct": 3,
+     "growth_pct": 13,
      "unit": "tokens",
-     "value": 1424794270.0
+     "value": 1437139587.0
     },
-    "anthropic/claude-fable-5": {
+    "google/gemma-3-12b-it": {
      "rank": 160,
      "pos": 160,
      "score": 0.0001,
-     "label": "1.3B",
-     "growth_pct": 26,
+     "label": "1.4B",
+     "growth_pct": 58,
      "unit": "tokens",
-     "value": 1297850530.0
+     "value": 1414881173.0
     },
-    "openai/gpt-6.1-terra-pro": {
+    "qwen/qwen3-vl-30b-a3b-instruct": {
      "rank": 161,
      "pos": 161,
      "score": 0.0001,
-     "label": "1.3B",
+     "label": "1.4B",
      "growth_pct": 1,
      "unit": "tokens",
-     "value": 1268799032.0
+     "value": 1397091864.0
     },
     "deepseek/deepseek-r1-0528": {
      "rank": 162,
      "pos": 162,
      "score": 0.0001,
      "label": "1.2B",
-     "growth_pct": 0,
+     "growth_pct": -1,
      "unit": "tokens",
-     "value": 1247886655.0
+     "value": 1246488697.0
     },
-    "openai/gpt-5.3-codex": {
+    "anthropic/claude-fable-5": {
      "rank": 163,
      "pos": 163,
      "score": 0.0001,
      "label": "1.2B",
-     "growth_pct": -18,
+     "growth_pct": 30,
      "unit": "tokens",
-     "value": 1196830595.0
+     "value": 1246089457.0
     },
-    "google/gemma-3-12b-it": {
+    "ibm-granite/granite-4.2-8b": {
      "rank": 164,
      "pos": 164,
      "score": 0.0001,
      "label": "1.2B",
-     "growth_pct": 32,
+     "growth_pct": -46,
      "unit": "tokens",
-     "value": 1184355683.0
+     "value": 1193096320.0
     },
-    "openai/gpt-6.1-sol-pro": {
+    "google/gemma-3-4b-it": {
      "rank": 165,
      "pos": 165,
      "score": 0.0001,
      "label": "1.1B",
-     "growth_pct": 23,
+     "growth_pct": 341,
      "unit": "tokens",
-     "value": 1113005736.0
+     "value": 1115970668.0
     },
-    "qwen/qwen3-14b": {
+    "openai/gpt-6.1-sol-pro": {
      "rank": 166,
      "pos": 166,
      "score": 0.0001,
      "label": "1.1B",
-     "growth_pct": 81,
+     "growth_pct": 28,
      "unit": "tokens",
-     "value": 1080732720.0
+     "value": 1103557923.0
     },
-    "qwen/qwen3.6-27b": {
+    "anthropic/claude-opus-4.5": {
      "rank": 167,
      "pos": 167,
      "score": 0.0001,
      "label": "1.1B",
-     "growth_pct": -15,
+     "growth_pct": 50,
      "unit": "tokens",
-     "value": 1062675965.0
+     "value": 1090134083.0
     },
-    "z-ai/glm-5.3-prime": {
+    "openai/gpt-5.3-codex": {
      "rank": 168,
      "pos": 168,
      "score": 0.0001,
      "label": "1.1B",
-     "growth_pct": 2,
+     "growth_pct": -29,
      "unit": "tokens",
-     "value": 1060366944.0
+     "value": 1081028735.0
     },
-    "qwen/qwen3.6-flash": {
+    "qwen/qwen3.6-27b": {
      "rank": 169,
      "pos": 169,
      "score": 0.0001,
-     "label": "1.0B",
-     "growth_pct": 9,
+     "label": "1.1B",
+     "growth_pct": -14,
      "unit": "tokens",
-     "value": 1027137739.0
+     "value": 1076438793.0
     },
-    "anthropic/claude-opus-4.5": {
+    "qwen/qwen3-14b": {
      "rank": 170,
      "pos": 170,
      "score": 0.0001,
      "label": "1.0B",
-     "growth_pct": 33,
+     "growth_pct": 51,
      "unit": "tokens",
-     "value": 1015183488.0
+     "value": 1034285316.0
     },
     "meta-llama/llama-4-maverick": {
      "rank": 171,
      "pos": 171,
      "score": 0.0001,
      "label": "1.0B",
-     "growth_pct": 4,
+     "growth_pct": 7,
      "unit": "tokens",
-     "value": 1006442955.0
+     "value": 1018089110.0
     },
     "z-ai/glm-5.3-flashx-legal": {
      "rank": 172,
      "pos": 172,
      "score": 0.0001,
-     "label": "927.4M",
-     "growth_pct": -24,
+     "label": "992.0M",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 927380564.0
+     "value": 991972449.0
     },
-    "openai/gpt-4o": {
+    "z-ai/glm-5.3-prime": {
      "rank": 173,
      "pos": 173,
      "score": 0.0001,
-     "label": "915.4M",
-     "growth_pct": -16,
+     "label": "965.5M",
+     "growth_pct": -13,
      "unit": "tokens",
-     "value": 915447027.0
+     "value": 965494509.0
     },
     "google/gemini-3.1-flash-image": {
      "rank": 174,
      "pos": 174,
      "score": 0.0001,
-     "label": "913.0M",
-     "growth_pct": 4,
+     "label": "910.2M",
+     "growth_pct": 2,
      "unit": "tokens",
-     "value": 913012109.0
+     "value": 910167026.0
     },
-    "xiaomi/mimo-v2.6-pro-ultraspeed": {
+    "qwen/qwen3.6-flash": {
      "rank": 175,
      "pos": 175,
      "score": 0.0001,
-     "label": "901.0M",
+     "label": "907.4M",
      "growth_pct": -14,
      "unit": "tokens",
-     "value": 900969122.0
+     "value": 907374142.0
     },
-    "baidu/ernie-5.5-flash-preview": {
+    "openai/gpt-4o": {
      "rank": 176,
      "pos": 176,
      "score": 0.0001,
-     "label": "889.6M",
-     "growth_pct": 44,
+     "label": "880.5M",
+     "growth_pct": -19,
      "unit": "tokens",
-     "value": 889571118.0
+     "value": 880521816.0
     },
-    "openai/gpt-oss-safeguard-20b": {
+    "mistralai/mistral-small-24b-instruct-2501": {
      "rank": 177,
      "pos": 177,
      "score": 0.0001,
-     "label": "833.6M",
-     "growth_pct": -12,
+     "label": "864.6M",
+     "growth_pct": 131,
      "unit": "tokens",
-     "value": 833567236.0
+     "value": 864617442.0
     },
-    "mistralai/mistral-large-2512": {
+    "xiaomi/mimo-v2.6-pro-ultraspeed": {
      "rank": 178,
      "pos": 178,
      "score": 0.0001,
-     "label": "807.8M",
-     "growth_pct": -13,
+     "label": "842.2M",
+     "growth_pct": -26,
      "unit": "tokens",
-     "value": 807808288.0
+     "value": 842231255.0
     },
-    "mistralai/ministral-8b-2512": {
+    "baidu/ernie-5.5-flash-preview": {
      "rank": 179,
      "pos": 179,
      "score": 0.0001,
-     "label": "805.2M",
-     "growth_pct": 44,
+     "label": "834.2M",
+     "growth_pct": 11,
      "unit": "tokens",
-     "value": 805229327.0
+     "value": 834244559.0
     },
-    "google/gemma-3-4b-it": {
+    "mistralai/mistral-large-2512": {
      "rank": 180,
      "pos": 180,
      "score": 0.0001,
-     "label": "785.6M",
-     "growth_pct": 359,
+     "label": "822.6M",
+     "growth_pct": -12,
      "unit": "tokens",
-     "value": 785592267.0
+     "value": 822640809.0
     },
-    "inference-net/schematron-v2-turbo": {
+    "mistralai/ministral-8b-2512": {
      "rank": 181,
      "pos": 181,
      "score": 0.0001,
-     "label": "773.1M",
-     "growth_pct": 591,
+     "label": "817.7M",
+     "growth_pct": 53,
      "unit": "tokens",
-     "value": 773102823.0
-    },
-    "qwen/qwen3-vl-8b-instruct": {
-     "rank": 182,
-     "pos": 182,
-     "score": 0.0,
-     "label": "761.6M",
-     "growth_pct": 18,
-     "unit": "tokens",
-     "value": 761556312.0
-    },
-    "qwen/qwen3-next-80b-a3b-instruct": {
-     "rank": 183,
-     "pos": 183,
-     "score": 0.0,
-     "label": "744.4M",
-     "growth_pct": 4,
-     "unit": "tokens",
-     "value": 744411931.0
-    },
-    "qwen/qwen3.7-max": {
-     "rank": 184,
-     "pos": 184,
-     "score": 0.0,
-     "label": "737.5M",
-     "growth_pct": 51,
-     "unit": "tokens",
-     "value": 737464375.0
+     "value": 817679431.0
     },
     "stepfun/step-3.7-flash": {
+     "rank": 182,
+     "pos": 182,
+     "score": 0.0001,
+     "label": "817.3M",
+     "growth_pct": 9,
+     "unit": "tokens",
+     "value": 817269844.0
+    },
+    "openai/gpt-oss-safeguard-20b": {
+     "rank": 183,
+     "pos": 183,
+     "score": 0.0001,
+     "label": "803.4M",
+     "growth_pct": -18,
+     "unit": "tokens",
+     "value": 803445462.0
+    },
+    "qwen/qwen3-vl-8b-instruct": {
+     "rank": 184,
+     "pos": 184,
+     "score": 0.0001,
+     "label": "778.0M",
+     "growth_pct": 27,
+     "unit": "tokens",
+     "value": 778044517.0
+    },
+    "qwen/qwen3-next-80b-a3b-instruct": {
      "rank": 185,
      "pos": 185,
      "score": 0.0,
-     "label": "705.8M",
-     "growth_pct": -13,
+     "label": "741.0M",
+     "growth_pct": 0,
      "unit": "tokens",
-     "value": 705840626.0
+     "value": 740991711.0
     },
-    "openai/gpt-5": {
+    "qwen/qwen3.7-max": {
      "rank": 186,
      "pos": 186,
      "score": 0.0,
-     "label": "696.7M",
-     "growth_pct": -38,
+     "label": "735.3M",
+     "growth_pct": 58,
      "unit": "tokens",
-     "value": 696670710.0
+     "value": 735335195.0
     },
     "meta-llama/llama-4-scout": {
      "rank": 187,
      "pos": 187,
      "score": 0.0,
-     "label": "691.4M",
-     "growth_pct": -2,
+     "label": "701.7M",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 691445438.0
+     "value": 701733414.0
     },
-    "qwen/qwen3.5-27b": {
+    "openai/gpt-5": {
      "rank": 188,
      "pos": 188,
      "score": 0.0,
-     "label": "678.0M",
-     "growth_pct": -79,
+     "label": "699.5M",
+     "growth_pct": -37,
      "unit": "tokens",
-     "value": 677989160.0
+     "value": 699524854.0
     },
     "inclusionai/ling-3.2-flash": {
      "rank": 189,
      "pos": 189,
      "score": 0.0,
-     "label": "666.6M",
-     "growth_pct": -34,
+     "label": "690.2M",
+     "growth_pct": -29,
      "unit": "tokens",
-     "value": 666558111.0
+     "value": 690245987.0
     },
-    "bytedance-seed/seed-2.0-mini": {
+    "qwen/qwen3.5-27b": {
      "rank": 190,
      "pos": 190,
      "score": 0.0,
-     "label": "648.8M",
-     "growth_pct": -34,
+     "label": "619.2M",
+     "growth_pct": -79,
      "unit": "tokens",
-     "value": 648815509.0
+     "value": 619235748.0
     },
-    "qwen/qwen3-coder-30b-a3b-instruct": {
+    "bytedance-seed/seed-2.0-mini": {
      "rank": 191,
      "pos": 191,
      "score": 0.0,
-     "label": "591.4M",
-     "growth_pct": 138,
+     "label": "600.0M",
+     "growth_pct": -36,
      "unit": "tokens",
-     "value": 591387428.0
+     "value": 599952048.0
     },
-    "openai/gpt-6-sol-pro": {
+    "qwen/qwen3-coder-30b-a3b-instruct": {
      "rank": 192,
      "pos": 192,
      "score": 0.0,
-     "label": "565.3M",
-     "growth_pct": 27,
+     "label": "585.0M",
+     "growth_pct": 140,
      "unit": "tokens",
-     "value": 565330818.0
+     "value": 585046654.0
     },
     "deepseek/deepseek-v3.1-terminus": {
      "rank": 193,
      "pos": 193,
      "score": 0.0,
-     "label": "561.7M",
-     "growth_pct": -32,
+     "label": "573.4M",
+     "growth_pct": -27,
      "unit": "tokens",
-     "value": 561722555.0
+     "value": 573406799.0
     },
-    "openai/gpt-4o-mini-2024-07-18": {
+    "openai/gpt-6-sol-pro": {
      "rank": 194,
      "pos": 194,
      "score": 0.0,
-     "label": "540.5M",
-     "growth_pct": -26,
+     "label": "556.3M",
+     "growth_pct": 42,
      "unit": "tokens",
-     "value": 540498992.0
+     "value": 556318739.0
     },
-    "mistralai/ministral-14b-2512": {
+    "openai/gpt-4o-mini-2024-07-18": {
      "rank": 195,
      "pos": 195,
      "score": 0.0,
-     "label": "512.4M",
-     "growth_pct": -7,
+     "label": "549.7M",
+     "growth_pct": -9,
      "unit": "tokens",
-     "value": 512431181.0
+     "value": 549697683.0
     },
     "qwen/qwen3.8-max-prime": {
      "rank": 196,
      "pos": 196,
      "score": 0.0,
-     "label": "507.8M",
-     "growth_pct": 152,
+     "label": "542.2M",
+     "growth_pct": 156,
      "unit": "tokens",
-     "value": 507775495.0
+     "value": 542204666.0
     },
-    "mistralai/mistral-small-24b-instruct-2501": {
+    "xiaomi/mimo-v2.6-flash-mopd": {
      "rank": 197,
      "pos": 197,
      "score": 0.0,
-     "label": "504.5M",
-     "growth_pct": 29,
+     "label": "525.5M",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 504481374.0
+     "value": 525450568.0
     },
-    "xiaomi/mimo-v2.6-flash-mopd": {
+    "mistralai/ministral-14b-2512": {
      "rank": 198,
      "pos": 198,
      "score": 0.0,
-     "label": "486.2M",
-     "growth_pct": -27,
+     "label": "486.9M",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 486168908.0
+     "value": 486919233.0
     },
-    "mistralai/mistral-medium-3-5": {
+    "openai/gpt-5.6-sol-pro": {
      "rank": 199,
      "pos": 199,
      "score": 0.0,
-     "label": "423.5M",
-     "growth_pct": -25,
+     "label": "449.2M",
+     "growth_pct": -36,
      "unit": "tokens",
-     "value": 423483966.0
+     "value": 449160011.0
     },
-    "qwen/qwen-2.5-72b-instruct": {
+    "mistralai/mistral-medium-3-5": {
      "rank": 200,
      "pos": 200,
      "score": 0.0,
-     "label": "420.5M",
-     "growth_pct": -19,
+     "label": "425.5M",
+     "growth_pct": -20,
      "unit": "tokens",
-     "value": 420468556.0
+     "value": 425506127.0
     },
-    "openai/gpt-5.6-sol-pro": {
+    "qwen/qwen-2.5-72b-instruct": {
      "rank": 201,
      "pos": 201,
      "score": 0.0,
-     "label": "412.1M",
-     "growth_pct": -48,
+     "label": "418.7M",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 412126048.0
+     "value": 418715773.0
     },
-    "aion-labs/aion-3.5-mini": {
+    "inference-net/schematron-v2-turbo": {
      "rank": 202,
      "pos": 202,
      "score": 0.0,
-     "label": "396.1M",
-     "growth_pct": 0,
+     "label": "408.8M",
+     "growth_pct": -16,
      "unit": "tokens",
-     "value": 396138727.0
+     "value": 408810838.0
     },
-    "thinkingmachines/inkling-small": {
+    "aion-labs/aion-3.5-mini": {
      "rank": 203,
      "pos": 203,
      "score": 0.0,
-     "label": "385.0M",
-     "growth_pct": 322,
+     "label": "381.9M",
+     "growth_pct": -6,
      "unit": "tokens",
-     "value": 384989228.0
+     "value": 381854507.0
     },
-    "microsoft/phi-4": {
+    "thinkingmachines/inkling-small": {
      "rank": 204,
      "pos": 204,
      "score": 0.0,
-     "label": "377.3M",
-     "growth_pct": 172,
+     "label": "381.7M",
+     "growth_pct": 313,
      "unit": "tokens",
-     "value": 377337331.0
+     "value": 381715669.0
     },
     "aion-labs/aion-3.5": {
      "rank": 205,
      "pos": 205,
      "score": 0.0,
-     "label": "369.8M",
-     "growth_pct": -9,
+     "label": "375.2M",
+     "growth_pct": -7,
      "unit": "tokens",
-     "value": 369833910.0
+     "value": 375217379.0
     },
     "cohere/command-a-plus": {
      "rank": 206,
      "pos": 206,
      "score": 0.0,
-     "label": "360.5M",
-     "growth_pct": 2,
+     "label": "349.8M",
+     "growth_pct": 50,
      "unit": "tokens",
-     "value": 360497646.0
+     "value": 349802795.0
     },
-    "meta/muse-spark-1.1": {
+    "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
      "rank": 207,
      "pos": 207,
      "score": 0.0,
-     "label": "357.8M",
-     "growth_pct": -10,
+     "label": "341.3M",
+     "growth_pct": -6,
      "unit": "tokens",
-     "value": 357770928.0
+     "value": 341294928.0
     },
-    "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+    "qwen/qwen3.5-plus-20260420": {
      "rank": 208,
      "pos": 208,
      "score": 0.0,
-     "label": "353.7M",
-     "growth_pct": -3,
+     "label": "340.7M",
+     "growth_pct": -1,
      "unit": "tokens",
-     "value": 353660677.0
+     "value": 340677719.0
     },
-    "bytedance-seed/seed-2.0-lite": {
+    "openai/gpt-6-astra-pro": {
      "rank": 209,
      "pos": 209,
      "score": 0.0,
-     "label": "334.6M",
-     "growth_pct": 37,
+     "label": "334.1M",
+     "growth_pct": 5,
      "unit": "tokens",
-     "value": 334620978.0
+     "value": 334147922.0
     },
-    "minimax/minimax-m2.5": {
+    "motif-technologies/motif-3": {
      "rank": 210,
      "pos": 210,
      "score": 0.0,
-     "label": "327.9M",
-     "growth_pct": 31,
+     "label": "323.1M",
+     "growth_pct": -59,
      "unit": "tokens",
-     "value": 327893607.0
+     "value": 323087975.0
     },
-    "motif-technologies/motif-3": {
+    "perplexity/sonar": {
      "rank": 211,
      "pos": 211,
      "score": 0.0,
-     "label": "322.9M",
-     "growth_pct": -59,
+     "label": "312.3M",
+     "growth_pct": -21,
      "unit": "tokens",
-     "value": 322928816.0
+     "value": 312262155.0
     },
-    "perplexity/sonar": {
+    "qwen/qwen3.5-122b-a10b": {
      "rank": 212,
      "pos": 212,
      "score": 0.0,
-     "label": "320.5M",
-     "growth_pct": -20,
+     "label": "311.2M",
+     "growth_pct": -81,
      "unit": "tokens",
-     "value": 320453156.0
+     "value": 311209957.0
     },
-    "qwen/qwen3.5-122b-a10b": {
+    "google/gemini-nano-banana-2.1": {
      "rank": 213,
      "pos": 213,
      "score": 0.0,
-     "label": "303.6M",
-     "growth_pct": -85,
+     "label": "307.8M",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 303623702.0
+     "value": 307810563.0
     },
-    "google/gemini-nano-banana-2.1": {
+    "meta/muse-spark-1.1": {
      "rank": 214,
      "pos": 214,
      "score": 0.0,
-     "label": "301.3M",
-     "growth_pct": -6,
+     "label": "305.9M",
+     "growth_pct": -31,
      "unit": "tokens",
-     "value": 301279126.0
+     "value": 305884127.0
     },
-    "openai/gpt-6-astra-pro": {
+    "mistralai/ministral-3b-2512": {
      "rank": 215,
      "pos": 215,
      "score": 0.0,
-     "label": "300.3M",
-     "growth_pct": -15,
+     "label": "296.3M",
+     "growth_pct": -20,
      "unit": "tokens",
-     "value": 300336719.0
+     "value": 296291217.0
     },
     "minimax/minimax-m2.7": {
      "rank": 216,
      "pos": 216,
      "score": 0.0,
-     "label": "294.8M",
+     "label": "288.8M",
      "growth_pct": -24,
      "unit": "tokens",
-     "value": 294783524.0
+     "value": 288808112.0
     },
-    "qwen/qwen3.5-plus-20260420": {
+    "meta-llama/llama-guard-4-12b": {
      "rank": 217,
      "pos": 217,
      "score": 0.0,
-     "label": "282.4M",
-     "growth_pct": -31,
+     "label": "281.1M",
+     "growth_pct": 3,
      "unit": "tokens",
-     "value": 282387925.0
+     "value": 281051072.0
     },
-    "meta-llama/llama-guard-4-12b": {
+    "sakana/fugu-ultra-v2": {
      "rank": 218,
      "pos": 218,
      "score": 0.0,
-     "label": "281.8M",
-     "growth_pct": 5,
+     "label": "280.1M",
+     "growth_pct": 901,
      "unit": "tokens",
-     "value": 281754532.0
+     "value": 280063782.0
     },
-    "sakana/fugu-max": {
+    "bytedance-seed/seed-2.0-lite": {
      "rank": 219,
      "pos": 219,
      "score": 0.0,
-     "label": "276.9M",
-     "growth_pct": 72,
+     "label": "279.2M",
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 276862594.0
+     "value": 279209761.0
     },
-    "mistralai/ministral-3b-2512": {
+    "sakana/fugu-max": {
      "rank": 220,
      "pos": 220,
      "score": 0.0,
-     "label": "265.9M",
-     "growth_pct": -29,
+     "label": "277.2M",
+     "growth_pct": 160,
      "unit": "tokens",
-     "value": 265940300.0
+     "value": 277175530.0
     },
-    "sakana/fugu-ultra-v2": {
+    "thinkingmachines/inkling": {
      "rank": 221,
      "pos": 221,
      "score": 0.0,
-     "label": "262.1M",
-     "growth_pct": 303,
+     "label": "275.5M",
+     "growth_pct": -9,
      "unit": "tokens",
-     "value": 262058513.0
+     "value": 275480014.0
     },
     "sao10k/l3-lunaris-8b": {
      "rank": 222,
      "pos": 222,
      "score": 0.0,
-     "label": "249.9M",
-     "growth_pct": 5,
+     "label": "253.6M",
+     "growth_pct": 8,
      "unit": "tokens",
-     "value": 249918689.0
+     "value": 253631874.0
     },
-    "thinkingmachines/inkling": {
+    "minimax/minimax-m2.5": {
      "rank": 223,
      "pos": 223,
      "score": 0.0,
-     "label": "231.4M",
-     "growth_pct": -49,
+     "label": "239.5M",
+     "growth_pct": -29,
      "unit": "tokens",
-     "value": 231384241.0
+     "value": 239466708.0
     },
-    "qwen/qwen3.5-plus-02-15": {
+    "liquid/lfm-2.5-24b-a2b": {
      "rank": 224,
      "pos": 224,
      "score": 0.0,
-     "label": "206.4M",
-     "growth_pct": -10,
+     "label": "225.1M",
+     "growth_pct": 149,
      "unit": "tokens",
-     "value": 206441567.0
+     "value": 225143519.0
     },
-    "qwen/qwen-plus": {
+    "qwen/qwen3-30b-a3b": {
      "rank": 225,
      "pos": 225,
      "score": 0.0,
-     "label": "202.8M",
-     "growth_pct": -1,
+     "label": "215.4M",
+     "growth_pct": -56,
      "unit": "tokens",
-     "value": 202847294.0
+     "value": 215442720.0
     },
-    "qwen/qwen3-30b-a3b": {
+    "qwen/qwen3.5-plus-02-15": {
      "rank": 226,
      "pos": 226,
      "score": 0.0,
-     "label": "201.2M",
-     "growth_pct": -60,
+     "label": "205.6M",
+     "growth_pct": -10,
      "unit": "tokens",
-     "value": 201236940.0
+     "value": 205648770.0
     },
-    "google/gemini-3.1-flash-lite-image": {
+    "microsoft/phi-4": {
      "rank": 227,
      "pos": 227,
      "score": 0.0,
-     "label": "197.3M",
-     "growth_pct": -1,
+     "label": "202.5M",
+     "growth_pct": -36,
      "unit": "tokens",
-     "value": 197316329.0
+     "value": 202489453.0
     },
     "inclusionai/lingsante-3.1-air-vl": {
      "rank": 228,
      "pos": 228,
      "score": 0.0,
-     "label": "191.2M",
-     "growth_pct": -59,
+     "label": "195.0M",
+     "growth_pct": -57,
      "unit": "tokens",
-     "value": 191157746.0
+     "value": 195028631.0
     },
-    "openai/gpt-4o-2024-11-20": {
+    "openai/gpt-4o-2024-08-06": {
      "rank": 229,
      "pos": 229,
      "score": 0.0,
-     "label": "190.1M",
-     "growth_pct": 24,
+     "label": "193.0M",
+     "growth_pct": 3,
      "unit": "tokens",
-     "value": 190144912.0
+     "value": 192975542.0
     },
     "thedrummer/cydonia-24b-v4.1": {
      "rank": 230,
      "pos": 230,
      "score": 0.0,
-     "label": "189.4M",
-     "growth_pct": 9,
+     "label": "192.9M",
+     "growth_pct": 19,
      "unit": "tokens",
-     "value": 189441681.0
+     "value": 192857471.0
     },
-    "z-ai/glm-4.5-air": {
+    "google/gemini-3.1-flash-lite-image": {
      "rank": 231,
      "pos": 231,
      "score": 0.0,
-     "label": "189.2M",
-     "growth_pct": -24,
+     "label": "192.4M",
+     "growth_pct": -4,
      "unit": "tokens",
-     "value": 189178213.0
+     "value": 192393703.0
     },
-    "liquid/lfm-2.5-24b-a2b": {
+    "z-ai/glm-4.5-air": {
      "rank": 232,
      "pos": 232,
      "score": 0.0,
-     "label": "186.4M",
-     "growth_pct": 159,
+     "label": "187.9M",
+     "growth_pct": -20,
      "unit": "tokens",
-     "value": 186443201.0
+     "value": 187892568.0
     },
-    "openai/gpt-4o-2024-08-06": {
+    "qwen/qwen-plus": {
      "rank": 233,
      "pos": 233,
      "score": 0.0,
-     "label": "183.9M",
-     "growth_pct": -2,
+     "label": "184.8M",
+     "growth_pct": -16,
      "unit": "tokens",
-     "value": 183861300.0
+     "value": 184809528.0
     },
-    "qwen/qwen2.5-vl-72b-instruct": {
+    "openai/gpt-4o-2024-11-20": {
      "rank": 234,
      "pos": 234,
      "score": 0.0,
-     "label": "166.7M",
-     "growth_pct": 0,
+     "label": "183.3M",
+     "growth_pct": 17,
      "unit": "tokens",
-     "value": 166733401.0
+     "value": 183314076.0
     },
-    "bytedance-seed/seed-2-1-turbo": {
+    "z-ai/glm-4.6v": {
      "rank": 235,
      "pos": 235,
      "score": 0.0,
      "label": "164.5M",
-     "growth_pct": 37,
+     "growth_pct": 21,
      "unit": "tokens",
-     "value": 164529970.0
+     "value": 164521819.0
     },
-    "z-ai/glm-4.6v": {
+    "scaledown/toolcall-fast": {
      "rank": 236,
      "pos": 236,
      "score": 0.0,
-     "label": "157.4M",
-     "growth_pct": -4,
+     "label": "163.9M",
+     "growth_pct": 623,
      "unit": "tokens",
-     "value": 157386016.0
+     "value": 163925038.0
     },
-    "bytedance/ui-tars-1.5-7b": {
+    "aion-labs/aion-2.0": {
      "rank": 237,
      "pos": 237,
      "score": 0.0,
-     "label": "154.3M",
-     "growth_pct": 172,
+     "label": "158.8M",
+     "growth_pct": 65,
      "unit": "tokens",
-     "value": 154253706.0
+     "value": 158831519.0
     },
-    "aion-labs/aion-2.0": {
+    "google/gemini-2.5-flash-image": {
      "rank": 238,
      "pos": 238,
      "score": 0.0,
-     "label": "149.1M",
-     "growth_pct": 51,
+     "label": "153.3M",
+     "growth_pct": 18,
      "unit": "tokens",
-     "value": 149057051.0
+     "value": 153279839.0
     },
-    "aion-labs/aion-3.0": {
+    "x-ai/grok-4.20-multi-agent": {
      "rank": 239,
      "pos": 239,
      "score": 0.0,
-     "label": "145.9M",
-     "growth_pct": 10,
+     "label": "148.9M",
+     "growth_pct": 6,
      "unit": "tokens",
-     "value": 145929555.0
+     "value": 148871211.0
     },
-    "google/gemini-2.5-flash-image": {
+    "qwen/qwen2.5-vl-72b-instruct": {
      "rank": 240,
      "pos": 240,
      "score": 0.0,
-     "label": "143.7M",
-     "growth_pct": 9,
+     "label": "148.0M",
+     "growth_pct": -14,
      "unit": "tokens",
-     "value": 143686338.0
+     "value": 148047236.0
     },
-    "openai/gpt-chat-latest": {
+    "bytedance-seed/seed-2-1-turbo": {
      "rank": 241,
      "pos": 241,
      "score": 0.0,
-     "label": "143.1M",
-     "growth_pct": -31,
+     "label": "148.0M",
+     "growth_pct": 17,
      "unit": "tokens",
-     "value": 143082842.0
+     "value": 147982899.0
     },
-    "x-ai/grok-4.20-multi-agent": {
+    "openai/gpt-chat-latest": {
      "rank": 242,
      "pos": 242,
      "score": 0.0,
-     "label": "142.3M",
-     "growth_pct": -1,
+     "label": "145.3M",
+     "growth_pct": -25,
      "unit": "tokens",
-     "value": 142257879.0
+     "value": 145292710.0
     },
-    "z-ai/glm-5v-turbo": {
+    "aion-labs/aion-3.0": {
      "rank": 243,
      "pos": 243,
      "score": 0.0,
-     "label": "141.1M",
+     "label": "142.7M",
      "growth_pct": 7,
      "unit": "tokens",
-     "value": 141134760.0
+     "value": 142657578.0
     },
-    "scaledown/toolcall-fast": {
+    "radixark/daisyrose-27b": {
      "rank": 244,
      "pos": 244,
      "score": 0.0,
-     "label": "140.9M",
-     "growth_pct": 522,
+     "label": "142.0M",
+     "growth_pct": -13,
      "unit": "tokens",
-     "value": 140859319.0
+     "value": 142043090.0
     },
-    "openai/gpt-5.4-image-2": {
+    "z-ai/glm-5v-turbo": {
      "rank": 245,
      "pos": 245,
      "score": 0.0,
-     "label": "130.9M",
-     "growth_pct": 0,
+     "label": "142.0M",
+     "growth_pct": 8,
      "unit": "tokens",
-     "value": 130893654.0
+     "value": 141991410.0
     },
-    "liquid/lfm-3-1.7b": {
+    "bytedance/ui-tars-1.5-7b": {
      "rank": 246,
      "pos": 246,
      "score": 0.0,
-     "label": "128.8M",
-     "growth_pct": -22,
+     "label": "140.4M",
+     "growth_pct": 99,
      "unit": "tokens",
-     "value": 128849471.0
+     "value": 140419041.0
     },
-    "google/gemini-3-pro-image": {
+    "openai/gpt-5.4-image-2": {
      "rank": 247,
      "pos": 247,
      "score": 0.0,
-     "label": "119.5M",
-     "growth_pct": -19,
+     "label": "132.0M",
+     "growth_pct": 1,
      "unit": "tokens",
-     "value": 119498230.0
+     "value": 131972471.0
     },
-    "mistralai/codestral-2508": {
+    "liquid/lfm-3-1.7b": {
      "rank": 248,
      "pos": 248,
      "score": 0.0,
-     "label": "118.3M",
-     "growth_pct": 15,
+     "label": "127.4M",
+     "growth_pct": -18,
      "unit": "tokens",
-     "value": 118297472.0
+     "value": 127443863.0
     },
-    "meta/muse-spark-1.2": {
+    "mistralai/codestral-2508": {
      "rank": 249,
      "pos": 249,
      "score": 0.0,
-     "label": "116.2M",
-     "growth_pct": 35,
+     "label": "124.7M",
+     "growth_pct": 21,
      "unit": "tokens",
-     "value": 116222094.0
+     "value": 124737352.0
     },
-    "openai/gpt-5.1-codex-mini": {
+    "google/gemini-3-pro-image": {
      "rank": 250,
      "pos": 250,
      "score": 0.0,
-     "label": "105.1M",
-     "growth_pct": -25,
+     "label": "117.5M",
+     "growth_pct": -16,
      "unit": "tokens",
-     "value": 105138037.0
+     "value": 117477977.0
     },
-    "openai/gpt-5.6-terra-pro": {
+    "meta/muse-spark-1.2": {
      "rank": 251,
      "pos": 251,
      "score": 0.0,
-     "label": "103.1M",
-     "growth_pct": -20,
+     "label": "111.9M",
+     "growth_pct": 45,
      "unit": "tokens",
-     "value": 103114348.0
+     "value": 111924626.0
     },
-    "perplexity/sonar-pro": {
+    "tngtech/deepseek-r1t2-chimera": {
      "rank": 252,
      "pos": 252,
      "score": 0.0,
-     "label": "101.6M",
-     "growth_pct": -40,
+     "label": "100.3M",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 101566071.0
+     "value": 100348658.0
     },
-    "radixark/daisyrose-27b": {
+    "perplexity/sonar-pro": {
      "rank": 253,
      "pos": 253,
      "score": 0.0,
-     "label": "99.8M",
-     "growth_pct": -40,
+     "label": "96.7M",
+     "growth_pct": -43,
      "unit": "tokens",
-     "value": 99817764.0
+     "value": 96744061.0
     },
-    "tngtech/deepseek-r1t2-chimera": {
+    "openai/gpt-5.2-codex": {
      "rank": 254,
      "pos": 254,
      "score": 0.0,
-     "label": "99.8M",
-     "growth_pct": -5,
+     "label": "93.9M",
+     "growth_pct": 27,
      "unit": "tokens",
-     "value": 99811225.0
+     "value": 93867001.0
     },
-    "qwen/qwen3-coder-flash": {
+    "openai/gpt-5.6-terra-pro": {
      "rank": 255,
      "pos": 255,
      "score": 0.0,
-     "label": "95.8M",
+     "label": "93.6M",
      "growth_pct": -26,
      "unit": "tokens",
-     "value": 95846613.0
+     "value": 93584088.0
     },
-    "anthropic/claude-opus-4.1": {
+    "openai/gpt-5.1-codex-mini": {
      "rank": 256,
      "pos": 256,
      "score": 0.0,
-     "label": "88.8M",
-     "growth_pct": 78,
+     "label": "93.4M",
+     "growth_pct": -38,
      "unit": "tokens",
-     "value": 88846543.0
+     "value": 93402993.0
     },
     "amazon/nova-2-lite-v1": {
      "rank": 257,
      "pos": 257,
      "score": 0.0,
-     "label": "86.5M",
-     "growth_pct": -23,
+     "label": "88.3M",
+     "growth_pct": -26,
      "unit": "tokens",
-     "value": 86499877.0
+     "value": 88325258.0
     },
-    "fireworks/ember-1": {
+    "qwen/qwen3-coder-flash": {
      "rank": 258,
      "pos": 258,
      "score": 0.0,
-     "label": "79.2M",
-     "growth_pct": -81,
+     "label": "81.1M",
+     "growth_pct": -42,
      "unit": "tokens",
-     "value": 79173022.0
+     "value": 81080760.0
     },
-    "openai/gpt-4o-2024-05-13": {
+    "fireworks/ember-1": {
      "rank": 259,
      "pos": 259,
      "score": 0.0,
-     "label": "76.6M",
-     "growth_pct": 1489,
+     "label": "78.3M",
+     "growth_pct": -80,
      "unit": "tokens",
-     "value": 76649071.0
+     "value": 78279177.0
     },
-    "mistralai/voxtral-small-24b-2507": {
+    "upstage/solar-pro-4-contributor": {
      "rank": 260,
      "pos": 260,
      "score": 0.0,
-     "label": "66.3M",
-     "growth_pct": 15,
+     "label": "74.6M",
+     "growth_pct": 2037,
      "unit": "tokens",
-     "value": 66276031.0
+     "value": 74614793.0
     },
-    "mistralai/mistral-small-3.1-24b-instruct": {
+    "anthropic/claude-opus-4.1": {
      "rank": 261,
      "pos": 261,
      "score": 0.0,
-     "label": "65.8M",
-     "growth_pct": 32,
+     "label": "73.4M",
+     "growth_pct": 56,
      "unit": "tokens",
-     "value": 65768887.0
+     "value": 73371106.0
     },
-    "google/gemini-3-pro-image-preview": {
+    "mistralai/voxtral-small-24b-2507": {
      "rank": 262,
      "pos": 262,
      "score": 0.0,
-     "label": "64.8M",
-     "growth_pct": 0,
+     "label": "66.2M",
+     "growth_pct": 15,
      "unit": "tokens",
-     "value": 64773714.0
+     "value": 66181047.0
     },
-    "openai/gpt-5.2-codex": {
+    "google/gemini-3-pro-image-preview": {
      "rank": 263,
      "pos": 263,
      "score": 0.0,
-     "label": "62.7M",
-     "growth_pct": -4,
+     "label": "62.5M",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 62718012.0
+     "value": 62503555.0
     },
-    "upstage/solar-pro-4-contributor": {
+    "amazon/nova-lite-v1": {
      "rank": 264,
      "pos": 264,
      "score": 0.0,
-     "label": "61.8M",
-     "growth_pct": 1757,
+     "label": "59.0M",
+     "growth_pct": -36,
      "unit": "tokens",
-     "value": 61805369.0
+     "value": 58995073.0
     },
-    "amazon/nova-lite-v1": {
+    "amazon/nova-pro-v1": {
      "rank": 265,
      "pos": 265,
      "score": 0.0,
-     "label": "59.9M",
-     "growth_pct": -44,
+     "label": "57.4M",
+     "growth_pct": 16,
      "unit": "tokens",
-     "value": 59912118.0
+     "value": 57442622.0
     },
     "openai/gpt-5.1-codex": {
      "rank": 266,
      "pos": 266,
      "score": 0.0,
-     "label": "58.9M",
-     "growth_pct": -3,
+     "label": "56.9M",
+     "growth_pct": -10,
      "unit": "tokens",
-     "value": 58860146.0
+     "value": 56887360.0
     },
-    "amazon/nova-pro-v1": {
+    "kt/midm-k-3.0-pro": {
      "rank": 267,
      "pos": 267,
      "score": 0.0,
-     "label": "56.8M",
-     "growth_pct": 13,
+     "label": "53.7M",
+     "growth_pct": 107,
      "unit": "tokens",
-     "value": 56819050.0
+     "value": 53689569.0
     },
-    "kt/midm-k-3.0-pro": {
+    "meta-llama/llama-3.1-70b-instruct": {
      "rank": 268,
      "pos": 268,
      "score": 0.0,
-     "label": "54.5M",
-     "growth_pct": 97,
+     "label": "51.0M",
+     "growth_pct": -19,
      "unit": "tokens",
-     "value": 54516306.0
+     "value": 50986609.0
     },
-    "meta-llama/llama-3.1-70b-instruct": {
+    "sakana/fugu-ultra": {
      "rank": 269,
      "pos": 269,
      "score": 0.0,
-     "label": "52.2M",
-     "growth_pct": -30,
+     "label": "46.8M",
+     "growth_pct": 147,
      "unit": "tokens",
-     "value": 52158773.0
+     "value": 46804946.0
     },
     "aion-labs/aion-3.0-mini": {
      "rank": 270,
      "pos": 270,
      "score": 0.0,
-     "label": "51.7M",
-     "growth_pct": 8,
+     "label": "45.9M",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 51745917.0
+     "value": 45945013.0
     },
-    "openai/gpt-audio-mini": {
+    "google/gemini-3.1-flash-image-preview": {
      "rank": 271,
      "pos": 271,
      "score": 0.0,
-     "label": "48.2M",
-     "growth_pct": -35,
+     "label": "44.2M",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 48216300.0
+     "value": 44178754.0
     },
-    "sakana/fugu-ultra": {
+    "thedrummer/unslopnemo-12b": {
      "rank": 272,
      "pos": 272,
      "score": 0.0,
-     "label": "47.5M",
-     "growth_pct": 163,
+     "label": "42.1M",
+     "growth_pct": 21,
      "unit": "tokens",
-     "value": 47485125.0
+     "value": 42050371.0
     },
-    "google/gemini-3.1-flash-image-preview": {
+    "elorian/glimpse": {
      "rank": 273,
      "pos": 273,
      "score": 0.0,
-     "label": "44.1M",
-     "growth_pct": -3,
+     "label": "40.3M",
+     "growth_pct": 204,
      "unit": "tokens",
-     "value": 44053516.0
+     "value": 40292951.0
     },
-    "thedrummer/unslopnemo-12b": {
+    "thedrummer/skyfall-36b-v2": {
      "rank": 274,
      "pos": 274,
      "score": 0.0,
-     "label": "41.9M",
-     "growth_pct": 27,
+     "label": "37.8M",
+     "growth_pct": 16,
      "unit": "tokens",
-     "value": 41869077.0
+     "value": 37781145.0
     },
-    "meta-llama/llama-3.2-3b-instruct": {
+    "prism-ml/ternary-bonsai-2-27b": {
      "rank": 275,
      "pos": 275,
      "score": 0.0,
-     "label": "40.6M",
-     "growth_pct": -39,
+     "label": "37.1M",
+     "growth_pct": 272,
      "unit": "tokens",
-     "value": 40640656.0
+     "value": 37083737.0
     },
-    "qwen/qwen-2.5-coder-32b-instruct": {
+    "perplexity/sonar-pro-search": {
      "rank": 276,
      "pos": 276,
      "score": 0.0,
-     "label": "39.5M",
-     "growth_pct": -58,
+     "label": "36.3M",
+     "growth_pct": 18,
      "unit": "tokens",
-     "value": 39538150.0
+     "value": 36295292.0
     },
-    "thedrummer/skyfall-36b-v2": {
+    "openai/gpt-audio-mini": {
      "rank": 277,
      "pos": 277,
      "score": 0.0,
-     "label": "38.0M",
-     "growth_pct": 9,
+     "label": "36.1M",
+     "growth_pct": -55,
      "unit": "tokens",
-     "value": 38012618.0
+     "value": 36100609.0
     },
-    "elorian/glimpse": {
+    "scaledown/extract": {
      "rank": 278,
      "pos": 278,
      "score": 0.0,
-     "label": "37.5M",
-     "growth_pct": 193,
+     "label": "35.5M",
+     "growth_pct": -17,
      "unit": "tokens",
-     "value": 37454003.0
+     "value": 35537229.0
     },
-    "scaledown/extract": {
+    "openai/gpt-4o-2024-05-13": {
      "rank": 279,
      "pos": 279,
      "score": 0.0,
-     "label": "36.8M",
-     "growth_pct": -16,
+     "label": "34.7M",
+     "growth_pct": -25,
      "unit": "tokens",
-     "value": 36805982.0
+     "value": 34680796.0
     },
-    "inclusionai/ling-3.2-air": {
+    "meta-llama/llama-3.2-3b-instruct": {
      "rank": 280,
      "pos": 280,
      "score": 0.0,
-     "label": "36.6M",
-     "growth_pct": -73,
+     "label": "31.8M",
+     "growth_pct": -59,
      "unit": "tokens",
-     "value": 36563348.0
+     "value": 31773587.0
     },
-    "perplexity/sonar-pro-search": {
+    "qwen/qwen-2.5-coder-32b-instruct": {
      "rank": 281,
      "pos": 281,
      "score": 0.0,
-     "label": "35.8M",
-     "growth_pct": 12,
+     "label": "31.5M",
+     "growth_pct": -63,
      "unit": "tokens",
-     "value": 35800114.0
+     "value": 31542678.0
     },
-    "prism-ml/ternary-bonsai-2-27b": {
+    "mistralai/mistral-small-3.1-24b-instruct": {
      "rank": 282,
      "pos": 282,
      "score": 0.0,
-     "label": "33.4M",
-     "growth_pct": 214,
+     "label": "29.8M",
+     "growth_pct": -64,
      "unit": "tokens",
-     "value": 33390703.0
+     "value": 29836347.0
     },
     "perceptron/perceptron-mk1.5": {
      "rank": 283,
      "pos": 283,
      "score": 0.0,
-     "label": "28.0M",
-     "growth_pct": 128,
+     "label": "28.6M",
+     "growth_pct": 134,
      "unit": "tokens",
-     "value": 28032559.0
+     "value": 28632704.0
     },
-    "prism-ml/ternary-bonsai-2-9b": {
+    "ricursiveai/ripple-65b-preview": {
      "rank": 284,
      "pos": 284,
      "score": 0.0,
-     "label": "26.7M",
-     "growth_pct": -4,
+     "label": "28.5M",
+     "growth_pct": 33,
      "unit": "tokens",
-     "value": 26661486.0
+     "value": 28484019.0
     },
-    "nex-agi/nex-ic": {
+    "prism-ml/ternary-bonsai-2-9b": {
      "rank": 285,
      "pos": 285,
      "score": 0.0,
-     "label": "25.6M",
-     "growth_pct": -91,
+     "label": "27.5M",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 25601549.0
+     "value": 27513745.0
     },
-    "tencent/hy-mt2-30b-a3b": {
+    "inclusionai/ling-3.2-air": {
      "rank": 286,
      "pos": 286,
      "score": 0.0,
-     "label": "24.6M",
-     "growth_pct": 4,
+     "label": "26.6M",
+     "growth_pct": -81,
      "unit": "tokens",
-     "value": 24611530.0
+     "value": 26646575.0
     },
-    "perceptron/perceptron-mk1": {
+    "google/gemini-3.1-pro-preview-customtools": {
      "rank": 287,
      "pos": 287,
      "score": 0.0,
-     "label": "23.8M",
-     "growth_pct": -26,
+     "label": "25.1M",
+     "growth_pct": -70,
      "unit": "tokens",
-     "value": 23803727.0
+     "value": 25130213.0
     },
-    "google/gemini-3.1-pro-preview-customtools": {
+    "tencent/hy-mt2-30b-a3b": {
      "rank": 288,
      "pos": 288,
      "score": 0.0,
-     "label": "22.3M",
-     "growth_pct": -74,
+     "label": "23.8M",
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 22338669.0
+     "value": 23763064.0
     },
-    "gryphe/mythomax-l2-13b": {
+    "nex-agi/nex-ic": {
      "rank": 289,
      "pos": 289,
      "score": 0.0,
-     "label": "20.8M",
-     "growth_pct": 4,
+     "label": "23.3M",
+     "growth_pct": -92,
      "unit": "tokens",
-     "value": 20800424.0
+     "value": 23312128.0
     },
-    "tencent/hy-mt2-7b": {
+    "gryphe/mythomax-l2-13b": {
      "rank": 290,
      "pos": 290,
      "score": 0.0,
-     "label": "20.2M",
-     "growth_pct": 11,
+     "label": "22.7M",
+     "growth_pct": 13,
      "unit": "tokens",
-     "value": 20160803.0
+     "value": 22661101.0
     },
-    "ricursiveai/ripple-65b-preview": {
+    "perceptron/perceptron-mk1": {
      "rank": 291,
      "pos": 291,
      "score": 0.0,
-     "label": "19.5M",
-     "growth_pct": -9,
+     "label": "21.5M",
+     "growth_pct": -38,
      "unit": "tokens",
-     "value": 19474110.0
+     "value": 21516836.0
     },
-    "cohere/command-r7b-12-2024": {
+    "tencent/hy-mt2-7b": {
      "rank": 292,
      "pos": 292,
      "score": 0.0,
-     "label": "15.6M",
-     "growth_pct": -62,
+     "label": "18.3M",
+     "growth_pct": -8,
      "unit": "tokens",
-     "value": 15609349.0
+     "value": 18311279.0
     },
     "cohere/command-a": {
      "rank": 293,
      "pos": 293,
      "score": 0.0,
-     "label": "15.4M",
-     "growth_pct": 78,
+     "label": "17.9M",
+     "growth_pct": 105,
      "unit": "tokens",
-     "value": 15416448.0
+     "value": 17853383.0
     },
     "juice/juice-1": {
      "rank": 294,
      "pos": 294,
      "score": 0.0,
-     "label": "14.3M",
-     "growth_pct": -6,
+     "label": "15.5M",
+     "growth_pct": -3,
      "unit": "tokens",
-     "value": 14269747.0
+     "value": 15455488.0
     },
-    "openai/gpt-5.1-codex-max": {
+    "cohere/command-r7b-12-2024": {
      "rank": 295,
      "pos": 295,
      "score": 0.0,
-     "label": "13.2M",
-     "growth_pct": -35,
+     "label": "14.3M",
+     "growth_pct": -68,
      "unit": "tokens",
-     "value": 13231674.0
+     "value": 14327395.0
     },
-    "rekaai/reka-flash-3": {
+    "cohere/command-r-08-2024": {
      "rank": 296,
      "pos": 296,
      "score": 0.0,
-     "label": "12.0M",
-     "growth_pct": 60,
+     "label": "12.7M",
+     "growth_pct": 13,
      "unit": "tokens",
-     "value": 12000265.0
+     "value": 12739713.0
     },
     "perplexity/sonar-reasoning-pro": {
      "rank": 297,
      "pos": 297,
      "score": 0.0,
-     "label": "11.2M",
-     "growth_pct": -12,
+     "label": "11.7M",
+     "growth_pct": -5,
      "unit": "tokens",
-     "value": 11226172.0
+     "value": 11679346.0
     },
-    "inference-net/schematron-v2-small": {
+    "openai/gpt-5.1-codex-max": {
      "rank": 298,
      "pos": 298,
      "score": 0.0,
-     "label": "11.1M",
-     "growth_pct": 59,
+     "label": "11.5M",
+     "growth_pct": -30,
      "unit": "tokens",
-     "value": 11146406.0
+     "value": 11482633.0
     },
-    "cohere/command-r-08-2024": {
+    "inference-net/schematron-v2-small": {
      "rank": 299,
      "pos": 299,
      "score": 0.0,
-     "label": "11.0M",
-     "growth_pct": 2,
+     "label": "11.3M",
+     "growth_pct": 49,
      "unit": "tokens",
-     "value": 10988226.0
+     "value": 11346353.0
     },
-    "openai/gpt-audio": {
+    "rekaai/reka-flash-3": {
      "rank": 300,
      "pos": 300,
      "score": 0.0,
      "label": "10.8M",
-     "growth_pct": 21,
+     "growth_pct": 19,
      "unit": "tokens",
-     "value": 10808442.0
+     "value": 10777396.0
     },
-    "google/lyria-4": {
+    "openai/gpt-audio": {
      "rank": 301,
      "pos": 301,
      "score": 0.0,
-     "label": "8.7M",
-     "growth_pct": 7,
+     "label": "10.1M",
+     "growth_pct": 8,
      "unit": "tokens",
-     "value": 8747833.0
+     "value": 10107320.0
     },
-    "perplexity/sonar-deep-research": {
+    "google/lyria-4": {
      "rank": 302,
      "pos": 302,
      "score": 0.0,
-     "label": "6.6M",
-     "growth_pct": -37,
+     "label": "8.8M",
+     "growth_pct": 5,
      "unit": "tokens",
-     "value": 6611094.0
+     "value": 8800818.0
     },
-    "rekaai/reka-edge": {
+    "perplexity/sonar-deep-research": {
      "rank": 303,
      "pos": 303,
      "score": 0.0,
-     "label": "5.5M",
-     "growth_pct": 43,
+     "label": "6.7M",
+     "growth_pct": -32,
      "unit": "tokens",
-     "value": 5523797.0
+     "value": 6689388.0
     },
-    "openai/gpt-5.5-pro": {
+    "rekaai/reka-edge": {
      "rank": 304,
      "pos": 304,
      "score": 0.0,
-     "label": "4.8M",
-     "growth_pct": 55,
+     "label": "5.9M",
+     "growth_pct": 49,
      "unit": "tokens",
-     "value": 4835786.0
+     "value": 5917123.0
     },
-    "tencent/hy-mt2-1.8b": {
+    "openai/gpt-5.5-pro": {
      "rank": 305,
      "pos": 305,
      "score": 0.0,
-     "label": "4.4M",
-     "growth_pct": 79,
+     "label": "5.4M",
+     "growth_pct": 77,
      "unit": "tokens",
-     "value": 4412079.0
+     "value": 5415952.0
     },
-    "morph/morph-v3-fast": {
+    "relace/relace-search": {
      "rank": 306,
      "pos": 306,
      "score": 0.0,
-     "label": "4.4M",
-     "growth_pct": -40,
+     "label": "5.3M",
+     "growth_pct": 518,
      "unit": "tokens",
-     "value": 4385038.0
+     "value": 5335737.0
     },
-    "google/gemini-omni-1.2-flash": {
+    "writer/palmyra-x5": {
      "rank": 307,
      "pos": 307,
      "score": 0.0,
-     "label": "4.2M",
-     "growth_pct": -68,
+     "label": "5.1M",
+     "growth_pct": 42,
      "unit": "tokens",
-     "value": 4196696.0
+     "value": 5132503.0
     },
-    "baidu/ernie-light-dt-1.0-intl": {
+    "morph/morph-v3-fast": {
      "rank": 308,
      "pos": 308,
      "score": 0.0,
-     "label": "3.6M",
-     "growth_pct": -44,
+     "label": "4.8M",
+     "growth_pct": -20,
      "unit": "tokens",
-     "value": 3555826.0
+     "value": 4780240.0
     },
-    "relace/relace-search": {
+    "google/gemini-omni-1.2-flash": {
      "rank": 309,
      "pos": 309,
      "score": 0.0,
-     "label": "3.2M",
-     "growth_pct": 253,
+     "label": "4.7M",
+     "growth_pct": -38,
      "unit": "tokens",
-     "value": 3189026.0
+     "value": 4738082.0
     },
-    "writer/palmyra-x5": {
+    "baidu/ernie-light-dt-1.0-intl": {
      "rank": 310,
      "pos": 310,
      "score": 0.0,
-     "label": "3.0M",
-     "growth_pct": -11,
+     "label": "3.5M",
+     "growth_pct": -30,
      "unit": "tokens",
-     "value": 3021747.0
+     "value": 3523095.0
     },
-    "mistralai/pixtral-large-2502": {
+    "tencent/hy-mt2-1.8b": {
      "rank": 311,
      "pos": 311,
      "score": 0.0,
-     "label": "2.5M",
-     "growth_pct": -16,
+     "label": "3.0M",
+     "growth_pct": -22,
      "unit": "tokens",
-     "value": 2491811.0
+     "value": 3017956.0
     },
-    "morph/morph-v3-large": {
+    "mistralai/pixtral-large-2502": {
      "rank": 312,
      "pos": 312,
      "score": 0.0,
-     "label": "2.2M",
-     "growth_pct": 223,
+     "label": "2.8M",
+     "growth_pct": -2,
      "unit": "tokens",
-     "value": 2229861.0
+     "value": 2783710.0
     },
     "aion-labs/aion-rp-llama-3.1-8b": {
      "rank": 313,
      "pos": 313,
      "score": 0.0,
-     "label": "2.2M",
-     "growth_pct": -6,
+     "label": "2.1M",
+     "growth_pct": -19,
      "unit": "tokens",
-     "value": 2202151.0
+     "value": 2126615.0
     },
-    "google/lyria-3-pro-preview": {
+    "morph/morph-v3-large": {
      "rank": 314,
      "pos": 314,
      "score": 0.0,
-     "label": "1.1M",
-     "growth_pct": -1,
+     "label": "1.6M",
+     "growth_pct": 27,
      "unit": "tokens",
-     "value": 1060629.0
+     "value": 1572996.0
     },
-    "openai/gpt-5.4-pro": {
+    "google/lyria-3-pro-preview": {
      "rank": 315,
      "pos": 315,
      "score": 0.0,
-     "label": "849.5K",
-     "growth_pct": 22,
+     "label": "1.1M",
+     "growth_pct": -6,
      "unit": "tokens",
-     "value": 849510.0
+     "value": 1063669.0
     },
-    "openai/gpt-5.2-pro": {
+    "google/gemini-omni-1.1-flash": {
      "rank": 316,
      "pos": 316,
      "score": 0.0,
-     "label": "763.6K",
-     "growth_pct": 12,
+     "label": "860.8K",
+     "growth_pct": -64,
      "unit": "tokens",
-     "value": 763553.0
+     "value": 860798.0
     },
-    "google/gemma-2-27b-it": {
+    "openai/gpt-5.4-pro": {
      "rank": 317,
      "pos": 317,
      "score": 0.0,
-     "label": "706.9K",
-     "growth_pct": -87,
+     "label": "856.7K",
+     "growth_pct": 27,
      "unit": "tokens",
-     "value": 706895.0
+     "value": 856717.0
     },
-    "cohere/command-r-plus-08-2024": {
+    "google/gemma-2-27b-it": {
      "rank": 318,
      "pos": 318,
      "score": 0.0,
-     "label": "572.6K",
-     "growth_pct": 13,
+     "label": "770.0K",
+     "growth_pct": -59,
      "unit": "tokens",
-     "value": 572640.0
+     "value": 769976.0
     },
-    "relace/relace-apply-3": {
+    "openai/gpt-5.2-pro": {
      "rank": 319,
      "pos": 319,
      "score": 0.0,
-     "label": "455.1K",
-     "growth_pct": -86,
+     "label": "757.5K",
+     "growth_pct": 6,
      "unit": "tokens",
-     "value": 455080.0
+     "value": 757484.0
     },
-    "google/gemini-omni-1.1-flash": {
+    "cohere/command-r-plus-08-2024": {
      "rank": 320,
      "pos": 320,
      "score": 0.0,
-     "label": "446.6K",
-     "growth_pct": -81,
+     "label": "578.1K",
+     "growth_pct": -6,
      "unit": "tokens",
-     "value": 446632.0
+     "value": 578103.0
     },
     "google/lyria-3-clip-preview": {
      "rank": 321,
      "pos": 321,
      "score": 0.0,
-     "label": "412.0K",
-     "growth_pct": -10,
+     "label": "472.6K",
+     "growth_pct": 11,
      "unit": "tokens",
-     "value": 412032.0
+     "value": 472647.0
     },
-    "sakana/sakana-namazu": {
+    "relace/relace-apply-3": {
      "rank": 322,
      "pos": 322,
      "score": 0.0,
-     "label": "233.0K",
-     "growth_pct": -86,
+     "label": "436.0K",
+     "growth_pct": -82,
      "unit": "tokens",
-     "value": 232996.0
+     "value": 436016.0
+    },
+    "sakana/sakana-namazu": {
+     "rank": 323,
+     "pos": 323,
+     "score": 0.0,
+     "label": "87.7K",
+     "growth_pct": -95,
+     "unit": "tokens",
+     "value": 87683.0
     }
    }
   },
