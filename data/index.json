@@ -1,6 +1,6 @@
 {
- "t": 1798107497,
- "count": 490,
+ "t": 1798119198,
+ "count": 489,
  "models": [
   {
    "id": "tencent/hy4.1-flash",
@@ -415,8 +415,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000035",
-    "completion": "0.000000133",
+    "prompt": "0.00000003",
+    "completion": "0.000000115",
     "input_cache_read": "0.000000001"
    },
    "input_modalities": [
@@ -4759,25 +4759,6 @@
    },
    "input_modalities": [
     "text"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "thinkingmachines/inkling-small",
-   "canonical_slug": "thinkingmachines/inkling-small-20260730",
-   "name": "Thinking Machines: Inkling Small",
-   "context_length": 524288,
-   "pricing": {
-    "prompt": "0.00000045",
-    "completion": "0.0000012",
-    "input_cache_read": "0.0000001"
-   },
-   "input_modalities": [
-    "text",
-    "image",
-    "audio"
    ],
    "output_modalities": [
     "text"
