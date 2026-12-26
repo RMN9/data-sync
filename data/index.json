@@ -1,5 +1,5 @@
 {
- "t": 1798306395,
+ "t": 1798318097,
  "count": 493,
  "models": [
   {
@@ -4903,25 +4903,6 @@
    ]
   },
   {
-   "id": "moonshotai/kimi-k3:tee",
-   "canonical_slug": "moonshotai/kimi-k3-20260715",
-   "name": "MoonshotAI: Kimi K3 (TEE)",
-   "context_length": 1048576,
-   "pricing": {
-    "prompt": "0.0000023",
-    "completion": "0.000012",
-    "input_cache_read": "0.00000017411"
-   },
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "meta/muse-spark-1.1",
    "canonical_slug": "meta/muse-spark-1.1-20260709",
    "name": "Meta: Muse Spark 1.1",
@@ -6191,25 +6172,6 @@
     "prompt": "0.000000192",
     "completion": "0.0000159",
     "input_cache_read": "0.000000182"
-   },
-   "input_modalities": [
-    "text",
-    "image",
-    "video"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "~moonshotai/kimi-latest:tee",
-   "canonical_slug": "~moonshotai/kimi-latest",
-   "name": "MoonshotAI: Kimi Latest (TEE)",
-   "context_length": 1048576,
-   "pricing": {
-    "prompt": "0.0000023",
-    "completion": "0.000012",
-    "input_cache_read": "0.00000017411"
    },
    "input_modalities": [
     "text",
@@ -8523,6 +8485,24 @@
    ]
   },
   {
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0.00000017",
+    "completion": "0.00000065",
+    "input_cache_read": "0.000000085"
+   },
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "z-ai/glm-4.6",
    "canonical_slug": "z-ai/glm-4.6",
    "name": "Z.ai: GLM 4.6",
@@ -9993,6 +9973,23 @@
    "pricing": {
     "prompt": "0.000000029",
     "completion": "0.00000003"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "mistralai/mistral-nemo:tee",
+   "canonical_slug": "mistralai/mistral-nemo",
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "context_length": 131072,
+   "pricing": {
+    "prompt": "0.00000003",
+    "completion": "0.00000003",
+    "input_cache_read": "0.000000015"
    },
    "input_modalities": [
     "text"
