@@ -1,6 +1,6 @@
 {
- "t": 1798294697,
- "count": 491,
+ "t": 1798306395,
+ "count": 493,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -452,8 +452,8 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000027",
-    "completion": "0.00000016",
+    "prompt": "0.000000026",
+    "completion": "0.000000151",
     "input_cache_read": "0.000000001"
    },
    "input_modalities": [
@@ -757,8 +757,8 @@
    "name": "Amazon Ergo (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000485",
-    "completion": "0.000001466",
+    "prompt": "0.0000005",
+    "completion": "0.000001286",
     "input_cache_read": "0.000000015"
    },
    "input_modalities": [
@@ -878,9 +878,9 @@
    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000004",
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004"
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "input_cache_read": "0.0000002"
    },
    "input_modalities": [
     "text",
@@ -2113,9 +2113,9 @@
    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000004",
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004"
+    "prompt": "0.000002",
+    "completion": "0.00001",
+    "input_cache_read": "0.0000002"
    },
    "input_modalities": [
     "text",
@@ -2132,9 +2132,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -7728,6 +7728,23 @@
    ]
   },
   {
+   "id": "qwen/qwen3-coder-next:tee",
+   "canonical_slug": "qwen/qwen3-coder-next-2025-02-03",
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0.00000011",
+    "completion": "0.0000008",
+    "input_cache_read": "0.0000000495"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "moonshotai/kimi-k2.5",
    "canonical_slug": "moonshotai/kimi-k2.5-0127",
    "name": "MoonshotAI: Kimi K2.5",
@@ -8920,6 +8937,23 @@
    "pricing": {
     "prompt": "0.00000009",
     "completion": "0.0000003"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0.0000001",
+    "completion": "0.00000032",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text"
