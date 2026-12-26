@@ -1,18 +1,9 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""Забрать ТОЛЬКО данные о провайдерах с https://openrouter.ai/api/v1/providers.
-
-Запускается из GitHub Actions (вне геоблока): python3 -B scripts/openrouter_providers.py
-Пишет:
-  data/openrouter_providers.json  — {"collected_at": ..., "source": ..., "count": ..., "data": [...]}
-  data/openrouter_providers.txt   — по одному идентификатору провайдера на строку
-"""
 import datetime
 import json
 import os
 import sys
 import time
-import urllib.error
 import urllib.request
 
 sys.dont_write_bytecode = True
@@ -26,7 +17,7 @@ def fetch(url, tries=3):
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={
-                "User-Agent": "Sravni-AI-data-sync/1.0",
+                "User-Agent": "python-urllib",
                 "Accept": "application/json",
             })
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -42,7 +33,7 @@ def main():
     payload, status = fetch(URL)
     items = payload.get("data") if isinstance(payload, dict) else payload
     if not isinstance(items, list):
-        raise RuntimeError("unexpected payload shape: %s" % type(items).__name__)
+        raise RuntimeError("unexpected payload shape")
     now = int(time.time())
     out = {
         "collected_at": now,
@@ -64,10 +55,9 @@ def main():
     names = [n for n in names if n]
     with open(tp, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(names) + "\n")
-    print("openrouter_providers: HTTP %s, %d records -> %s , %s" %
-          (status, len(items), jp, tp))
+    print("HTTP %s, %d records" % (status, len(items)))
     if not items:
-        raise RuntimeError("empty provider list")
+        raise RuntimeError("empty list")
 
 
 if __name__ == "__main__":
