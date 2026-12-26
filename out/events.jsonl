@@ -27930,3 +27930,11 @@
 {"e":"v_add","g":"polza","c":"moonshotai/kimi-k3.1-pro","p":"inferact-vllm/openrouter","m":"tok_in","b":247.5494,"t":1798250610}
 {"e":"v_add","g":"polza","c":"moonshotai/kimi-k3.1-pro","p":"inferact-vllm/openrouter","m":"tok_cache","b":30.943675,"t":1798250610}
 {"e":"v_add","g":"polza","c":"moonshotai/kimi-k3.1-pro","p":"inferact-vllm/openrouter","m":"tok_out","b":1237.747,"t":1798250610}
+{"e":"v_add","g":"polza","c":"z-ai/glm-5.3","p":"tenstorrent/fp8","m":"tok_in","b":49.50988,"t":1798253308}
+{"e":"v_add","g":"polza","c":"z-ai/glm-5.3","p":"tenstorrent/fp8","m":"tok_out","b":99.01976,"t":1798253308}
+{"e":"v_add","g":"polza","c":"z-ai/glm-5.3","p":"tenstorrent/fp8","m":"tok_cache","b":3.713241,"t":1798253308}
+{"e":"v_del","g":"polza","c":"deepseek/deepseek-v4.1-flash-1017","p":"tenstorrent/fp8","m":"tok_out","a":30.943675,"t":1798253308}
+{"e":"v_del","g":"polza","c":"deepseek/deepseek-v4.1-flash-1017","p":"tenstorrent/fp8","m":"tok_in","a":6.3125097,"t":1798253308}
+{"e":"v_del","g":"polza","c":"deepseek/deepseek-v4.1-flash-1017","p":"tenstorrent/fp8","m":"tok_cache","a":0.25992687,"t":1798253308}
+{"e":"i_upd","g":"polza","c":"z-ai/glm-5.3","t":1798253308}
+{"e":"i_upd","g":"polza","c":"x-ai/grok-4.7","t":1798253308}
