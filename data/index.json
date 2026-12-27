@@ -1,6 +1,6 @@
 {
- "t": 1798329796,
- "count": 494,
+ "t": 1798341496,
+ "count": 495,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -2132,9 +2132,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -2167,9 +2167,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000045",
-    "completion": "0.00000025",
-    "input_cache_read": "0.0000000025"
+    "prompt": "0.00000004",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000111"
    },
    "input_modalities": [
     "text",
@@ -2203,9 +2203,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000021",
-    "completion": "0.0000011",
-    "input_cache_read": "0.0000000021"
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006"
    },
    "input_modalities": [
     "text",
@@ -6689,9 +6689,8 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000049",
-    "completion": "0.000000082",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.0000002",
+    "completion": "0.0000004"
    },
    "input_modalities": [
     "image",
@@ -8130,8 +8129,7 @@
    "context_length": 262144,
    "pricing": {
     "prompt": "0.0000005",
-    "completion": "0.0000015",
-    "input_cache_read": "0.00000005"
+    "completion": "0.0000015"
    },
    "input_modalities": [
     "text",
@@ -8169,6 +8167,23 @@
    "pricing": {
     "prompt": "0.00000026",
     "completion": "0.00000038",
+    "input_cache_read": "0.00000013"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v3.2:tee",
+   "canonical_slug": "deepseek/deepseek-v3.2-20251201",
+   "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+   "context_length": 163840,
+   "pricing": {
+    "prompt": "0.00000026",
+    "completion": "0.00000042",
     "input_cache_read": "0.00000013"
    },
    "input_modalities": [
@@ -9509,7 +9524,8 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.00000008",
-    "completion": "0.00000016"
+    "completion": "0.00000045",
+    "input_cache_read": "0.00000004"
    },
    "input_modalities": [
     "text",
