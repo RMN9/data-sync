@@ -35,7 +35,11 @@ def fetch(url, tries=3):
                 "Accept": "application/json",
             })
             with urllib.request.urlopen(req, timeout=40) as r:
-                return json.loads(r.read().decode("utf-8")), r.status
+                body = r.read().decode("utf-8")
+                try:
+                    return json.loads(body), r.status
+                except json.JSONDecodeError:
+                    return {"_raw": body[:1000]}, r.status
         except Exception as e:  # noqa: BLE001
             last = e
             if i + 1 < tries:
@@ -63,13 +67,49 @@ def main():
     model = sys.argv[1] if len(sys.argv) > 1 else "deepseek/deepseek-v4.1-flash-1214"
     ep_url = "%s/models/%s/endpoints" % (BASE, model)
     pr_url = "%s/providers" % BASE
-    endpoints, ep_status = fetch(ep_url)
+    try:
+        endpoints, ep_status = fetch(ep_url)
+    except RuntimeError as e:
+        print("endpoints fetch failed: %s" % e)
+        endpoints, ep_status = {}, 0
     providers, pr_status = fetch(pr_url)
     ep_items = endpoints.get("data") if isinstance(endpoints, dict) else endpoints
     pr_items = providers.get("data") if isinstance(providers, dict) else providers
-    if not isinstance(ep_items, list) or not isinstance(pr_items, list):
-        raise RuntimeError("unexpected payload shape")
+    print("endpoints HTTP %s shape=%s keys=%s" % (
+        ep_status, type(ep_items).__name__,
+        list(endpoints)[:8] if isinstance(endpoints, dict) else "-"))
+    print("providers HTTP %s shape=%s count=%s" % (
+        pr_status, type(pr_items).__name__, len(pr_items) if isinstance(pr_items, list) else "-"))
+    if not isinstance(ep_items, list):
+        ep_items = []
+        endpoints = {}
+    if not isinstance(pr_items, list):
+        raise RuntimeError("providers payload shape: %s / %s" % (type(pr_items).__name__, str(providers)[:300]))
     idx = passport_index(pr_items)
+
+    # Если /models/<slug>/endpoints недоступен, берём эндпоинты из /models/<slug>
+    # или из общего /models (поле `endpoints` / `providers` у нужной модели).
+    if not ep_items:
+        m_url = "%s/models/%s" % (BASE, model)
+        try:
+            m, m_status = fetch(m_url)
+            m_obj = m.get("data") if isinstance(m, dict) else m
+            if isinstance(m_obj, dict):
+                ep_items = m_obj.get("endpoints") or m_obj.get("providers") or []
+                print("model detail HTTP %s endpoints=%d" % (m_status, len(ep_items)))
+        except RuntimeError as e:
+            print("model detail failed: %s" % e)
+    if not ep_items:
+        all_url = "%s/models" % BASE
+        all_models, all_status = fetch(all_url)
+        items = all_models.get("data") if isinstance(all_models, dict) else all_models
+        if isinstance(items, list):
+            for m in items:
+                if isinstance(m, dict) and m.get("id") == model:
+                    ep_items = m.get("endpoints") or m.get("providers") or []
+                    print("models list HTTP %s matched %s endpoints=%d" %
+                          (all_status, model, len(ep_items)))
+                    break
 
     rows = []
     for e in ep_items:
