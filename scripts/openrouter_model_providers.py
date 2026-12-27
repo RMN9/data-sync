@@ -73,16 +73,29 @@ def main():
         print("endpoints fetch failed: %s" % e)
         endpoints, ep_status = {}, 0
     providers, pr_status = fetch(pr_url)
-    ep_items = endpoints.get("data") if isinstance(endpoints, dict) else endpoints
     pr_items = providers.get("data") if isinstance(providers, dict) else providers
+    ep_data = endpoints.get("data") if isinstance(endpoints, dict) else endpoints
     print("endpoints HTTP %s shape=%s keys=%s" % (
-        ep_status, type(ep_items).__name__,
+        ep_status, type(ep_data).__name__,
         list(endpoints)[:8] if isinstance(endpoints, dict) else "-"))
+    if isinstance(ep_data, dict):
+        # /models/<slug>/endpoints может вернуть {"data": {"endpoints": [...]}}
+        # или {"data": {"<provider>": [...]}} / {"data": {"models": [...]}}
+        for k in ("endpoints", "providers", "models"):
+            v = ep_data.get(k)
+            if isinstance(v, list):
+                ep_data = v
+                break
+        else:
+            flat = []
+            for k, v in ep_data.items():
+                if isinstance(v, list):
+                    flat += [dict(x, provider_name=x.get("provider_name") or k)
+                             if isinstance(x, dict) else x for x in v]
+            ep_data = flat
+    ep_items = ep_data if isinstance(ep_data, list) else []
     print("providers HTTP %s shape=%s count=%s" % (
         pr_status, type(pr_items).__name__, len(pr_items) if isinstance(pr_items, list) else "-"))
-    if not isinstance(ep_items, list):
-        ep_items = []
-        endpoints = {}
     if not isinstance(pr_items, list):
         raise RuntimeError("providers payload shape: %s / %s" % (type(pr_items).__name__, str(providers)[:300]))
     idx = passport_index(pr_items)
@@ -95,7 +108,10 @@ def main():
             m, m_status = fetch(m_url)
             m_obj = m.get("data") if isinstance(m, dict) else m
             if isinstance(m_obj, dict):
-                ep_items = m_obj.get("endpoints") or m_obj.get("providers") or []
+                eps = m_obj.get("endpoints") or m_obj.get("providers") or []
+                if isinstance(eps, dict):
+                    eps = list(eps.values())
+                ep_items = eps if isinstance(eps, list) else []
                 print("model detail HTTP %s endpoints=%d" % (m_status, len(ep_items)))
         except RuntimeError as e:
             print("model detail failed: %s" % e)
@@ -106,7 +122,10 @@ def main():
         if isinstance(items, list):
             for m in items:
                 if isinstance(m, dict) and m.get("id") == model:
-                    ep_items = m.get("endpoints") or m.get("providers") or []
+                    eps = m.get("endpoints") or m.get("providers") or []
+                    if isinstance(eps, dict):
+                        eps = list(eps.values())
+                    ep_items = eps if isinstance(eps, list) else []
                     print("models list HTTP %s matched %s endpoints=%d" %
                           (all_status, model, len(ep_items)))
                     break
