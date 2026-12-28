@@ -411,24 +411,22 @@ def write_events(path, lines):
     return len(kept)
 
 
-# --- Метаданные рассуждений / инструментов (только на стороне воркфлоу) ---
+# --- Эталон параметров моделей из OpenRouter + created/tools из RouterAI ---
 
-def parse_reasoning_info(raw_reasoning, params, cid, name):
-    """Только факт рассуждений и can_disable — без выдуманной шкалы уровней.
+OR_REASONING = os.path.join(ROOT, "data", "openrouter_reasoning.json")
 
-    API не отдаёт список поддерживаемых уровней, поэтому мы НЕ пишем
-    `min_effort`/`levels`: плагин при наличии только `can_disable` показывает
-    бинарный переключатель Выкл/Вкл, а не фиктивные minimal..max.
+
+def load_openrouter_reference():
+    """Эталонные данные по уровням рассуждений из OpenRouter /api/v1/models.
+
+    Собирается workflow openrouter-reasoning.yml в GitHub Actions (вне геоблока).
     """
-    low_text = f"{cid} {name}".lower()
-    is_thinker = bool(raw_reasoning) or any(
-        k in params for k in ("reasoning", "include_reasoning")
-    ) or any(k in low_text for k in ("r1", "o1", "o3", "o4", "thinking", "reason"))
-    if not is_thinker:
-        return None
-    if isinstance(raw_reasoning, dict):
-        return {"can_disable": not bool(raw_reasoning.get("mandatory", False))}
-    return {"can_disable": True}
+    try:
+        with open(OR_REASONING, "r", encoding="utf-8") as f:
+            d = json.load(f)
+        return d.get("models") or {} if isinstance(d, dict) else {}
+    except Exception:
+        return {}
 
 
 def load_meta_cache():
@@ -448,20 +446,28 @@ def save_meta_cache(cache):
 
 
 def collect_model_meta(items_by_slug, cache):
-    """Собрать created/tools/reasoning/reasoning_info из /models + union /endpoints.
+    """Собрать created/tools из RouterAI + эталонные reasoning_info из OpenRouter.
 
-    Кэш по cid с TTL: неизменные модели не переспрашиваются; при сбое /endpoints
-    уже валидная запись кэша не затирается нулями.
+    Уровни рассуждений (`levels`), `can_disable`, дефолты — ТОЛЬКО из эталона
+    OpenRouter (`data/openrouter_reasoning.json`). Из /models и /endpoints
+    берём лишь `created` и `tools`, без выдумывания шкал.
     """
     now = int(time.time())
     cids = cache["cids"]
     out = {}
+    ref = load_openrouter_reference()
     todo = []
     for slug, item in items_by_slug.items():
         cid = slug.lower()
+        r_ref = ref.get(cid) or {}
+        ri_ref = r_ref.get("reasoning_info")
         hit = cids.get(cid)
         if hit and (now - int(hit.get("t") or 0)) < META_TTL and hit.get("ok"):
-            out[slug] = hit
+            rec = dict(hit)
+            if ri_ref is not None:
+                rec["reasoning"] = bool(r_ref.get("reasoning"))
+                rec["reasoning_info"] = ri_ref
+            out[slug] = rec
             continue
         todo.append((slug, item))
     # Ограничение на один прогон: новые модели (более свежий created) идут
@@ -485,17 +491,15 @@ def collect_model_meta(items_by_slug, cache):
                             params.add(p)
         except Exception:
             pass
-        if not params and not item.get("reasoning"):
-            # Ни листинг, ни /endpoints не дали признаков — кэш не портим.
+        r_ref = ref.get(cid) or {}
+        ri_ref = r_ref.get("reasoning_info")
+        if not params and ri_ref is None:
             return None
-        r_info = parse_reasoning_info(
-            item.get("reasoning"), params, cid, item.get("name") or "",
-        )
         return {
             "created": int(item.get("created") or 0) or None,
             "tools": "tools" in params or None,
-            "reasoning": bool(r_info),
-            "reasoning_info": r_info,
+            "reasoning": bool(r_ref["reasoning"]) if ri_ref is not None else None,
+            "reasoning_info": ri_ref,
             "t": now,
             "ok": True,
             "slug": slug,
