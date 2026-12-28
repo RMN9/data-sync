@@ -1,11 +1,6 @@
 name: openrouter-reasoning
 on:
   workflow_dispatch:
-    inputs:
-      models:
-        description: 'OpenRouter model slugs (через пробел)'
-        required: false
-        default: 'tencent/hy4.1-flash z-ai/glm-5.3-flash'
 
 permissions:
   contents: write
@@ -19,7 +14,7 @@ jobs:
         with:
           fetch-depth: 1
       - name: Run collector
-        run: python3 -B scripts/openrouter_reasoning.py ${{ github.event.inputs.models }}
+        run: python3 -B scripts/openrouter_reasoning.py
       - name: Guard (no leaks)
         run: python3 -B scripts/guard.py
       - name: Upload artifact
