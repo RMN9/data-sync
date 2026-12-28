@@ -1,5 +1,5 @@
 {
- "t": 1798423397,
+ "t": 1798435095,
  "count": 496,
  "models": [
   {
@@ -632,8 +632,9 @@
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
    },
    "input_modalities": [
     "text",
@@ -6708,9 +6709,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000049",
-    "completion": "0.000000082",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.000000086",
+    "completion": "0.000000144",
+    "input_cache_read": "0.000000043"
    },
    "input_modalities": [
     "image",
@@ -9096,8 +9097,8 @@
    "name": "Venice: Uncensored",
    "context_length": 128000,
    "pricing": {
-    "prompt": "0.0000001",
-    "completion": "0.00000045"
+    "prompt": "0.0000002",
+    "completion": "0.0000009"
    },
    "input_modalities": [
     "text"
