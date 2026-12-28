@@ -1,3 +1,4 @@
+
 import concurrent.futures as cf
 import gzip
 import json
@@ -75,9 +76,6 @@ os.makedirs(OUT, exist_ok=True)
 
 STATE = os.path.join(OUT, "state.json")
 EVENTS = os.path.join(OUT, "events.jsonl")
-META_CACHE = os.path.join(OUT, "meta_cache.json")
-META_TTL = 7 * 24 * 3600
-META_MAX_PER_RUN = 120
 
 EVENTS_MAX_AGE = 0
 MIN_EXPECTED = 100
@@ -410,108 +408,6 @@ def write_events(path, lines):
     os.replace(tmp, path)
     return len(kept)
 
-
-# --- Метаданные рассуждений / инструментов (только на стороне воркфлоу) ---
-
-def parse_reasoning_info(raw_reasoning, params, cid, name):
-    """Порт parse_reasoning_info из scraper/fetch_prices.py (без зависимостей)."""
-    low_text = f"{cid} {name}".lower()
-    is_thinker = bool(raw_reasoning) or any(
-        k in params for k in ("reasoning", "include_reasoning")
-    ) or any(k in low_text for k in ("r1", "o1", "o3", "o4", "thinking", "reason"))
-    if not is_thinker:
-        return None
-    if isinstance(raw_reasoning, dict):
-        efforts = [str(e).lower() for e in (raw_reasoning.get("supported_efforts") or [])]
-        mandatory = bool(raw_reasoning.get("mandatory", False))
-        can_disable = (not mandatory) and ("none" in efforts or not efforts)
-        min_effort = "none" if can_disable else ("minimal" if "minimal" in efforts else "low")
-        return {"mandatory": mandatory, "can_disable": can_disable, "min_effort": min_effort}
-    hard_mandatory = any(k in low_text for k in ("deepseek-r1", "/o1", "/o3", "/o4", "qwq"))
-    return {"mandatory": hard_mandatory, "can_disable": not hard_mandatory,
-            "min_effort": "low" if hard_mandatory else "none"}
-
-
-def load_meta_cache():
-    try:
-        with open(META_CACHE, "r", encoding="utf-8") as f:
-            d = json.load(f)
-        return d if isinstance(d, dict) and isinstance(d.get("cids"), dict) else {"cids": {}}
-    except Exception:
-        return {"cids": {}}
-
-
-def save_meta_cache(cache):
-    tmp = META_CACHE + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(cache, f, ensure_ascii=False, separators=(",", ":"))
-    os.replace(tmp, META_CACHE)
-
-
-def collect_model_meta(items_by_slug, cache):
-    """Собрать created/tools/reasoning/reasoning_info из /models + union /endpoints.
-
-    Кэш по cid с TTL: неизменные модели не переспрашиваются; при сбое /endpoints
-    уже валидная запись кэша не затирается нулями.
-    """
-    now = int(time.time())
-    cids = cache["cids"]
-    out = {}
-    todo = []
-    for slug, item in items_by_slug.items():
-        cid = slug.lower()
-        hit = cids.get(cid)
-        if hit and (now - int(hit.get("t") or 0)) < META_TTL and hit.get("ok"):
-            out[slug] = hit
-            continue
-        todo.append((slug, item))
-    # Ограничение на один прогон: новые модели (более свежий created) идут
-    # первыми, чтобы tencent/hy4.1-flash и ему подобные не ждали нескольких
-    # прогонов до прогрева кэша.
-    todo.sort(key=lambda p: (int(p[1].get("created") or 0), p[0]), reverse=True)
-    todo = todo[:META_MAX_PER_RUN]
-    if todo:
-        log("meta: opros %d modeley (cache %d, limit %d)" % (len(todo), len(cids), META_MAX_PER_RUN))
-
-    def one(pair):
-        slug, item = pair
-        cid = slug.lower()
-        params = set(item.get("supported_parameters") or [])
-        try:
-            det = _detail(slug)
-            if det is not None:
-                for ep in ((det.get("data") or {}).get("endpoints") or []):
-                    for p in (ep.get("supported_parameters") or []):
-                        if isinstance(p, str):
-                            params.add(p)
-        except Exception:
-            pass
-        if not params and not item.get("reasoning"):
-            # Ни листинг, ни /endpoints не дали признаков — кэш не портим.
-            return None
-        r_info = parse_reasoning_info(
-            item.get("reasoning"), params, cid, item.get("name") or "",
-        )
-        return {
-            "created": int(item.get("created") or 0) or None,
-            "tools": "tools" in params or None,
-            "reasoning": bool(r_info),
-            "reasoning_info": r_info,
-            "t": now,
-            "ok": True,
-            "slug": slug,
-        }
-
-    with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        for res in pool.map(one, todo):
-            if res is None:
-                continue
-            cids[res["slug"].lower()] = res
-            out[res["slug"]] = res
-    save_meta_cache(cache)
-    return out
-
-
 def main():
     old_flat, old_fields, old_prov = {}, {}, {}
     if os.path.exists(STATE):
@@ -527,9 +423,6 @@ def main():
             log("state: %d values, %d items" % (len(old_flat), len(old_fields)))
         except Exception as e:
             log("[warn] state not readable: %s" % e)
-
-    meta_cache = load_meta_cache()
-    old_meta = prev.get("meta") or {} if os.path.exists(STATE) else {}
 
     t0 = time.time()
     a = collect_a(old_prov)
@@ -548,23 +441,7 @@ def main():
     blocks = {SRC_A["code"]: a, SRC_B["code"]: b}
     new_flat = flatten(blocks)
     new_fields = fields_flat(blocks)
-
-    # Мета по RouterAI: /models + union /endpoints, с кэшем по cid.
-    try:
-        raw_b = get_json(SRC_B["list"])
-        items_b = raw_b.get("data", raw_b) if isinstance(raw_b, dict) else raw_b
-        items_by_slug = {
-            (it.get("id") or "").strip(): it
-            for it in items_b
-            if isinstance(it, dict) and (it.get("id") or "").strip()
-        }
-        new_meta = collect_model_meta(items_by_slug, meta_cache)
-    except Exception as e:
-        log("[warn] meta fetch failed: %s" % e)
-        new_meta = {}
-    # Не затираем уже собранную мета пустым срезом.
-    meta_out = dict(old_meta)
-    meta_out.update(new_meta)
+    log("flat: %d values" % len(new_flat))
 
     events = []
     if old_flat:
@@ -584,7 +461,6 @@ def main():
     tmp = STATE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump({"t": ts, "flat": new_flat, "fields": new_fields,
-                   "meta": meta_out,
                    "prov": {code: {cid: (m.get("p") or {})
                                    for cid, m in data.items()}
                             for code, data in blocks.items()}},
