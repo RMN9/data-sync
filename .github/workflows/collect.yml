@@ -24,6 +24,11 @@ jobs:
         with:
           fetch-depth: 1
 
+      # Эталон параметров моделей (уровни рассуждений и флаги) из OpenRouter:
+      # запускается в GH Actions вне геоблока openrouter.ai.
+      - name: OpenRouter reference
+        run: python3 -B scripts/openrouter_reasoning.py
+
       - name: Run collector
         run: python3 -B scripts/collect.py
 
@@ -37,7 +42,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           test -f out/state.json || exit 0
-          git add -A out/
+          git add -A out/ data/openrouter_reasoning.json
           if git diff --cached --quiet; then
             exit 0
           fi
