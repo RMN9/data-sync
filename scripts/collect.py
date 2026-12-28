@@ -568,6 +568,19 @@ def main():
     # Не затираем уже собранную мета пустым срезом.
     meta_out = dict(old_meta)
     meta_out.update(new_meta)
+    # Эталон OpenRouter — источник правды по уровням рассуждений для ВСЕХ
+    # моделей, независимо от кэша /endpoints и лимита META_MAX_PER_RUN.
+    ref = load_openrouter_reference()
+    for cid, m in ref.items():
+        if not isinstance(m, dict):
+            continue
+        ri = m.get("reasoning_info")
+        if ri is None:
+            continue
+        cur = dict(meta_out.get(cid) or {})
+        cur["reasoning"] = bool(m.get("reasoning"))
+        cur["reasoning_info"] = ri
+        meta_out[cid] = cur
 
     events = []
     if old_flat:
