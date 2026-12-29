@@ -1,5 +1,5 @@
 {
- "t": 1798566564,
+ "t": 1798578199,
  "count": 491,
  "models": [
   {
@@ -632,8 +632,9 @@
    "name": "Qwen: Qwen4 35B A3B",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000015"
+    "prompt": "0.00000006",
+    "completion": "0.00000036",
+    "input_cache_read": "0.000000003"
    },
    "input_modalities": [
     "text",
@@ -776,8 +777,8 @@
    "name": "Amazon Ergo (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000005",
-    "completion": "0.000001337",
+    "prompt": "0.000000489",
+    "completion": "0.000001467",
     "input_cache_read": "0.000000015"
    },
    "input_modalities": [
@@ -5557,9 +5558,9 @@
    "name": "Z.ai: GLM 5.2",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000062",
-    "completion": "0.00000242",
-    "input_cache_read": "0.00000014"
+    "prompt": "0.000000065",
+    "completion": "0.0000052",
+    "input_cache_read": "0.000000055"
    },
    "input_modalities": [
     "text"
@@ -6652,9 +6653,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.00000006375",
+    "completion": "0.00000019125",
+    "input_cache_read": "0.000000031875"
    },
    "input_modalities": [
     "image",
@@ -6708,9 +6709,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000083",
-    "completion": "0.000000139",
-    "input_cache_read": "0.000000042"
+    "prompt": "0.000000103",
+    "completion": "0.000000173",
+    "input_cache_read": "0.000000052"
    },
    "input_modalities": [
     "image",
