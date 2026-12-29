@@ -1,5 +1,5 @@
 {
- "t": 1798495525,
+ "t": 1798507096,
  "count": 491,
  "models": [
   {
@@ -2151,9 +2151,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -2476,6 +2476,7 @@
    "pricing": {
     "prompt": "0.000004",
     "completion": "0.00002",
+    "web_search": "0.0025",
     "input_cache_read": "0.0000002"
    },
    "input_modalities": [
@@ -6478,8 +6479,8 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000085866",
-    "completion": "0.0000015217",
+    "prompt": "0.00000089",
+    "completion": "0.0000015069",
     "input_cache_read": "0.0000002"
    },
    "input_modalities": [
@@ -6708,8 +6709,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000002",
-    "completion": "0.0000004"
+    "prompt": "0.00000008",
+    "completion": "0.000000133",
+    "input_cache_read": "0.00000004"
    },
    "input_modalities": [
     "image",
@@ -8983,9 +8985,8 @@
    "name": "Qwen: Qwen3 235B A22B Instruct 2507",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000014",
-    "completion": "0.0000008",
-    "input_cache_read": "0.00000005"
+    "prompt": "0.00000009",
+    "completion": "0.00000055"
    },
    "input_modalities": [
     "text"
