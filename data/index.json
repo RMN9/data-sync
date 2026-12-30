@@ -1,5 +1,5 @@
 {
- "t": 1798624997,
+ "t": 1798636696,
  "count": 491,
  "models": [
   {
@@ -453,9 +453,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
     "overrides": [
      {
       "utc_days": [
@@ -3481,9 +3481,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000012",
-    "input_cache_read": "0.000000006",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
     "overrides": [
      {
       "utc_days": [
@@ -6815,9 +6815,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.000000225",
-    "input_cache_read": "0.0000000375"
+    "prompt": "0.0000000455",
+    "completion": "0.000000221",
+    "input_cache_read": "0.00000002275"
    },
    "input_modalities": [
     "image",
@@ -6871,9 +6871,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000043",
-    "completion": "0.000000072",
-    "input_cache_read": "0.000000022"
+    "prompt": "0.000000061",
+    "completion": "0.000000103",
+    "input_cache_read": "0.000000031"
    },
    "input_modalities": [
     "image",
@@ -9035,8 +9035,9 @@
    "name": "Qwen: Qwen3 30B A3B Instruct 2507",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000009",
-    "completion": "0.0000003"
+    "prompt": "0.0000001",
+    "completion": "0.00000032",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text"
