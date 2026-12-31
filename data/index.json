@@ -1,6 +1,6 @@
 {
- "t": 1798718607,
- "count": 491,
+ "t": 1798730293,
+ "count": 488,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -2231,9 +2231,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -8979,42 +8979,6 @@
    ]
   },
   {
-   "id": "mistralai/codestral-2508",
-   "canonical_slug": "mistralai/codestral-2508",
-   "name": "Mistral: Codestral 2508",
-   "context_length": 256000,
-   "pricing": {
-    "prompt": "0.0000003",
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000003"
-   },
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "mistralai/codestral-2508:batch",
-   "canonical_slug": "mistralai/codestral-2508",
-   "name": "Mistral: Codestral 2508 (batch)",
-   "context_length": 256000,
-   "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.00000045",
-    "input_cache_read": "0.000000015"
-   },
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
    "id": "qwen/qwen3-coder-30b-a3b-instruct",
    "canonical_slug": "qwen/qwen3-coder-30b-a3b-instruct",
    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
@@ -9510,9 +9474,8 @@
    "name": "Google: Gemma 3 4B",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000004",
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002"
+    "prompt": "0.00000005",
+    "completion": "0.0000001"
    },
    "input_modalities": [
     "text",
@@ -9750,22 +9713,6 @@
    "input_modalities": [
     "text",
     "image"
-   ],
-   "output_modalities": [
-    "text"
-   ]
-  },
-  {
-   "id": "microsoft/phi-4",
-   "canonical_slug": "microsoft/phi-4",
-   "name": "Microsoft: Phi 4",
-   "context_length": 16384,
-   "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.00000014"
-   },
-   "input_modalities": [
-    "text"
    ],
    "output_modalities": [
     "text"
