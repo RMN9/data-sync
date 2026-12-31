@@ -1,9 +1,9 @@
 {
-  "collected_at": 1798730292,
-  "collected_utc": "2026-12-31T15:18:12Z",
+  "collected_at": 1798731195,
+  "collected_utc": "2026-12-31T15:33:15Z",
   "source": "https://openrouter.ai/api/v1/models",
   "http_status": 200,
-  "count": 488,
+  "count": 489,
   "models": {
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
@@ -1129,6 +1129,42 @@
         "seed",
         "stop",
         "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities."
+    },
+    "z-ai/glm-5.4:tee": {
+      "name": "Z.ai: GLM 5.4 (TEE)",
+      "reasoning": true,
+      "reasoning_info": {
+        "levels": [
+          "max",
+          "high",
+          "low"
+        ],
+        "can_disable": false,
+        "default_enabled": true,
+        "default_effort": "max"
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -5925,17 +5961,25 @@
         "default_effort": "max"
       },
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
         "parallel_tool_calls",
+        "presence_penalty",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
+        "seed",
+        "stop",
         "structured_outputs",
+        "temperature",
         "tool_choice",
         "tools",
-        "top_logprobs"
+        "top_k",
+        "top_logprobs",
+        "top_p"
       ],
       "description": "This model always redirects to the latest GLM model from Z.ai."
     },
