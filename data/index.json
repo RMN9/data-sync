@@ -1,5 +1,5 @@
 {
- "t": 1798671808,
+ "t": 1798683497,
  "count": 491,
  "models": [
   {
@@ -453,9 +453,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006",
     "overrides": [
      {
       "utc_days": [
@@ -2232,9 +2232,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -3481,9 +3481,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000003",
+    "prompt": "0.0000003",
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006",
     "overrides": [
      {
       "utc_days": [
@@ -3803,7 +3803,7 @@
    "pricing": {
     "prompt": "0.00000005",
     "completion": "0.00000024",
-    "input_cache_read": "0.000000018"
+    "input_cache_read": "0.000000024"
    },
    "input_modalities": [
     "text",
@@ -4449,9 +4449,9 @@
    "name": "Qwen: Qwen3.8 27B (batch)",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000016",
-    "completion": "0.000002",
-    "input_cache_read": "0.00000004"
+    "prompt": "0.00000012",
+    "completion": "0.0000015",
+    "input_cache_read": "0.00000003"
    },
    "input_modalities": [
     "text",
@@ -6641,9 +6641,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000089908",
-    "completion": "0.00000179816",
-    "input_cache_read": "0.00000007448"
+    "prompt": "0.0000013",
+    "completion": "0.0000026",
+    "input_cache_read": "0.0000001"
    },
    "input_modalities": [
     "text"
@@ -8896,7 +8896,8 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.0000000296",
-    "completion": "0.000000136"
+    "completion": "0.000000136",
+    "input_cache_read": "0.0000000148"
    },
    "input_modalities": [
     "text"
@@ -8946,7 +8947,8 @@
    "context_length": 131072,
    "pricing": {
     "prompt": "0.000000024",
-    "completion": "0.000000112"
+    "completion": "0.000000112",
+    "input_cache_read": "0.000000012"
    },
    "input_modalities": [
     "text"
@@ -9509,8 +9511,9 @@
    "name": "Google: Gemma 3 4B",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.0000001"
+    "prompt": "0.00000004",
+    "completion": "0.00000005",
+    "input_cache_read": "0.00000002"
    },
    "input_modalities": [
     "text",
