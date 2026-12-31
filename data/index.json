@@ -1,6 +1,6 @@
 {
- "t": 1798730293,
- "count": 488,
+ "t": 1798741992,
+ "count": 489,
  "models": [
   {
    "id": "moonshotai/kimi-k3.2-flash",
@@ -834,6 +834,25 @@
    ]
   },
   {
+   "id": "z-ai/glm-5.4:tee",
+   "canonical_slug": "z-ai/glm-5.4-20261202",
+   "name": "Z.ai: GLM 5.4 (TEE)",
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000025998"
+   },
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "amazon/ergo-1.0",
    "canonical_slug": "amazon/ergo-1.0-20261201",
    "name": "Amazon Ergo",
@@ -857,8 +876,8 @@
    "name": "Amazon Ergo (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000468",
-    "completion": "0.000001403",
+    "prompt": "0.00000044",
+    "completion": "0.000001317",
     "input_cache_read": "0.000000015"
    },
    "input_modalities": [
@@ -4327,14 +4346,16 @@
    "id": "~z-ai/glm-latest:tee",
    "canonical_slug": "~z-ai/glm-latest",
    "name": "Z.ai: GLM Latest (TEE)",
-   "context_length": 1048576,
+   "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000018",
-    "completion": "0.00000575",
-    "input_cache_read": "0.00000045"
+    "prompt": "0.0000014",
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000025998"
    },
    "input_modalities": [
-    "text"
+    "text",
+    "image",
+    "video"
    ],
    "output_modalities": [
     "text"
