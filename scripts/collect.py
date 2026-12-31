@@ -168,6 +168,10 @@ def collect_a(prev=None):
             continue
         prev_p = (prev.get(cid) or {})
         provs = {}
+        # Максимум токенов ответа провайдера (то же поле, что в Polza listings:
+        # `providers[].max_completion_tokens`). Храним отдельно от цен —
+        # это не тариф, а лимит выхода: на сайте показывается после имени.
+        maxes = {}
         for p in (it.get("providers") or []):
             name = p.get("name") or "auto"
             pr = p.get("pricing") or {}
@@ -187,6 +191,9 @@ def collect_a(prev=None):
                     prices["img"] = min(costs)
             if prices:
                 provs[name] = prices
+            mc = to_float(p.get("max_completion_tokens"))
+            if mc is not None and mc > 0:
+                maxes[name] = int(mc)
         if not provs and prev_p:
             provs = prev_p
         arch = it.get("architecture") or {}
@@ -199,6 +206,7 @@ def collect_a(prev=None):
                 "o": ",".join(sorted(arch.get("output_modalities") or [])),
             },
             "p": provs,
+            "m": maxes,
         }
     return out
 
@@ -231,6 +239,7 @@ def collect_b(prev):
             return (slug, None, it)
         eps = ((det or {}).get("data") or {}).get("endpoints") or []
         provs = {}
+        maxes = {}
         for ep in eps:
             name = ep.get("tag") or ep.get("provider_name") or "auto"
             pr = ep.get("pricing") or {}
@@ -247,13 +256,16 @@ def collect_b(prev):
                 prices[s] = round(f, 6)
             if prices:
                 provs[name] = prices
-        return (slug, provs, it)
+            mc = to_float(ep.get("max_completion_tokens"))
+            if mc is not None and mc > 0:
+                maxes[name] = int(mc)
+        return (slug, provs, it, maxes)
 
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         for res in pool.map(one, items):
             if not res:
                 continue
-            slug, provs, it = res
+            slug, provs, it, maxes = res
             arch = it.get("architecture") or {}
             fields = {
                 "n": it.get("name"),
@@ -265,12 +277,13 @@ def collect_b(prev):
             if provs is None:
 
                 old = (prev.get(slug) or {}).get("p") or {}
+                old_m = (prev.get(slug) or {}).get("m") or {}
                 if old:
-                    out[slug] = {"f": fields, "p": old}
+                    out[slug] = {"f": fields, "p": old, "m": old_m}
                     failed.append(slug)
                     continue
                 provs = {}
-            out[slug] = {"f": fields, "p": provs}
+            out[slug] = {"f": fields, "p": provs, "m": maxes}
     if failed:
         log("src_b: detail failed for %d ids, kept previous values" % len(failed))
     return out
@@ -596,11 +609,21 @@ def main():
     else:
         log("no previous state - baseline run, no events")
 
+    # Лимит выхода провайдера (`max_completion_tokens`) — отдельным разделом,
+    # чтобы не смешивать с ценами: ключ `agg|cid|provider` -> число токенов.
+    limits = {}
+    for code, data in blocks.items():
+        for cid, m in data.items():
+            for pname, mc in ((m.get("m") or {}).items()):
+                if isinstance(mc, (int, float)) and mc > 0:
+                    limits["%s|%s|%s" % (code, cid, pname)] = int(mc)
+
     ts = int(time.time())
     tmp = STATE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump({"t": ts, "flat": new_flat, "fields": new_fields,
                    "meta": meta_out,
+                   "limits": limits,
                    "prov": {code: {cid: (m.get("p") or {})
                                    for cid, m in data.items()}
                             for code, data in blocks.items()}},
