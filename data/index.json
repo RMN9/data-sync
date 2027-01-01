@@ -1,5 +1,5 @@
 {
- "t": 1798835592,
+ "t": 1798847292,
  "count": 490,
  "models": [
   {
@@ -8,9 +8,9 @@
    "name": "River: River-1 Base",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000001",
-    "completion": "0.000005",
-    "input_cache_read": "0.0000001"
+    "prompt": "0.0000005",
+    "completion": "0.0000025",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text"
@@ -6256,7 +6256,8 @@
    "context_length": 262144,
    "pricing": {
     "prompt": "0.0000015",
-    "completion": "0.0000075"
+    "completion": "0.0000075",
+    "input_cache_read": "0.00000015"
    },
    "input_modalities": [
     "text",
@@ -6274,7 +6275,8 @@
    "context_length": 262144,
    "pricing": {
     "prompt": "0.00000075",
-    "completion": "0.00000375"
+    "completion": "0.00000375",
+    "input_cache_read": "0.000000075"
    },
    "input_modalities": [
     "text",
@@ -6851,9 +6853,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.0000000455",
-    "completion": "0.000000221",
-    "input_cache_read": "0.00000002275"
+    "prompt": "0.000000032878",
+    "completion": "0.000000120553",
+    "input_cache_read": "0.000000009225"
    },
    "input_modalities": [
     "image",
@@ -6907,9 +6909,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000029",
-    "completion": "0.000000049",
-    "input_cache_read": "0.000000015"
+    "prompt": "0.000000059",
+    "completion": "0.000000098",
+    "input_cache_read": "0.000000029"
    },
    "input_modalities": [
     "image",
