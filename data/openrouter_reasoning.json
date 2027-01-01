@@ -1,10 +1,24 @@
 {
-  "collected_at": 1798815824,
-  "collected_utc": "2027-01-01T15:03:44Z",
+  "collected_at": 1798816692,
+  "collected_utc": "2027-01-01T15:18:12Z",
   "source": "https://openrouter.ai/api/v1/models",
   "http_status": 200,
-  "count": 489,
+  "count": 490,
   "models": {
+    "river/river-1-base": {
+      "name": "River: River-1 Base",
+      "reasoning": false,
+      "reasoning_info": null,
+      "supported_parameters": [
+        "max_tokens",
+        "seed",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ],
+      "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow..."
+    },
     "moonshotai/kimi-k3.2-flash": {
       "name": "MoonshotAI: Kimi K3.2 Flash",
       "reasoning": true,
