@@ -1,7 +1,24 @@
 {
- "t": 1798812210,
- "count": 489,
+ "t": 1798823892,
+ "count": 490,
  "models": [
+  {
+   "id": "river/river-1-base",
+   "canonical_slug": "river/river-1-base-20261231",
+   "name": "River: River-1 Base",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0.000001",
+    "completion": "0.000005",
+    "input_cache_read": "0.0000001"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
   {
    "id": "moonshotai/kimi-k3.2-flash",
    "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
@@ -347,9 +364,9 @@
    "name": "Mistral: Mistral 5 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000084",
-    "completion": "0.00000024",
-    "input_cache_read": "0.00000001"
+    "prompt": "0.000000168",
+    "completion": "0.00000048",
+    "input_cache_read": "0.00000002"
    },
    "input_modalities": [
     "text",
@@ -365,9 +382,9 @@
    "name": "Mistral: Mistral 5 Nano",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000042",
-    "completion": "0.00000012",
-    "input_cache_read": "0.000000005"
+    "prompt": "0.000000084",
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001"
    },
    "input_modalities": [
     "text",
@@ -2250,9 +2267,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000015",
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "prompt": "0.000000075",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "utc_start": 1500,
@@ -3819,9 +3836,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000013",
-    "completion": "0.00000059",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.00000005",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000024"
    },
    "input_modalities": [
     "text",
@@ -6834,9 +6851,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000032878",
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225"
+    "prompt": "0.0000000455",
+    "completion": "0.000000221",
+    "input_cache_read": "0.00000002275"
    },
    "input_modalities": [
     "image",
@@ -6890,9 +6907,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000059",
-    "completion": "0.000000098",
-    "input_cache_read": "0.000000029"
+    "prompt": "0.000000041",
+    "completion": "0.000000069",
+    "input_cache_read": "0.000000021"
    },
    "input_modalities": [
     "image",
