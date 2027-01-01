@@ -1,5 +1,5 @@
 {
- "t": 1798788790,
+ "t": 1798800493,
  "count": 489,
  "models": [
   {
@@ -453,9 +453,90 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000003",
-    "completion": "0.00000012",
-    "input_cache_read": "0.0000000006"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ],
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 0,
+      "utc_end": 100,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 100,
+      "utc_end": 400,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 400,
+      "utc_end": 600,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 600,
+      "utc_end": 1000,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 1000,
+      "utc_end": 0,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     }
+    ]
    },
    "input_modalities": [
     "text",
@@ -3418,9 +3499,90 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000003",
-    "completion": "0.00000012",
-    "input_cache_read": "0.0000000006"
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ],
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 0,
+      "utc_end": 100,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 100,
+      "utc_end": 400,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 400,
+      "utc_end": 600,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 600,
+      "utc_end": 1000,
+      "prompt": "0.0000003",
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006"
+     },
+     {
+      "utc_days": [
+       "monday",
+       "tuesday",
+       "wednesday",
+       "thursday",
+       "friday"
+      ],
+      "utc_start": 1000,
+      "utc_end": 0,
+      "prompt": "0.00000015",
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003"
+     }
+    ]
    },
    "input_modalities": [
     "text",
@@ -3871,15 +4033,15 @@
    "name": "Google: Gemini 3.8 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000825",
-    "completion": "0.000004125",
-    "image": "0.000000825",
-    "audio": "0.000000825",
-    "input_audio_cache": "0.0000000825",
+    "prompt": "0.00000165",
+    "completion": "0.00000825",
+    "image": "0.00000165",
+    "audio": "0.00000165",
+    "input_audio_cache": "0.000000165",
     "web_search": "0.014",
-    "internal_reasoning": "0.000004125",
-    "input_cache_read": "0.0000000825",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.00000825",
+    "input_cache_read": "0.000000165",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -3898,15 +4060,15 @@
    "name": "Google: Gemini 3.8 Flash (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000375",
-    "completion": "0.000001875",
-    "image": "0.000000375",
-    "audio": "0.000000375",
-    "input_audio_cache": "0.0000000375",
+    "prompt": "0.00000075",
+    "completion": "0.00000375",
+    "image": "0.00000075",
+    "audio": "0.00000075",
+    "input_audio_cache": "0.000000075",
     "web_search": "0.014",
-    "internal_reasoning": "0.000001875",
-    "input_cache_read": "0.0000000375",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.00000375",
+    "input_cache_read": "0.000000075",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -4345,15 +4507,15 @@
    "name": "Google: Gemini 3.7 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000075",
-    "completion": "0.00000375",
-    "image": "0.00000075",
-    "audio": "0.00000075",
-    "input_audio_cache": "0.000000075",
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "image": "0.0000015",
+    "audio": "0.0000015",
+    "input_audio_cache": "0.00000015",
     "web_search": "0.014",
-    "internal_reasoning": "0.00000375",
-    "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.0000075",
+    "input_cache_read": "0.00000015",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -4372,15 +4534,15 @@
    "name": "Google: Gemini 3.7 Flash (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000375",
-    "completion": "0.000001875",
-    "image": "0.000000375",
-    "audio": "0.000000375",
-    "input_audio_cache": "0.0000000375",
+    "prompt": "0.00000075",
+    "completion": "0.00000375",
+    "image": "0.00000075",
+    "audio": "0.00000075",
+    "input_audio_cache": "0.000000075",
     "web_search": "0.014",
-    "internal_reasoning": "0.000001875",
-    "input_cache_read": "0.0000000375",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.00000375",
+    "input_cache_read": "0.000000075",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -4784,15 +4946,15 @@
    "name": "Google: Gemini 3.6 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000075",
-    "completion": "0.00000375",
-    "image": "0.00000075",
-    "audio": "0.00000075",
-    "input_audio_cache": "0.000000075",
+    "prompt": "0.0000015",
+    "completion": "0.0000075",
+    "image": "0.0000015",
+    "audio": "0.0000015",
+    "input_audio_cache": "0.00000015",
     "web_search": "0.014",
-    "internal_reasoning": "0.00000375",
-    "input_cache_read": "0.000000075",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.0000075",
+    "input_cache_read": "0.00000015",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -4811,15 +4973,15 @@
    "name": "Google: Gemini 3.6 Flash (batch)",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000375",
-    "completion": "0.000001875",
-    "image": "0.000000375",
-    "audio": "0.000000375",
-    "input_audio_cache": "0.0000000375",
+    "prompt": "0.00000075",
+    "completion": "0.00000375",
+    "image": "0.00000075",
+    "audio": "0.00000075",
+    "input_audio_cache": "0.000000075",
     "web_search": "0.014",
-    "internal_reasoning": "0.000001875",
-    "input_cache_read": "0.0000000375",
-    "input_cache_write": "0.0000000416666666666667"
+    "internal_reasoning": "0.00000375",
+    "input_cache_read": "0.000000075",
+    "input_cache_write": "0.0000000833333333333333"
    },
    "input_modalities": [
     "text",
@@ -6672,9 +6834,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000032878",
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225"
+    "prompt": "0.0000000455",
+    "completion": "0.000000221",
+    "input_cache_read": "0.00000002275"
    },
    "input_modalities": [
     "image",
@@ -6728,9 +6890,9 @@
    "name": "Google: Gemma 4 31B",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.000000079",
-    "completion": "0.000000132",
-    "input_cache_read": "0.000000039"
+    "prompt": "0.000000059",
+    "completion": "0.000000098",
+    "input_cache_read": "0.000000029"
    },
    "input_modalities": [
     "image",
@@ -9847,9 +10009,8 @@
    "name": "Meta: Llama 3.1 8B Instruct",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000008",
-    "input_cache_read": "0.000000025"
+    "prompt": "0.00000002",
+    "completion": "0.00000004"
    },
    "input_modalities": [
     "text"
