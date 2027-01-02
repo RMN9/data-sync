@@ -1,6 +1,6 @@
 {
- "t": 1798858993,
- "count": 490,
+ "t": 1798870692,
+ "count": 491,
  "models": [
   {
    "id": "river/river-1-base",
@@ -3019,6 +3019,23 @@
    ]
   },
   {
+   "id": "upstage/solar-mini4",
+   "canonical_slug": "upstage/solar-mini4-20260922",
+   "name": "Upstage: Solar Mini 4",
+   "context_length": 524288,
+   "pricing": {
+    "prompt": "0.00000005",
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000005"
+   },
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ]
+  },
+  {
    "id": "cohere/command-a-plus",
    "canonical_slug": "cohere/command-a-plus-05-2026",
    "name": "Cohere: Command A+",
@@ -3836,9 +3853,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000005",
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000024"
+    "prompt": "0.00000013",
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002"
    },
    "input_modalities": [
     "text",
