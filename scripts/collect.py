@@ -77,9 +77,6 @@ os.makedirs(OUT, exist_ok=True)
 
 STATE = os.path.join(OUT, "state.json")
 EVENTS = os.path.join(OUT, "events.jsonl")
-META_CACHE = os.path.join(OUT, "meta_cache.json")
-META_TTL = 7 * 24 * 3600
-META_MAX_PER_RUN = 120
 PLUSVIBE_CONFIG = os.path.join(ROOT, "data", "plusvibe_config.json")
 
 EVENTS_MAX_AGE = 0
@@ -427,7 +424,7 @@ def write_events(path, lines):
     return len(kept)
 
 
-# --- Эталон параметров моделей из OpenRouter + created/tools из RouterAI ---
+# --- Метаданные: сохранённые сведения + готовый эталон OpenRouter ---
 
 OR_REASONING = os.path.join(ROOT, "data", "openrouter_reasoning.json")
 
@@ -445,89 +442,27 @@ def load_openrouter_reference():
         return {}
 
 
-def load_meta_cache():
-    try:
-        with open(META_CACHE, "r", encoding="utf-8") as f:
-            d = json.load(f)
-        return d if isinstance(d, dict) and isinstance(d.get("cids"), dict) else {"cids": {}}
-    except Exception:
-        return {"cids": {}}
+def merge_reference_meta(previous, reference):
+    """No network: keep known metadata and apply the prepared OpenRouter reference.
 
-
-def save_meta_cache(cache):
-    tmp = META_CACHE + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(cache, f, ensure_ascii=False, separators=(",", ":"))
-    os.replace(tmp, META_CACHE)
-
-
-def collect_model_meta(items_by_slug, cache):
-    """Собрать created/tools из RouterAI + эталонные reasoning_info из OpenRouter.
-
-    Уровни рассуждений (`levels`), `can_disable`, дефолты — ТОЛЬКО из эталона
-    OpenRouter (`data/openrouter_reasoning.json`). Из /models и /endpoints
-    берём лишь `created` и `tools`, без выдумывания шкал.
+    Price endpoints are polled separately on every run for current providers,
+    prices and channel limits. They are never revisited just for metadata.
     """
-    now = int(time.time())
-    cids = cache["cids"]
-    out = {}
-    ref = load_openrouter_reference()
-    todo = []
-    for slug, item in items_by_slug.items():
-        cid = slug.lower()
-        r_ref = ref.get(cid) or {}
-        ri_ref = r_ref.get("reasoning_info")
-        hit = cids.get(cid)
-        if hit and (now - int(hit.get("t") or 0)) < META_TTL and hit.get("ok"):
-            rec = dict(hit)
-            if ri_ref is not None:
-                rec["reasoning"] = bool(r_ref.get("reasoning"))
-                rec["reasoning_info"] = ri_ref
-            out[slug] = rec
+    out = dict(previous or {})
+    for cid, model in (reference or {}).items():
+        if not isinstance(model, dict):
             continue
-        todo.append((slug, item))
-    # Ограничение на один прогон: новые модели (более свежий created) идут
-    # первыми, чтобы tencent/hy4.1-flash и ему подобные не ждали нескольких
-    # прогонов до прогрева кэша.
-    todo.sort(key=lambda p: (int(p[1].get("created") or 0), p[0]), reverse=True)
-    todo = todo[:META_MAX_PER_RUN]
-    if todo:
-        log("meta: opros %d modeley (cache %d, limit %d)" % (len(todo), len(cids), META_MAX_PER_RUN))
-
-    def one(pair):
-        slug, item = pair
-        cid = slug.lower()
-        params = set(item.get("supported_parameters") or [])
-        try:
-            det = _detail(slug)
-            if det is not None:
-                for ep in ((det.get("data") or {}).get("endpoints") or []):
-                    for p in (ep.get("supported_parameters") or []):
-                        if isinstance(p, str):
-                            params.add(p)
-        except Exception:
-            pass
-        r_ref = ref.get(cid) or {}
-        ri_ref = r_ref.get("reasoning_info")
-        if not params and ri_ref is None:
-            return None
-        return {
-            "created": int(item.get("created") or 0) or None,
-            "tools": "tools" in params or None,
-            "reasoning": bool(r_ref["reasoning"]) if ri_ref is not None else None,
-            "reasoning_info": ri_ref,
-            "t": now,
-            "ok": True,
-            "slug": slug,
-        }
-
-    with cf.ThreadPoolExecutor(max_workers=WORKERS) as pool:
-        for res in pool.map(one, todo):
-            if res is None:
-                continue
-            cids[res["slug"].lower()] = res
-            out[res["slug"]] = res
-    save_meta_cache(cache)
+        cur = dict(out.get(cid) or {})
+        params = model.get("supported_parameters")
+        if isinstance(params, list):
+            cur["tools"] = "tools" in params
+        # Keep the existing reasoning-level semantics and historical fields
+        # (including created) when the reference supplies no replacement.
+        if model.get("reasoning_info") is not None:
+            cur["reasoning"] = bool(model.get("reasoning"))
+            cur["reasoning_info"] = model["reasoning_info"]
+        if cur:
+            out[cid] = cur
     return out
 
 
@@ -548,16 +483,17 @@ def main():
         except Exception as e:
             log("[warn] state not readable: %s" % e)
 
-    meta_cache = load_meta_cache()
     old_meta = prev.get("meta") or {} if os.path.exists(STATE) else {}
 
     t0 = time.time()
+    log("src_a: starting price collection")
     a = collect_a(old_prov)
     log("src_a: %d items, %.1fs" % (len(a), time.time() - t0))
     if len(a) < MIN_EXPECTED:
         log("[abort] src_a returned %d items, expected >= %d" % (len(a), MIN_EXPECTED))
         return 1
     t1 = time.time()
+    log("src_b: starting price collection")
     b = collect_b(old_prov)
     log("src_b: %d items, %.1fs" % (len(b), time.time() - t1))
     if len(b) < MIN_EXPECTED:
@@ -572,6 +508,7 @@ def main():
             plusvibe_config = json.load(f)
     except (OSError, ValueError):
         plusvibe_config = {}  # collect_plusvibe retains its last slice on error
+    log("plusvibe: starting price collection")
     c, plusvibe_details = collect_plusvibe(get_json, plusvibe_config, prev)
     if c:
         blocks["plusvibe"] = c
@@ -581,35 +518,8 @@ def main():
     new_flat = flatten(blocks)
     new_fields = fields_flat(blocks)
 
-    # Мета по RouterAI: /models + union /endpoints, с кэшем по cid.
-    try:
-        raw_b = get_json(SRC_B["list"])
-        items_b = raw_b.get("data", raw_b) if isinstance(raw_b, dict) else raw_b
-        items_by_slug = {
-            (it.get("id") or "").strip(): it
-            for it in items_b
-            if isinstance(it, dict) and (it.get("id") or "").strip()
-        }
-        new_meta = collect_model_meta(items_by_slug, meta_cache)
-    except Exception as e:
-        log("[warn] meta fetch failed: %s" % e)
-        new_meta = {}
-    # Не затираем уже собранную мета пустым срезом.
-    meta_out = dict(old_meta)
-    meta_out.update(new_meta)
-    # Эталон OpenRouter — источник правды по уровням рассуждений для ВСЕХ
-    # моделей, независимо от кэша /endpoints и лимита META_MAX_PER_RUN.
-    ref = load_openrouter_reference()
-    for cid, m in ref.items():
-        if not isinstance(m, dict):
-            continue
-        ri = m.get("reasoning_info")
-        if ri is None:
-            continue
-        cur = dict(meta_out.get(cid) or {})
-        cur["reasoning"] = bool(m.get("reasoning"))
-        cur["reasoning_info"] = ri
-        meta_out[cid] = cur
+    meta_out = merge_reference_meta(old_meta, load_openrouter_reference())
+    log("meta: OpenRouter reference only, no additional source requests")
 
     events = []
     if old_flat:
