@@ -1,9 +1,9 @@
 {
-  "collected_at": 1798902205,
-  "collected_utc": "2027-01-02T15:03:25Z",
+  "collected_at": 1798903093,
+  "collected_utc": "2027-01-02T15:18:13Z",
   "source": "https://openrouter.ai/api/v1/models",
   "http_status": 200,
-  "count": 491,
+  "count": 490,
   "models": {
     "river/river-1-base": {
       "name": "River: River-1 Base",
@@ -644,17 +644,6 @@
       "reasoning_info": null,
       "supported_parameters": [],
       "description": "Juice 1 is a design model from MagicPath. Given a prompt describing a page, and optionally up to four reference images such as screenshots or logos, it returns one complete..."
-    },
-    "scaledown/toolcall-fast": {
-      "name": "ScaleDown: Toolcall Fast",
-      "reasoning": false,
-      "reasoning_info": null,
-      "supported_parameters": [
-        "max_tokens",
-        "tool_choice",
-        "tools"
-      ],
-      "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
