@@ -1,6 +1,6 @@
 {
-  "collected_at": 1798877026,
-  "collected_utc": "2027-01-02T08:03:46Z",
+  "collected_at": 1798877891,
+  "collected_utc": "2027-01-02T08:18:11Z",
   "source": "https://openrouter.ai/api/v1/models",
   "http_status": 200,
   "count": 491,
@@ -9155,6 +9155,7 @@
         "frequency_penalty",
         "include_reasoning",
         "logit_bias",
+        "logprobs",
         "max_completion_tokens",
         "max_tokens",
         "min_p",
@@ -9171,6 +9172,7 @@
         "tool_choice",
         "tools",
         "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding,..."
