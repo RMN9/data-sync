@@ -7,6 +7,8 @@ import time
 import urllib.error
 import urllib.request
 
+from plusvibe_collect import collect as collect_plusvibe
+
 try:
     import urllib3
 except ImportError:
@@ -78,6 +80,7 @@ EVENTS = os.path.join(OUT, "events.jsonl")
 META_CACHE = os.path.join(OUT, "meta_cache.json")
 META_TTL = 7 * 24 * 3600
 META_MAX_PER_RUN = 120
+PLUSVIBE_CONFIG = os.path.join(ROOT, "data", "plusvibe_config.json")
 
 EVENTS_MAX_AGE = 0
 MIN_EXPECTED = 100
@@ -364,7 +367,7 @@ def diff_values(old, new, drift=DRIFT):
             pct = abs((b - a) / a * 100) if a else 999.0
         except (ZeroDivisionError, TypeError):
             pct = 999.0
-        if pct >= drift:
+        if pct >= drift or k.startswith("plusvibe|"):
             code, cid, pn, s = k.split("|", 3)
             out.append({"e": "v_upd", "g": SRC_NAME.get(code, code),
                         "c": cid, "p": pn, "m": s,
@@ -529,6 +532,7 @@ def collect_model_meta(items_by_slug, cache):
 
 
 def main():
+    prev = {}
     old_flat, old_fields, old_prov = {}, {}, {}
     if os.path.exists(STATE):
         try:
@@ -562,6 +566,18 @@ def main():
     log("collected in %.1fs" % (time.time() - t0))
 
     blocks = {SRC_A["code"]: a, SRC_B["code"]: b}
+    source_details = dict(prev.get("source_details") or {})
+    try:
+        with open(PLUSVIBE_CONFIG, encoding="utf-8") as f:
+            plusvibe_config = json.load(f)
+    except (OSError, ValueError):
+        plusvibe_config = {}  # collect_plusvibe retains its last slice on error
+    c, plusvibe_details = collect_plusvibe(get_json, plusvibe_config, prev)
+    if c:
+        blocks["plusvibe"] = c
+    source_details["plusvibe"] = plusvibe_details
+    log("plusvibe: %s, %d canonical models, %d pending" % (
+        plusvibe_details["status"], len(c), len(plusvibe_details.get("pending") or [])))
     new_flat = flatten(blocks)
     new_fields = fields_flat(blocks)
 
@@ -609,6 +625,17 @@ def main():
     else:
         log("no previous state - baseline run, no events")
 
+    # Old site consumers must not guess that a new source's events belong to
+    # Polza/RouterAI. Only the upgraded importers recognise this event prefix.
+    for event in events:
+        if event.get("g") == "plusvibe":
+            event["e"] = "pv_" + event["e"]
+            if event.get("m"):
+                event["m"] = "pv_" + event["m"]
+    old_plusvibe = (prev.get("source_details") or {}).get("plusvibe") or {}
+    if any(old_plusvibe.get(k) != plusvibe_details.get(k) for k in ("revision", "status")):
+        events.append({"e": "pv_meta", "g": "plusvibe"})
+
     # Лимит выхода провайдера (`max_completion_tokens`) — отдельным разделом,
     # чтобы не смешивать с ценами: ключ `agg|cid|provider` -> число токенов.
     limits = {}
@@ -623,6 +650,7 @@ def main():
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump({"t": ts, "flat": new_flat, "fields": new_fields,
                    "meta": meta_out,
+                   "source_details": source_details,
                    "limits": limits,
                    "prov": {code: {cid: (m.get("p") or {})
                                    for cid, m in data.items()}
