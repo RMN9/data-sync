@@ -1,9 +1,9 @@
 {
-  "collected_at": 1798866191,
-  "collected_utc": "2027-01-02T05:03:11Z",
+  "collected_at": 1798867093,
+  "collected_utc": "2027-01-02T05:18:13Z",
   "source": "https://openrouter.ai/api/v1/models",
   "http_status": 200,
-  "count": 490,
+  "count": 491,
   "models": {
     "river/river-1-base": {
       "name": "River: River-1 Base",
@@ -4240,6 +4240,37 @@
         "top_p"
       ],
       "description": "Aion 3.5 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each..."
+    },
+    "upstage/solar-mini4": {
+      "name": "Upstage: Solar Mini 4",
+      "reasoning": true,
+      "reasoning_info": {
+        "levels": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "can_disable": true,
+        "default_enabled": false,
+        "default_effort": "medium"
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "top_p"
+      ],
+      "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response..."
     },
     "cohere/command-a-plus": {
       "name": "Cohere: Command A+",
