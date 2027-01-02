@@ -1,5 +1,5 @@
 {
- "t": 1798847292,
+ "t": 1798858993,
  "count": 490,
  "models": [
   {
@@ -2267,9 +2267,9 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.000000075",
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "prompt": "0.00000015",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "utc_start": 1500,
@@ -3836,9 +3836,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "context_length": 1048576,
    "pricing": {
-    "prompt": "0.00000013",
-    "completion": "0.00000059",
-    "input_cache_read": "0.000000002"
+    "prompt": "0.00000005",
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000024"
    },
    "input_modalities": [
     "text",
@@ -6819,9 +6819,9 @@
    "name": "Z.ai: GLM 5.1",
    "context_length": 204800,
    "pricing": {
-    "prompt": "0.00000195",
-    "completion": "0.0000062",
-    "input_cache_read": "0.000000312"
+    "prompt": "0.00000119",
+    "completion": "0.00000374",
+    "input_cache_read": "0.0000006"
    },
    "input_modalities": [
     "text"
@@ -8303,7 +8303,8 @@
    "context_length": 262144,
    "pricing": {
     "prompt": "0.0000005",
-    "completion": "0.0000015"
+    "completion": "0.0000015",
+    "input_cache_read": "0.00000005"
    },
    "input_modalities": [
     "text",
@@ -9022,8 +9023,8 @@
    "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
    "context_length": 262144,
    "pricing": {
-    "prompt": "0.00000007",
-    "completion": "0.00000028"
+    "prompt": "0.00000015",
+    "completion": "0.0000006"
    },
    "input_modalities": [
     "text"
@@ -10028,8 +10029,9 @@
    "name": "Meta: Llama 3.1 8B Instruct",
    "context_length": 131072,
    "pricing": {
-    "prompt": "0.00000002",
-    "completion": "0.00000004"
+    "prompt": "0.00000005",
+    "completion": "0.00000008",
+    "input_cache_read": "0.000000025"
    },
    "input_modalities": [
     "text"
